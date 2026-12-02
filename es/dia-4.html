@@ -5,29 +5,29 @@
 <link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="arquitetura-intencao" name="ARCKHê-course"/>
-<title>DêÂ­a 4 ê¢â¬â El Giro: modelos que operan con intenciêÂ³n | Arquitectura de IntenciêÂ³n êÂ· ARCKHê AI</title>
+<meta content="arquitetura-intencao" name="ARCKHÉ-course"/>
+<title>DêÂ­a 4 ê¢â¬â El Giro: modelos que operan con intenciêÂ³n | Arquitectura de IntenciêÂ³n êÂ· ARCKHÉ AI</title>
 <!-- 1) ANTI-FOUC: bloqueante, ANTES do Tailwind. Aplica .dark + data-theme + prefs de leitura antes do 1o paint. Default dark/amber no erro. -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'amber' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'amber' };
       function clone(o){var r={};for(var x in o)r[x]=o[x];return r;}
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHê.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHê-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark'; }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'ARCKHê-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
@@ -35,7 +35,7 @@
       html.setAttribute('data-accent', p.accent || 'amber');
       html.setAttribute('data-line-width', String(p.lineWidth || 68));
       var s = html.style; var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -59,7 +59,7 @@
 <link href="../assets/learn.css" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <!-- Manifesto do curso (OBRIGATORIO, identico em TODA pagina) -->
-<script data-ARCKHê-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
   {
     "course": "arquitetura-intencao",
     "tracks": [
@@ -78,7 +78,7 @@
     .topic-explanation { display: none; }
     .topic-explanation.active { display: block; }
     html { scroll-behavior: smooth; }
-    [id^="topico-"], [data-ARCKHê-topic], main [id] { scroll-margin-top: 84px; }
+    [id^="topico-"], [data-ARCKHÉ-topic], main [id] { scroll-margin-top: 84px; }
 
     /* Light mode ê¢â¬â Parte 1: base */
     html:not(.dark) body { background-color: #f8fafc; }
@@ -131,9 +131,9 @@
       .wf-a:nth-child(4){animation-delay:.75s}
     }
   </style>
-<link href="https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao/ hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao/" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../dia-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">PT</a><a href="../en/dia-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">EN</a><a href="./dia-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">ES</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../dia-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">PT</a><a href="../en/dia-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">EN</a><a href="./dia-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">ES</a></div>
 <a class="skip" href="#conteudo">Pasar al contenido</a>
 <!-- NAVIGATION (identico em todas as paginas) -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
@@ -145,7 +145,7 @@
 <span class="font-bold text-lg hidden sm:inline">Arquitectura de IntenciêÂ³n</span>
 </a>
 <span class="text-neutral-600 hidden sm:inline">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHê AI" rel="noopener" target="_blank">ARCKHê AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-2.5 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="index.html">Inicio</a>
@@ -153,11 +153,11 @@
 <a class="px-2.5 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="dia-2.html"><span class="sm:hidden">D2</span><span class="hidden sm:inline">DêÂ­a 2</span></a>
 <a class="px-2.5 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="dia-3.html"><span class="sm:hidden">D3</span><span class="hidden sm:inline">DêÂ­a 3</span></a>
 <a class="px-2.5 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-amber-400 bg-amber-500/10" href="dia-4.html"><span class="sm:hidden">D4</span><span class="hidden sm:inline">DêÂ­a 4</span></a>
-<button class="ml-1 inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHê-journey-open="" title="Mi recorrido" type="button">
+<button class="ml-1 inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHÉ-journey-open="" title="Mi recorrido" type="button">
 <span aria-hidden="true">ê¢âÂ·</span><span class="hidden sm:inline">Recorrido</span>
-<span aria-hidden="true" class="ARCKHê-journey-badge hidden" data-count="0" data-ARCKHê-journey-badge=""></span>
+<span aria-hidden="true" class="ARCKHÉ-journey-badge hidden" data-count="0" data-ARCKHÉ-journey-badge=""></span>
 </button>
-<button aria-expanded="false" class="ARCKHê-appearance-trigger inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHê-appearance-toggle="[data-ARCKHê-appearance]" title="Apariencia y lectura" type="button">
+<button aria-expanded="false" class="ARCKHÉ-appearance-trigger inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHÉ-appearance-toggle="[data-ARCKHÉ-appearance]" title="Apariencia y lectura" type="button">
 <span aria-hidden="true">ê¢ââ</span><span class="hidden sm:inline">Apariencia</span>
 </button>
 <button aria-label="Alternar claro/oscuro" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors" id="theme-toggle" title="Alternar claro/oscuro">
@@ -168,40 +168,40 @@
 </div>
 </div>
 <!-- Painel de aparencia (escondido por padrao; data-open via JS) -->
-<div aria-label="Apariencia y lectura" class="ARCKHê-appearance-pop" data-ARCKHê-appearance="" role="dialog">
-<div class="ARCKHê-segment"><span class="ARCKHê-segment-label">Tema</span>
-<button data-ARCKHê-set-theme="ARCKHê-dark">Oscuro</button>
-<button data-ARCKHê-set-theme="claro">Claro</button>
-<button data-ARCKHê-set-theme="sepia">Sepia</button>
-<button data-ARCKHê-set-theme="foco">Enfoque</button>
-<button data-ARCKHê-set-theme="contraste">Alto contraste</button>
+<div aria-label="Apariencia y lectura" class="ARCKHÉ-appearance-pop" data-ARCKHÉ-appearance="" role="dialog">
+<div class="ARCKHÉ-segment"><span class="ARCKHÉ-segment-label">Tema</span>
+<button data-ARCKHÉ-set-theme="ARCKHÉ-dark">Oscuro</button>
+<button data-ARCKHÉ-set-theme="claro">Claro</button>
+<button data-ARCKHÉ-set-theme="sepia">Sepia</button>
+<button data-ARCKHÉ-set-theme="foco">Enfoque</button>
+<button data-ARCKHÉ-set-theme="contraste">Alto contraste</button>
 </div>
-<div class="ARCKHê-segment"><span class="ARCKHê-segment-label">Fuente</span>
-<button data-ARCKHê-set-font="inter">Inter</button>
-<button data-ARCKHê-set-font="system">Sistema</button>
-<button data-ARCKHê-set-font="leitura">Lectura</button>
+<div class="ARCKHÉ-segment"><span class="ARCKHÉ-segment-label">Fuente</span>
+<button data-ARCKHÉ-set-font="inter">Inter</button>
+<button data-ARCKHÉ-set-font="system">Sistema</button>
+<button data-ARCKHÉ-set-font="leitura">Lectura</button>
 </div>
-<div class="ARCKHê-segment"><span class="ARCKHê-segment-label">TamaêÂ±o</span>
-<button data-ARCKHê-set-fontscale="100">A</button>
-<button data-ARCKHê-set-fontscale="112">A+</button>
-<button data-ARCKHê-set-fontscale="125">A++</button>
+<div class="ARCKHÉ-segment"><span class="ARCKHÉ-segment-label">TamaêÂ±o</span>
+<button data-ARCKHÉ-set-fontscale="100">A</button>
+<button data-ARCKHÉ-set-fontscale="112">A+</button>
+<button data-ARCKHÉ-set-fontscale="125">A++</button>
 </div>
-<div class="ARCKHê-segment"><span class="ARCKHê-segment-label">Ancho</span>
-<button data-ARCKHê-set-linewidth="60">Estrecho</button>
-<button data-ARCKHê-set-linewidth="68">Medio</button>
-<button data-ARCKHê-set-linewidth="75">Largo</button>
+<div class="ARCKHÉ-segment"><span class="ARCKHÉ-segment-label">Ancho</span>
+<button data-ARCKHÉ-set-linewidth="60">Estrecho</button>
+<button data-ARCKHÉ-set-linewidth="68">Medio</button>
+<button data-ARCKHÉ-set-linewidth="75">Largo</button>
 </div>
-<div class="ARCKHê-segment"><span class="ARCKHê-segment-label">Entrelinea</span>
-<button data-ARCKHê-set-leading="1.45">Compacto</button>
-<button data-ARCKHê-set-leading="1.7">CêÂ³modo</button>
+<div class="ARCKHÉ-segment"><span class="ARCKHÉ-segment-label">Entrelinea</span>
+<button data-ARCKHÉ-set-leading="1.45">Compacto</button>
+<button data-ARCKHÉ-set-leading="1.7">CêÂ³modo</button>
 </div>
-<div aria-label="Color de acento" class="ARCKHê-accent-grid">
-<button data-ARCKHê-set-accent="emerald" title="Esmeralda"></button>
-<button data-ARCKHê-set-accent="blue" title="Azul"></button>
-<button data-ARCKHê-set-accent="purple" title="Morado"></button>
-<button data-ARCKHê-set-accent="amber" title="êÂmbar"></button>
-<button data-ARCKHê-set-accent="teal" title="Teal"></button>
-<button data-ARCKHê-set-accent="rose" title="Rosa"></button>
+<div aria-label="Color de acento" class="ARCKHÉ-accent-grid">
+<button data-ARCKHÉ-set-accent="emerald" title="Esmeralda"></button>
+<button data-ARCKHÉ-set-accent="blue" title="Azul"></button>
+<button data-ARCKHÉ-set-accent="purple" title="Morado"></button>
+<button data-ARCKHÉ-set-accent="amber" title="êÂmbar"></button>
+<button data-ARCKHÉ-set-accent="teal" title="Teal"></button>
+<button data-ARCKHÉ-set-accent="rose" title="Rosa"></button>
 </div>
 </div>
 </nav>
@@ -213,8 +213,8 @@
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
 <span class="inline-block px-3 py-1 bg-amber-500/20 text-amber-400 text-xs font-semibold rounded-full mb-4">DêÂA 4 êÂ· ACTUALIZACIêâN SEP/2026</span>
 <h1 class="text-3xl sm:text-4xl font-bold mb-3">ê°Å¸Â§Â­ El Cambio: modelos que operan con intenciêÂ³n</h1>
-<p class="text-lg text-neutral-400 max-w-3xl ARCKHê-prose">QuêÂ© cambiêÂ³ con Claude Fable 5.1 y GPT-6 Astra, y cêÂ³mo migrar tu sistema de êÂ«prompt con pasosêÂ» a êÂ«intenciêÂ³n con lêÂ­mites, listo y verificaciêÂ³nêÂ».</p>
-<p class="text-base text-neutral-300 max-w-3xl mt-4 ARCKHê-prose">En la primera semana de septiembre de 2026, las dos principales empresas de IA lanzaron una nueva generaciêÂ³n: Anthropic publicêÂ³ el <strong class="text-amber-400">Claude Fable 5.1</strong> (1/sep) y OpenAI lo <strong class="text-amber-400">GPT-6 Astra</strong> (vista previa el 3/sep, pêÂºblico el 4/sep). Ambos tienen algo en comêÂºn que cambia nuestro curso: siguen instrucciones tan bien que <strong class="text-amber-400">los prompts llenos de pasos empezaron a estorbar</strong>. Los propios fabricantes dicen que las instrucciones escritas para modelos antiguos êÂ«son demasiado prescriptivas y pueden degradar la calidadêÂ». La pirêÂ¡mide del dêÂ­a 1 sigue en pie, pero el modelo subiêÂ³ un escalêÂ³n por su cuenta: ya se ocupa del êÂ«cêÂ³moêÂ». A ti te queda lo que siempre fue el nêÂºcleo de la Arquitectura de IntenciêÂ³n: quêÂ©, hasta dêÂ³nde y cêÂ³mo saber que estêÂ¡ listo. Hoy aprenderêÂ¡s quêÂ© cambiêÂ³, quêÂ© borrar, quêÂ© escribir en su lugar y migrarêÂ¡s la Ficha del Sistema del dêÂ­a 3 a la Ficha de IntenciêÂ³n v2.</p>
+<p class="text-lg text-neutral-400 max-w-3xl ARCKHÉ-prose">QuêÂ© cambiêÂ³ con Claude Fable 5.1 y GPT-6 Astra, y cêÂ³mo migrar tu sistema de êÂ«prompt con pasosêÂ» a êÂ«intenciêÂ³n con lêÂ­mites, listo y verificaciêÂ³nêÂ».</p>
+<p class="text-base text-neutral-300 max-w-3xl mt-4 ARCKHÉ-prose">En la primera semana de septiembre de 2026, las dos principales empresas de IA lanzaron una nueva generaciêÂ³n: Anthropic publicêÂ³ el <strong class="text-amber-400">Claude Fable 5.1</strong> (1/sep) y OpenAI lo <strong class="text-amber-400">GPT-6 Astra</strong> (vista previa el 3/sep, pêÂºblico el 4/sep). Ambos tienen algo en comêÂºn que cambia nuestro curso: siguen instrucciones tan bien que <strong class="text-amber-400">los prompts llenos de pasos empezaron a estorbar</strong>. Los propios fabricantes dicen que las instrucciones escritas para modelos antiguos êÂ«son demasiado prescriptivas y pueden degradar la calidadêÂ». La pirêÂ¡mide del dêÂ­a 1 sigue en pie, pero el modelo subiêÂ³ un escalêÂ³n por su cuenta: ya se ocupa del êÂ«cêÂ³moêÂ». A ti te queda lo que siempre fue el nêÂºcleo de la Arquitectura de IntenciêÂ³n: quêÂ©, hasta dêÂ³nde y cêÂ³mo saber que estêÂ¡ listo. Hoy aprenderêÂ¡s quêÂ© cambiêÂ³, quêÂ© borrar, quêÂ© escribir en su lugar y migrarêÂ¡s la Ficha del Sistema del dêÂ­a 3 a la Ficha de IntenciêÂ³n v2.</p>
 <div class="mt-6 grid sm:grid-cols-2 gap-2 max-w-3xl">
 <div class="flex items-start gap-2 text-sm text-neutral-300"><span class="text-amber-400 mt-0.5">ê¢Åâ</span><span>Ubicar quêÂ© cambiêÂ³ en sept/2026 (Fable 5.1 y GPT-6 Astra) y por quêÂ© esto afecta a quienes escriben sistemas, no solo a quienes escriben cêÂ³digo.</span></div>
 <div class="flex items-start gap-2 text-sm text-neutral-300"><span class="text-amber-400 mt-0.5">ê¢Åâ</span><span>Aplicar ingenierêÂ­a por sustracciêÂ³n: auditar prompts, reglas y skills, y borrar lo que solo existêÂ­a para sostener un modelo dêÂ©bil.</span></div>
@@ -234,44 +234,44 @@
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
 <div class="lg:grid lg:grid-cols-[220px_1fr] lg:gap-10">
 <!-- TOC -->
-<nav aria-label="êÂndice del dêÂ­a" class="hidden lg:block sticky top-24 self-start text-sm" data-ARCKHê-toc="">
-<p class="text-neutral-400 mb-2">SecciêÂ³n <span data-ARCKHê-section-counter=""></span></p>
+<nav aria-label="êÂndice del dêÂ­a" class="hidden lg:block sticky top-24 self-start text-sm" data-ARCKHÉ-toc="">
+<p class="text-neutral-400 mb-2">SecciêÂ³n <span data-ARCKHÉ-section-counter=""></span></p>
 <ol class="space-y-1">
-<li><a class="ARCKHê-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-1">1. QuêÂ© cambiêÂ³ en sep/2026</a></li>
-<li><a class="ARCKHê-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-2">2. IngenierêÂ­a por sustracciêÂ³n</a></li>
-<li><a class="ARCKHê-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-3">3. LêÂ­mites, no pasos</a></li>
-<li><a class="ARCKHê-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-4">4. Listo y verificaciêÂ³n</a></li>
-<li><a class="ARCKHê-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-5">5. Esfuerzo, memoria y trabajo prolongado</a></li>
-<li><a class="ARCKHê-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-6">6. Proyecto: Ficha v2</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-1">1. QuêÂ© cambiêÂ³ en sep/2026</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-2">2. IngenierêÂ­a por sustracciêÂ³n</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-3">3. LêÂ­mites, no pasos</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-4">4. Listo y verificaciêÂ³n</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-5">5. Esfuerzo, memoria y trabajo prolongado</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-6">6. Proyecto: Ficha v2</a></li>
 </ol>
 </nav>
 <!-- CONTEUDO -->
 <div>
-<div aria-label="Progreso del dêÂ­a" aria-valuemax="100" aria-valuemin="0" class="mb-10" data-ARCKHê-meter="modulo:1-4" role="progressbar">
+<div aria-label="Progreso del dêÂ­a" aria-valuemax="100" aria-valuemin="0" class="mb-10" data-ARCKHÉ-meter="modulo:1-4" role="progressbar">
 <div class="flex justify-between text-sm mb-1.5">
-<span class="ARCKHê-meter-label" data-ARCKHê-meter-frac="">0 de 6</span>
-<span class="text-amber-400 font-semibold" data-ARCKHê-meter-pct="">0%</span>
+<span class="ARCKHÉ-meter-label" data-ARCKHÉ-meter-frac="">0 de 6</span>
+<span class="text-amber-400 font-semibold" data-ARCKHÉ-meter-pct="">0%</span>
 </div>
-<div class="ARCKHê-bar"><div class="ARCKHê-bar__fill" data-ARCKHê-meter-fill=""></div></div>
+<div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
 </div>
-<article data-ARCKHê-module="1-4" data-ARCKHê-track="1">
+<article data-ARCKHÉ-module="1-4" data-ARCKHÉ-track="1">
 <!-- ====================== TOPICO 1 ====================== -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-4#topico-1" id="topico-1">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-4#topico-1" id="topico-1">
 <div class="flex items-start justify-between gap-4 mb-5">
 <div class="flex items-center gap-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">1</span>
 <h2 class="text-2xl font-bold">ê°Å¸ââê¯Â¸Â QuêÂ© cambiêÂ³ en septiembre de 2026</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
-<div class="ARCKHê-prose">
-<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHê-block="m1-4-t1-p1">Durante tres aêÂ±os, la receta fue la misma: el modelo se equivoca y têÂº escribes una regla mêÂ¡s. "Siempre ejecuta las pruebas". "Lee la documentaciêÂ³n antes de cambiar cualquier cosa". "Pide permiso en cada paso". Cada lêÂ­nea surgiêÂ³ de una falla real de un modelo mêÂ¡s dêÂ©bil. En septiembre de 2026, esa receta dio un giro: los dos modelos nuevos siguen las instrucciones tan bien que <strong class="text-amber-400">obedecen las muletas</strong> ê¢â¬â y las muletas empezaron a costar calidad.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-4-t1-p2"><strong class="text-amber-400">Claude Fable 5.1</strong> (Anthropic, 1/sep/2026). El mismo modelo que Mythos 5.1, con salvaguardas diferentes. Fue creado para trabajo largo y autêÂ³nomo: sostiene tareas de horas o dêÂ­as, lleva sus propios registros, vuelve a priorizar y retoma desde donde quedêÂ³. La guêÂ­a oficial de prompting de Fable 5 dice textualmente que las skills creadas para modelos anteriores ê¢â¬Åson demasiado prescriptivas y pueden degradar la calidad del resultadoê¢â¬Â. La versiêÂ³n 5.1 quedêÂ³ ~25% mêÂ¡s barata en el uso têÂ­pico y hasta 45% en trabajo agêÂ©ntico; con un nivel de esfuerzo medio ofrece lo que Fable 5 ofrecêÂ­a con un nivel alto.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-4-t1-p3"><strong class="text-amber-400">GPT-6 Astra</strong> (OpenAI, vista previa el 3/sep, disponible al pêÂºblico el 4/sep/2026). Grandes avances en uso de la computadora, cêÂ³digo, ciencia y contexto largo. Un comportamiento nuevo que sorprende a todos: êÂ©l <strong class="text-amber-400">pregunta mêÂ¡s</strong> antes de actuar y lo formatee todo en listas. Un prompt que solo describe la tarea suele volver con una pregunta y un resumen en vez del trabajo hecho. SegêÂºn las orientaciones de la propia OpenAI (citadas por las guêÂ­as que leêÂ­mos), el antêÂ­doto es decirle al modelo que <em>inferir la intenciêÂ³n a partir del contexto y persistir hasta completar el objetivo</em> ê¢â¬â y dejar claro que reconocer que <em>podrêÂ­a</em> hacer no es lo mismo que haber hecho.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-4-t1-p4">Observa el patrêÂ³n. Los dos errores son opuestos (uno hace mêÂ¡s de lo pedido y el otro se detiene demasiado pronto), pero la causa es la misma: <strong class="text-amber-400">el modelo estêÂ¡ obedeciendo lo que escribiste, no lo que querêÂ­as</strong>. Si tu texto todavêÂ­a describe pasos, el modelo ejecuta pasos. Si describe lêÂ­mites estrictos, se detiene en el lêÂ­mite. Lo que falta no son mêÂ¡s instrucciones: es expresar la intenciêÂ³n de una forma que el modelo pueda completar por su cuenta.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-4-t1-p5">El 5/set/2026, el equipo de experiencia para desarrolladores de Codex, en OpenAI, publicêÂ³ una guêÂ­a en la que recomendaba a sus propios usuarios "dejar de sobreingenierizar los prompts": las skills, los archivos de instrucciones y las solicitudes de tareas acumularon "grasa: el apoyo que un modelo dêÂ©bil necesitaba y uno fuerte no necesita". Por su parte, Anthropic recomienda lo mismo con otras palabras: revisa las instrucciones antiguas y <strong class="text-amber-400">elimina lo que el comportamiento predeterminado ya hace mejor</strong>.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-4-t1-p6">Para este curso, la noticia es buena. Los 5 pilares del dêÂ­a 2 no desaparecen: ellos <strong class="text-amber-400">cambian de forma</strong>. El contexto se convierte en <em>fuente de verdad</em> (quêÂ© es autoritativo, no todo lo que sabes). Los objetivos se convierten en <em>resultado + definiciêÂ³n de listo</em>. Las reglas se convierten en <em>lêÂ­mites de autoridad</em> (quêÂ© decide por su cuenta, dêÂ³nde se detiene). La memoria se convierte en <em>archivo de lecciones</em> que el modelo lee y escribe. La validaciêÂ³n se convierte en <em>verificaciêÂ³n con evidencia</em> antes de declarar que terminêÂ³. Eso es lo que vamos a crear hoy.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-4-t1-p7">Una advertencia honesta: todo esto tiene fecha. Los dos modelos llevan menos de una semana en uso mientras escribimos, y su comportamiento aêÂºn se estêÂ¡ midiendo. Lo que no cambia es el mêÂ©todo: <strong class="text-amber-400">con cada cambio de generaciêÂ³n, vuelves a auditar lo que escribiste</strong>. Este dêÂ­a enseêÂ±a el mêÂ©todo con los hechos de sep/2026 como caso.</p>
+<div class="ARCKHÉ-prose">
+<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHÉ-block="m1-4-t1-p1">Durante tres aêÂ±os, la receta fue la misma: el modelo se equivoca y têÂº escribes una regla mêÂ¡s. "Siempre ejecuta las pruebas". "Lee la documentaciêÂ³n antes de cambiar cualquier cosa". "Pide permiso en cada paso". Cada lêÂ­nea surgiêÂ³ de una falla real de un modelo mêÂ¡s dêÂ©bil. En septiembre de 2026, esa receta dio un giro: los dos modelos nuevos siguen las instrucciones tan bien que <strong class="text-amber-400">obedecen las muletas</strong> ê¢â¬â y las muletas empezaron a costar calidad.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-4-t1-p2"><strong class="text-amber-400">Claude Fable 5.1</strong> (Anthropic, 1/sep/2026). El mismo modelo que Mythos 5.1, con salvaguardas diferentes. Fue creado para trabajo largo y autêÂ³nomo: sostiene tareas de horas o dêÂ­as, lleva sus propios registros, vuelve a priorizar y retoma desde donde quedêÂ³. La guêÂ­a oficial de prompting de Fable 5 dice textualmente que las skills creadas para modelos anteriores ê¢â¬Åson demasiado prescriptivas y pueden degradar la calidad del resultadoê¢â¬Â. La versiêÂ³n 5.1 quedêÂ³ ~25% mêÂ¡s barata en el uso têÂ­pico y hasta 45% en trabajo agêÂ©ntico; con un nivel de esfuerzo medio ofrece lo que Fable 5 ofrecêÂ­a con un nivel alto.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-4-t1-p3"><strong class="text-amber-400">GPT-6 Astra</strong> (OpenAI, vista previa el 3/sep, disponible al pêÂºblico el 4/sep/2026). Grandes avances en uso de la computadora, cêÂ³digo, ciencia y contexto largo. Un comportamiento nuevo que sorprende a todos: êÂ©l <strong class="text-amber-400">pregunta mêÂ¡s</strong> antes de actuar y lo formatee todo en listas. Un prompt que solo describe la tarea suele volver con una pregunta y un resumen en vez del trabajo hecho. SegêÂºn las orientaciones de la propia OpenAI (citadas por las guêÂ­as que leêÂ­mos), el antêÂ­doto es decirle al modelo que <em>inferir la intenciêÂ³n a partir del contexto y persistir hasta completar el objetivo</em> ê¢â¬â y dejar claro que reconocer que <em>podrêÂ­a</em> hacer no es lo mismo que haber hecho.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-4-t1-p4">Observa el patrêÂ³n. Los dos errores son opuestos (uno hace mêÂ¡s de lo pedido y el otro se detiene demasiado pronto), pero la causa es la misma: <strong class="text-amber-400">el modelo estêÂ¡ obedeciendo lo que escribiste, no lo que querêÂ­as</strong>. Si tu texto todavêÂ­a describe pasos, el modelo ejecuta pasos. Si describe lêÂ­mites estrictos, se detiene en el lêÂ­mite. Lo que falta no son mêÂ¡s instrucciones: es expresar la intenciêÂ³n de una forma que el modelo pueda completar por su cuenta.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-4-t1-p5">El 5/set/2026, el equipo de experiencia para desarrolladores de Codex, en OpenAI, publicêÂ³ una guêÂ­a en la que recomendaba a sus propios usuarios "dejar de sobreingenierizar los prompts": las skills, los archivos de instrucciones y las solicitudes de tareas acumularon "grasa: el apoyo que un modelo dêÂ©bil necesitaba y uno fuerte no necesita". Por su parte, Anthropic recomienda lo mismo con otras palabras: revisa las instrucciones antiguas y <strong class="text-amber-400">elimina lo que el comportamiento predeterminado ya hace mejor</strong>.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-4-t1-p6">Para este curso, la noticia es buena. Los 5 pilares del dêÂ­a 2 no desaparecen: ellos <strong class="text-amber-400">cambian de forma</strong>. El contexto se convierte en <em>fuente de verdad</em> (quêÂ© es autoritativo, no todo lo que sabes). Los objetivos se convierten en <em>resultado + definiciêÂ³n de listo</em>. Las reglas se convierten en <em>lêÂ­mites de autoridad</em> (quêÂ© decide por su cuenta, dêÂ³nde se detiene). La memoria se convierte en <em>archivo de lecciones</em> que el modelo lee y escribe. La validaciêÂ³n se convierte en <em>verificaciêÂ³n con evidencia</em> antes de declarar que terminêÂ³. Eso es lo que vamos a crear hoy.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-4-t1-p7">Una advertencia honesta: todo esto tiene fecha. Los dos modelos llevan menos de una semana en uso mientras escribimos, y su comportamiento aêÂºn se estêÂ¡ midiendo. Lo que no cambia es el mêÂ©todo: <strong class="text-amber-400">con cada cambio de generaciêÂ³n, vuelves a auditar lo que escribiste</strong>. Este dêÂ­a enseêÂ±a el mêÂ©todo con los hechos de sep/2026 como caso.</p>
 </div>
 <!-- SVG A: antes/depois -->
 <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-5 mb-8 overflow-hidden">
@@ -357,29 +357,29 @@
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-4"><h4 class="font-semibold text-amber-400 text-sm mb-1">Todo tiene fecha</h4><p class="text-xs text-neutral-400">Los datos de este dêÂ­a son vêÂ¡lidos al 5/set/2026. El mêÂ©todo (volver a auditar en cada generaciêÂ³n) es lo que perdura.</p></div>
 </div>
 <div class="flex justify-start mt-7">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done">LeêÂ­do</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span><span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- ====================== TOPICO 2 ====================== -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-4#topico-2" id="topico-2">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-4#topico-2" id="topico-2">
 <div class="flex items-start justify-between gap-4 mb-5">
 <div class="flex items-center gap-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">2</span>
 <h2 class="text-2xl font-bold">ê¢Å¾â IngenierêÂ­a por sustracciêÂ³n</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
-<div class="ARCKHê-prose">
-<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHê-block="m1-4-t2-p1">Escribir para la nueva generaciêÂ³n es, ante todo, un ejercicio de <strong class="text-amber-400">borrar</strong>. No porque las instrucciones hayan dejado de importar, sino porque ahora cada lêÂ­nea se toma en serio. Una lêÂ­nea inêÂºtil ya no se ignora: se obedece y ocupa el lugar de una lêÂ­nea que sêÂ­ importaba.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-4-t2-p2">El criterio para decidir es una sola pregunta, hecha lêÂ­nea por lêÂ­nea: <strong class="text-amber-400">ê¢â¬ÅêÂ¿el modelo que uso hoy todavêÂ­a necesita esto?ê¢â¬Â</strong> Si la lêÂ­nea existe porque un modelo de 2024 se olvidaba de ejecutar pruebas y el de 2026 las ejecuta sin que se lo pidas, se elimina. Si existe porque la acciêÂ³n es realmente peligrosa (borrar datos, publicar en producciêÂ³n, gastar dinero), se mantiene y recibe el nombre correcto: frontera, no paso.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-4-t2-p3">Los objetivos de recorte mêÂ¡s comunes, segêÂºn las guêÂ­as de ambas empresas: (1) <strong class="text-amber-400">rituales obligatorios</strong> ("lee toda la documentaciêÂ³n antes de hacer cualquier cambio"); (2) <strong class="text-amber-400">recordatorios de lo obvio</strong> ("ejecuta las pruebas", "no inventes"); (3) <strong class="text-amber-400">ê¢â¬Åpide permisoê¢â¬Â</strong> genêÂ©rico, creado despuêÂ©s de un susto con un modelo antiguo; (4) <strong class="text-amber-400">reglas de formato</strong> en ambos sentidos: Fable 5.1 ya usa menos negrita y listas que las versiones anteriores, asêÂ­ que êÂ«nunca uses viêÂ±etasêÂ» hoy elimina una estructura que harêÂ­a falta; (5) <strong class="text-amber-400">ê¢â¬Åmuestra tu razonamientoê¢â¬Â</strong> ê¢â¬â en Fable esto incluso puede activar una negativa por extracciêÂ³n del razonamiento; si necesitas ver el progreso, pide actualizaciones del progreso, no la transcripciêÂ³n del pensamiento.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-4-t2-p4">Las Skills y los archivos de instrucciones del proyecto (CLAUDE.md, AGENTS.md) sufren el mismo problema, con un agravante: son globales. Una lêÂ­nea deficiente allêÂ­ contamina todas las tareas. La recomendaciêÂ³n de la guêÂ­a de Codex es directa: descripciones de skills breves y con <strong class="text-amber-400">un disparador especêÂ­fico</strong> ("êÂºsala al revisar un archivo de migraciêÂ³n de base de datos, no para consultas generales") en lugar de "êÂºsala siempre que haya algo relacionado con bases de datos". Las skills que se superponen se consolidan; las que vuelcan todo el flujo se convierten en un enrutador con los detalles en un archivo aparte.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-4-t2-p5">Sustraer no significa quedarse sin nada. La regla de la guêÂ­a de Fable es: una <strong class="text-amber-400">instrucciêÂ³n breve de intenciêÂ³n</strong> reemplaza la lista de comportamientos. En vez de enumerar "no hagas un PR largo, no comentes lêÂ­nea por lêÂ­nea, no listes opciones que no vas a seguir", se escribe una frase: "Empieza por el resultado; los detalles y la justificaciêÂ³n vienen despuêÂ©s; para acortar, elimina lo que no cambie la decisiêÂ³n del lector, no lo comprimas en fragmentos." El modelo generaliza.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-4-t2-p6">êÂ¿Y quêÂ© ocupa el lugar de lo que saliêÂ³? <strong class="text-amber-400">Permisos explêÂ­citos para flujos seguros y repetibles</strong>. êÂ«Las pruebas locales usan datos descartables y no tocan producciêÂ³n: ejecêÂºtalas, corrige lo que haya roto el cambio y vuelve a ejecutarlas sin pedir aprobaciêÂ³n en cada pasoêÂ». Eso es lo contrario de una muleta: en vez de frenar, da libertad dentro de una barrera que têÂº diseêÂ±aste.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-4-t2-p7">Un detalle que cambia la forma de probar: ambas casas dicen que el mismo prompt <strong class="text-amber-400">se comporta de forma diferente en cada nivel de esfuerzo</strong> y en cada generaciêÂ³n. Entonces, la auditorêÂ­a no termina con el corte: termina ejecutando el caso real despuêÂ©s del corte y comparêÂ¡ndolo con el de antes. Restar sin volver a ejecutar es hacer conjeturas.</p>
+<div class="ARCKHÉ-prose">
+<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHÉ-block="m1-4-t2-p1">Escribir para la nueva generaciêÂ³n es, ante todo, un ejercicio de <strong class="text-amber-400">borrar</strong>. No porque las instrucciones hayan dejado de importar, sino porque ahora cada lêÂ­nea se toma en serio. Una lêÂ­nea inêÂºtil ya no se ignora: se obedece y ocupa el lugar de una lêÂ­nea que sêÂ­ importaba.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-4-t2-p2">El criterio para decidir es una sola pregunta, hecha lêÂ­nea por lêÂ­nea: <strong class="text-amber-400">ê¢â¬ÅêÂ¿el modelo que uso hoy todavêÂ­a necesita esto?ê¢â¬Â</strong> Si la lêÂ­nea existe porque un modelo de 2024 se olvidaba de ejecutar pruebas y el de 2026 las ejecuta sin que se lo pidas, se elimina. Si existe porque la acciêÂ³n es realmente peligrosa (borrar datos, publicar en producciêÂ³n, gastar dinero), se mantiene y recibe el nombre correcto: frontera, no paso.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-4-t2-p3">Los objetivos de recorte mêÂ¡s comunes, segêÂºn las guêÂ­as de ambas empresas: (1) <strong class="text-amber-400">rituales obligatorios</strong> ("lee toda la documentaciêÂ³n antes de hacer cualquier cambio"); (2) <strong class="text-amber-400">recordatorios de lo obvio</strong> ("ejecuta las pruebas", "no inventes"); (3) <strong class="text-amber-400">ê¢â¬Åpide permisoê¢â¬Â</strong> genêÂ©rico, creado despuêÂ©s de un susto con un modelo antiguo; (4) <strong class="text-amber-400">reglas de formato</strong> en ambos sentidos: Fable 5.1 ya usa menos negrita y listas que las versiones anteriores, asêÂ­ que êÂ«nunca uses viêÂ±etasêÂ» hoy elimina una estructura que harêÂ­a falta; (5) <strong class="text-amber-400">ê¢â¬Åmuestra tu razonamientoê¢â¬Â</strong> ê¢â¬â en Fable esto incluso puede activar una negativa por extracciêÂ³n del razonamiento; si necesitas ver el progreso, pide actualizaciones del progreso, no la transcripciêÂ³n del pensamiento.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-4-t2-p4">Las Skills y los archivos de instrucciones del proyecto (CLAUDE.md, AGENTS.md) sufren el mismo problema, con un agravante: son globales. Una lêÂ­nea deficiente allêÂ­ contamina todas las tareas. La recomendaciêÂ³n de la guêÂ­a de Codex es directa: descripciones de skills breves y con <strong class="text-amber-400">un disparador especêÂ­fico</strong> ("êÂºsala al revisar un archivo de migraciêÂ³n de base de datos, no para consultas generales") en lugar de "êÂºsala siempre que haya algo relacionado con bases de datos". Las skills que se superponen se consolidan; las que vuelcan todo el flujo se convierten en un enrutador con los detalles en un archivo aparte.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-4-t2-p5">Sustraer no significa quedarse sin nada. La regla de la guêÂ­a de Fable es: una <strong class="text-amber-400">instrucciêÂ³n breve de intenciêÂ³n</strong> reemplaza la lista de comportamientos. En vez de enumerar "no hagas un PR largo, no comentes lêÂ­nea por lêÂ­nea, no listes opciones que no vas a seguir", se escribe una frase: "Empieza por el resultado; los detalles y la justificaciêÂ³n vienen despuêÂ©s; para acortar, elimina lo que no cambie la decisiêÂ³n del lector, no lo comprimas en fragmentos." El modelo generaliza.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-4-t2-p6">êÂ¿Y quêÂ© ocupa el lugar de lo que saliêÂ³? <strong class="text-amber-400">Permisos explêÂ­citos para flujos seguros y repetibles</strong>. êÂ«Las pruebas locales usan datos descartables y no tocan producciêÂ³n: ejecêÂºtalas, corrige lo que haya roto el cambio y vuelve a ejecutarlas sin pedir aprobaciêÂ³n en cada pasoêÂ». Eso es lo contrario de una muleta: en vez de frenar, da libertad dentro de una barrera que têÂº diseêÂ±aste.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-4-t2-p7">Un detalle que cambia la forma de probar: ambas casas dicen que el mismo prompt <strong class="text-amber-400">se comporta de forma diferente en cada nivel de esfuerzo</strong> y en cada generaciêÂ³n. Entonces, la auditorêÂ­a no termina con el corte: termina ejecutando el caso real despuêÂ©s del corte y comparêÂ¡ndolo con el de antes. Restar sin volver a ejecutar es hacer conjeturas.</p>
 </div>
 <!-- checklist de auditoria -->
 <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wide mb-4">Lista de verificaciêÂ³n de auditorêÂ­a por sustracciêÂ³n</h3>
@@ -437,29 +437,29 @@
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-4"><h4 class="font-semibold text-amber-400 text-sm mb-1">Se cortêÂ³, vuelve a ejecutar</h4><p class="text-xs text-neutral-400">El comportamiento cambia segêÂºn la generaciêÂ³n y el nivel de esfuerzo. La auditorêÂ­a solo termina cuando vuelves a ejecutar el caso real.</p></div>
 </div>
 <div class="flex justify-start mt-7">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done">LeêÂ­do</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span><span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- ====================== TOPICO 3 ====================== -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-4#topico-3" id="topico-3">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-4#topico-3" id="topico-3">
 <div class="flex items-start justify-between gap-4 mb-5">
 <div class="flex items-center gap-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">3</span>
 <h2 class="text-2xl font-bold">ê°Å¸Å¡Â§ Fronteras, no pasos</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
-<div class="ARCKHê-prose">
-<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHê-block="m1-4-t3-p1">El dêÂ­a 2, el pilar Reglas respondêÂ­a êÂ«quêÂ© no puede hacer la IAêÂ». En la nueva generaciêÂ³n responde una pregunta mêÂ¡s precisa: <strong class="text-amber-400">hasta dêÂ³nde decide por su cuenta y en quêÂ© situaciêÂ³n exacta se detiene y te llama</strong>. Es el pilar Autoridad. Quedarse corto bloquea el trabajo; excederse genera acciones que nadie pidiêÂ³.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-4-t3-p2">Los dos modelos nuevos muestran los dos lados del error. SegêÂºn la guêÂ­a oficial, Fable êÂ«puede realizar ocasionalmente acciones que no se le pidieronêÂ»: redactar un correo que nadie pidiêÂ³, crear una copia de seguridad por precauciêÂ³n, corregir un error cercano que la tarea no mencionaba. Astra hace lo contrario: <strong class="text-amber-400">ê¢â¬Årespeta tus lêÂ­mites y puedes detenerte aunque preferirêÂ­as continuarê¢â¬Â</strong>, en la descripciêÂ³n del equipo de Codex. Una barrera escrita para corregir un modelo desobediente se convierte, en un modelo obediente, en una pausa indeseada.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-4-t3-p3">La soluciêÂ³n no es borrar los lêÂ­mites ni multiplicarlos: es <strong class="text-amber-400">redefinir el alcance</strong>. La guêÂ­a de Fable resume en una frase lo que un prompt de 2025 decêÂ­a en veinte: êÂ«Detente para consultar al usuario solo cuando el trabajo realmente lo requiera: una acciêÂ³n destructiva o irreversible, un cambio real de alcance o un dato que solo êÂ©l tiene. Si te encuentras con uno de esos casos, pregunta y termina el turno, en vez de terminar con una promesaêÂ». Son las <strong class="text-amber-400">tres paradas</strong>. Todo lo que no sea una de ellas ê¢â¬âacciones reversibles que se desprenden del pedidoê¢â¬â sigue adelante sin preguntar.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-4-t3-p4">Por el lado de Astra, la instrucciêÂ³n reflejada: <strong class="text-amber-400">ê¢â¬Åinfiere la intenciêÂ³n a partir de lo que ya tienes, enumera tus suposiciones al principio y continêÂºa basêÂ¡ndote en ellasê¢â¬Â</strong>. FêÂ­jate en que no dice êÂ«nunca preguntesêÂ»: eso obliga a adivinar cuando falta una decisiêÂ³n real. Se trata de redirigir la pregunta: en vez de detenerse, el modelo declara lo que asumiêÂ³ y continêÂºa. TêÂº mantienes la visibilidad sin que el trabajo se trabe. Las guêÂ­as tambiêÂ©n sugieren dejar explêÂ­cito que las acciones de lectura, revisiêÂ³n y las reversibles ya tienen autorizaciêÂ³n implêÂ­cita.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-4-t3-p5">Por el lado de Fable, tambiêÂ©n estêÂ¡ el lêÂ­mite contra el exceso de la guêÂ­a oficial: êÂ«Si, al trabajar, encuentras un bug preexistente o un comportamiento que la tarea no menciona, <strong class="text-amber-400">no corrijas ni amplêÂ­es en este cambio</strong>; repêÂ³rtalo como pendiente en el resumen. Cuando la tarea sea ambigua, implementa la interpretaciêÂ³n que mejor respalde el texto, declara la suposiciêÂ³n y no construyas para las otras interpretaciones." Y la distinciêÂ³n que vale oro en operaciones: cuando el usuario estêÂ¡ <em>describiendo</em> un problema o pensando en voz alta, el entregable es la evaluaciêÂ³n: repêÂ³rtala y detente; no apliques la correcciêÂ³n antes de que te la pidan.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-4-t3-p6">Hay una segunda razêÂ³n para escribir las fronteras con cuidado, y es la seguridad. Una lectura de terceros que circulêÂ³ esta semana lo resume bien: <strong class="text-amber-400">ê¢â¬Åun prompt representa una intenciêÂ³n; un permiso representa una imposiciêÂ³nê¢â¬Â</strong>. Cuanto mêÂ¡s potente es el modelo, menos sirve êÂ«el prompt dijo que no lo hicieraêÂ» como control. Los lêÂ­mites de alto riesgo (deploy, borrar, pagar) tambiêÂ©n deben existir fuera del texto: en los permisos de la herramienta, el acceso y el entorno. El prompt indica dêÂ³nde parar; el entorno lo garantiza.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-4-t3-p7">La prueba del pilar Autoridad es sencilla: lee tu lista de reglas y clasifica cada una como <strong class="text-amber-400">detenciêÂ³n</strong> (una de las tres), <strong class="text-amber-400">permiso</strong> (flujo seguro habilitado) o <strong class="text-amber-400">muleta</strong> (regla que existe por un modelo antiguo). La primera se queda y obtiene una garantêÂ­a en el entorno. La segunda se queda y da libertad. La tercera se elimina.</p>
+<div class="ARCKHÉ-prose">
+<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHÉ-block="m1-4-t3-p1">El dêÂ­a 2, el pilar Reglas respondêÂ­a êÂ«quêÂ© no puede hacer la IAêÂ». En la nueva generaciêÂ³n responde una pregunta mêÂ¡s precisa: <strong class="text-amber-400">hasta dêÂ³nde decide por su cuenta y en quêÂ© situaciêÂ³n exacta se detiene y te llama</strong>. Es el pilar Autoridad. Quedarse corto bloquea el trabajo; excederse genera acciones que nadie pidiêÂ³.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-4-t3-p2">Los dos modelos nuevos muestran los dos lados del error. SegêÂºn la guêÂ­a oficial, Fable êÂ«puede realizar ocasionalmente acciones que no se le pidieronêÂ»: redactar un correo que nadie pidiêÂ³, crear una copia de seguridad por precauciêÂ³n, corregir un error cercano que la tarea no mencionaba. Astra hace lo contrario: <strong class="text-amber-400">ê¢â¬Årespeta tus lêÂ­mites y puedes detenerte aunque preferirêÂ­as continuarê¢â¬Â</strong>, en la descripciêÂ³n del equipo de Codex. Una barrera escrita para corregir un modelo desobediente se convierte, en un modelo obediente, en una pausa indeseada.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-4-t3-p3">La soluciêÂ³n no es borrar los lêÂ­mites ni multiplicarlos: es <strong class="text-amber-400">redefinir el alcance</strong>. La guêÂ­a de Fable resume en una frase lo que un prompt de 2025 decêÂ­a en veinte: êÂ«Detente para consultar al usuario solo cuando el trabajo realmente lo requiera: una acciêÂ³n destructiva o irreversible, un cambio real de alcance o un dato que solo êÂ©l tiene. Si te encuentras con uno de esos casos, pregunta y termina el turno, en vez de terminar con una promesaêÂ». Son las <strong class="text-amber-400">tres paradas</strong>. Todo lo que no sea una de ellas ê¢â¬âacciones reversibles que se desprenden del pedidoê¢â¬â sigue adelante sin preguntar.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-4-t3-p4">Por el lado de Astra, la instrucciêÂ³n reflejada: <strong class="text-amber-400">ê¢â¬Åinfiere la intenciêÂ³n a partir de lo que ya tienes, enumera tus suposiciones al principio y continêÂºa basêÂ¡ndote en ellasê¢â¬Â</strong>. FêÂ­jate en que no dice êÂ«nunca preguntesêÂ»: eso obliga a adivinar cuando falta una decisiêÂ³n real. Se trata de redirigir la pregunta: en vez de detenerse, el modelo declara lo que asumiêÂ³ y continêÂºa. TêÂº mantienes la visibilidad sin que el trabajo se trabe. Las guêÂ­as tambiêÂ©n sugieren dejar explêÂ­cito que las acciones de lectura, revisiêÂ³n y las reversibles ya tienen autorizaciêÂ³n implêÂ­cita.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-4-t3-p5">Por el lado de Fable, tambiêÂ©n estêÂ¡ el lêÂ­mite contra el exceso de la guêÂ­a oficial: êÂ«Si, al trabajar, encuentras un bug preexistente o un comportamiento que la tarea no menciona, <strong class="text-amber-400">no corrijas ni amplêÂ­es en este cambio</strong>; repêÂ³rtalo como pendiente en el resumen. Cuando la tarea sea ambigua, implementa la interpretaciêÂ³n que mejor respalde el texto, declara la suposiciêÂ³n y no construyas para las otras interpretaciones." Y la distinciêÂ³n que vale oro en operaciones: cuando el usuario estêÂ¡ <em>describiendo</em> un problema o pensando en voz alta, el entregable es la evaluaciêÂ³n: repêÂ³rtala y detente; no apliques la correcciêÂ³n antes de que te la pidan.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-4-t3-p6">Hay una segunda razêÂ³n para escribir las fronteras con cuidado, y es la seguridad. Una lectura de terceros que circulêÂ³ esta semana lo resume bien: <strong class="text-amber-400">ê¢â¬Åun prompt representa una intenciêÂ³n; un permiso representa una imposiciêÂ³nê¢â¬Â</strong>. Cuanto mêÂ¡s potente es el modelo, menos sirve êÂ«el prompt dijo que no lo hicieraêÂ» como control. Los lêÂ­mites de alto riesgo (deploy, borrar, pagar) tambiêÂ©n deben existir fuera del texto: en los permisos de la herramienta, el acceso y el entorno. El prompt indica dêÂ³nde parar; el entorno lo garantiza.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-4-t3-p7">La prueba del pilar Autoridad es sencilla: lee tu lista de reglas y clasifica cada una como <strong class="text-amber-400">detenciêÂ³n</strong> (una de las tres), <strong class="text-amber-400">permiso</strong> (flujo seguro habilitado) o <strong class="text-amber-400">muleta</strong> (regla que existe por un modelo antiguo). La primera se queda y obtiene una garantêÂ­a en el entorno. La segunda se queda y da libertad. La tercera se elimina.</p>
 </div>
 <!-- SVG B: zona de autonomia -->
 <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-5 mb-8 overflow-hidden">
@@ -537,29 +537,29 @@
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-4"><h4 class="font-semibold text-amber-400 text-sm mb-1">IntenciêÂ³n ê¢â°Â  imposiciêÂ³n</h4><p class="text-xs text-neutral-400">El prompt indica dêÂ³nde detenerse; los permisos y el acceso lo garantizan. Cuanto mêÂ¡s potente es el modelo, menos sirve "le dije que no lo hiciera" como control.</p></div>
 </div>
 <div class="flex justify-start mt-7">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done">LeêÂ­do</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span><span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- ====================== TOPICO 4 ====================== -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-4#topico-4" id="topico-4">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-4#topico-4" id="topico-4">
 <div class="flex items-start justify-between gap-4 mb-5">
 <div class="flex items-center gap-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">4</span>
 <h2 class="text-2xl font-bold">ê°Å¸ÂÂ DefiniciêÂ³n de listo y verificaciêÂ³n con evidencia</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
-<div class="ARCKHê-prose">
-<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHê-block="m1-4-t4-p1">Si el modelo se encarga del êÂ«cêÂ³moêÂ», la parte mêÂ¡s valiosa de tu texto pasa a ser la <strong class="text-amber-400">lêÂ­nea de meta</strong>. Una guêÂ­a sobre Astra lo resume asêÂ­: êÂ«el mejor prompt define una lêÂ­nea de llegada: dice quêÂ© resultado producir, quêÂ© evidencia controla la respuesta, quêÂ© puede decidir por su cuenta, cêÂ³mo se estructura el entregable y quêÂ© debe revisarse antes de terminarêÂ». Las dos êÂºltimas partes ê¢â¬â <em>listo</em> e <em>verificaciêÂ³n</em> ê¢â¬â son lo que distingue un prompt que devuelve trabajo de uno que devuelve una pregunta.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-4-t4-p2"><strong class="text-amber-400">DefiniciêÂ³n de listo</strong> es la prueba que <em>têÂº</em> lo aplicarêÂ­as antes de aceptar. No es êÂ«un buen informeêÂ»; es êÂ«los totales coinciden con la hoja de cêÂ¡lculo, variaciêÂ³n respecto de la semana anterior, tres elementos con una acciêÂ³nêÂ». Escrita asêÂ­, cumple tres funciones al mismo tiempo: le da al modelo el criterio para saber cuêÂ¡ndo detenerse, evita que se detenga demasiado pronto (Astra) o que continêÂºe de mêÂ¡s (Fable), y se convierte en la lista de verificaciêÂ³n para la validaciêÂ³n del dêÂ­a 3 sin trabajo adicional.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-4-t4-p3"><strong class="text-amber-400">VerificaciêÂ³n con evidencia</strong> aborda un problema que se hizo mêÂ¡s visible precisamente porque ahora los modelos funcionan durante horas: el informe de progreso inventado. La guêÂ­a de Fable incluye la instrucciêÂ³n que, en las pruebas de Anthropic, êÂ«prêÂ¡cticamente eliminêÂ³êÂ» esto: êÂ«Antes de informar sobre el progreso, audita cada afirmaciêÂ³n comparêÂ¡ndola con el resultado de una herramienta de esta sesiêÂ³n. Informa solo del trabajo para el que puedas seêÂ±alar evidencia; si algo aêÂºn no se verificêÂ³, dilo explêÂ­citamente. Si las pruebas fallaron, dilo junto con el resultado; si se omitiêÂ³ un paso, dilo; cuando algo estêÂ© hecho y verificado, afêÂ­rmalo sin reservasêÂ».</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-4-t4-p4">Hay un par de trampas nuevas. La primera, del lado de Astra: <strong class="text-amber-400">reconocer que podrêÂ­a hacerlo no significa haberlo hecho</strong>. Sin esto por escrito, a veces responde con un plan competente y se detiene. La segunda advertencia, de Fable 5.1: en tareas largas y asêÂ­ncronas, puede terminar el turno describiendo el siguiente paso (êÂ«despuêÂ©s voy aê¢â¬Â¦êÂ») o pidiendo permiso para algo que el pedido ya incluêÂ­a (êÂ«êÂ¿lo aplico?êÂ»). La guêÂ­a oficial indica cêÂ³mo cerrar: êÂ«Antes de terminar, vuelve a leer tu êÂºltimo pêÂ¡rrafo. Si es un plan, una pregunta o una promesa sobre trabajo pendiente, haz ese trabajo ahoraêÂ». Esto no aplica al trabajo en pareja en vivo: aplica cuando no estêÂ¡s mirando.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-4-t4-p5">Una verificaciêÂ³n aêÂºn mejor es la que <strong class="text-amber-400">no la realiza quien la produjo</strong>. La guêÂ­a de Fable es explêÂ­cita: êÂ«los verificadores independientes, con contexto limpio, suelen superar a la autocrêÂ­ticaêÂ». En trabajos largos, la instrucciêÂ³n es establecer un ritmo: êÂ«Define un mêÂ©todo para revisar tu propio trabajo cada [intervalo]; ejecêÂºtalo y compêÂ¡ralo con la especificaciêÂ³n usando subagentesêÂ». Si no usas subagentes, el equivalente es el dêÂ­a 3: otra persona u otra sesiêÂ³n ejecuta la lista de verificaciêÂ³n.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-4-t4-p6">Junta las piezas y tendrêÂ¡s la estructura que las guêÂ­as de Astra llaman <strong class="text-amber-400">prompt de seis partes</strong>, y que es, en la prêÂ¡ctica, nuestra Ficha del dêÂ­a 2 actualizada: Resultado êÂ· Fuente de verdad êÂ· Restricciones êÂ· Autoridad êÂ· Contrato de salida êÂ· VerificaciêÂ³n. êÂ«ResultadoêÂ» evita el anêÂ¡lisis sin rumbo; êÂ«fuente de verdadêÂ» controla la evidencia; êÂ«restriccionesêÂ» delimitan la soluciêÂ³n; êÂ«autoridadêÂ» reduce las pausas innecesarias; êÂ«contrato de salidaêÂ» hace que el resultado sea usable; êÂ«verificaciêÂ³nêÂ» define cuêÂ¡ndo estêÂ¡ listo.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-4-t4-p7">Una nota sobre las fuentes que sirve para cualquier cosa que use bêÂºsquedas: Fable 5.1, con un nivel de esfuerzo bajo, tiende a responder de memoria en vez de buscar. Cuando el tema cambia rêÂ¡pido (los modelos de IA son el ejemplo que da esta misma guêÂ­a), indica que <strong class="text-amber-400">reconocer un nombre no significa conocer su estado actual</strong> y que debe buscar antes de responder. Es una definiciêÂ³n de listo para la investigaciêÂ³n: estar listo incluye haber verificado.</p>
+<div class="ARCKHÉ-prose">
+<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHÉ-block="m1-4-t4-p1">Si el modelo se encarga del êÂ«cêÂ³moêÂ», la parte mêÂ¡s valiosa de tu texto pasa a ser la <strong class="text-amber-400">lêÂ­nea de meta</strong>. Una guêÂ­a sobre Astra lo resume asêÂ­: êÂ«el mejor prompt define una lêÂ­nea de llegada: dice quêÂ© resultado producir, quêÂ© evidencia controla la respuesta, quêÂ© puede decidir por su cuenta, cêÂ³mo se estructura el entregable y quêÂ© debe revisarse antes de terminarêÂ». Las dos êÂºltimas partes ê¢â¬â <em>listo</em> e <em>verificaciêÂ³n</em> ê¢â¬â son lo que distingue un prompt que devuelve trabajo de uno que devuelve una pregunta.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-4-t4-p2"><strong class="text-amber-400">DefiniciêÂ³n de listo</strong> es la prueba que <em>têÂº</em> lo aplicarêÂ­as antes de aceptar. No es êÂ«un buen informeêÂ»; es êÂ«los totales coinciden con la hoja de cêÂ¡lculo, variaciêÂ³n respecto de la semana anterior, tres elementos con una acciêÂ³nêÂ». Escrita asêÂ­, cumple tres funciones al mismo tiempo: le da al modelo el criterio para saber cuêÂ¡ndo detenerse, evita que se detenga demasiado pronto (Astra) o que continêÂºe de mêÂ¡s (Fable), y se convierte en la lista de verificaciêÂ³n para la validaciêÂ³n del dêÂ­a 3 sin trabajo adicional.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-4-t4-p3"><strong class="text-amber-400">VerificaciêÂ³n con evidencia</strong> aborda un problema que se hizo mêÂ¡s visible precisamente porque ahora los modelos funcionan durante horas: el informe de progreso inventado. La guêÂ­a de Fable incluye la instrucciêÂ³n que, en las pruebas de Anthropic, êÂ«prêÂ¡cticamente eliminêÂ³êÂ» esto: êÂ«Antes de informar sobre el progreso, audita cada afirmaciêÂ³n comparêÂ¡ndola con el resultado de una herramienta de esta sesiêÂ³n. Informa solo del trabajo para el que puedas seêÂ±alar evidencia; si algo aêÂºn no se verificêÂ³, dilo explêÂ­citamente. Si las pruebas fallaron, dilo junto con el resultado; si se omitiêÂ³ un paso, dilo; cuando algo estêÂ© hecho y verificado, afêÂ­rmalo sin reservasêÂ».</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-4-t4-p4">Hay un par de trampas nuevas. La primera, del lado de Astra: <strong class="text-amber-400">reconocer que podrêÂ­a hacerlo no significa haberlo hecho</strong>. Sin esto por escrito, a veces responde con un plan competente y se detiene. La segunda advertencia, de Fable 5.1: en tareas largas y asêÂ­ncronas, puede terminar el turno describiendo el siguiente paso (êÂ«despuêÂ©s voy aê¢â¬Â¦êÂ») o pidiendo permiso para algo que el pedido ya incluêÂ­a (êÂ«êÂ¿lo aplico?êÂ»). La guêÂ­a oficial indica cêÂ³mo cerrar: êÂ«Antes de terminar, vuelve a leer tu êÂºltimo pêÂ¡rrafo. Si es un plan, una pregunta o una promesa sobre trabajo pendiente, haz ese trabajo ahoraêÂ». Esto no aplica al trabajo en pareja en vivo: aplica cuando no estêÂ¡s mirando.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-4-t4-p5">Una verificaciêÂ³n aêÂºn mejor es la que <strong class="text-amber-400">no la realiza quien la produjo</strong>. La guêÂ­a de Fable es explêÂ­cita: êÂ«los verificadores independientes, con contexto limpio, suelen superar a la autocrêÂ­ticaêÂ». En trabajos largos, la instrucciêÂ³n es establecer un ritmo: êÂ«Define un mêÂ©todo para revisar tu propio trabajo cada [intervalo]; ejecêÂºtalo y compêÂ¡ralo con la especificaciêÂ³n usando subagentesêÂ». Si no usas subagentes, el equivalente es el dêÂ­a 3: otra persona u otra sesiêÂ³n ejecuta la lista de verificaciêÂ³n.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-4-t4-p6">Junta las piezas y tendrêÂ¡s la estructura que las guêÂ­as de Astra llaman <strong class="text-amber-400">prompt de seis partes</strong>, y que es, en la prêÂ¡ctica, nuestra Ficha del dêÂ­a 2 actualizada: Resultado êÂ· Fuente de verdad êÂ· Restricciones êÂ· Autoridad êÂ· Contrato de salida êÂ· VerificaciêÂ³n. êÂ«ResultadoêÂ» evita el anêÂ¡lisis sin rumbo; êÂ«fuente de verdadêÂ» controla la evidencia; êÂ«restriccionesêÂ» delimitan la soluciêÂ³n; êÂ«autoridadêÂ» reduce las pausas innecesarias; êÂ«contrato de salidaêÂ» hace que el resultado sea usable; êÂ«verificaciêÂ³nêÂ» define cuêÂ¡ndo estêÂ¡ listo.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-4-t4-p7">Una nota sobre las fuentes que sirve para cualquier cosa que use bêÂºsquedas: Fable 5.1, con un nivel de esfuerzo bajo, tiende a responder de memoria en vez de buscar. Cuando el tema cambia rêÂ¡pido (los modelos de IA son el ejemplo que da esta misma guêÂ­a), indica que <strong class="text-amber-400">reconocer un nombre no significa conocer su estado actual</strong> y que debe buscar antes de responder. Es una definiciêÂ³n de listo para la investigaciêÂ³n: estar listo incluye haber verificado.</p>
 </div>
 <!-- SVG C: linha de chegada -->
 <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-5 mb-8 overflow-hidden">
@@ -635,29 +635,29 @@
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-4"><h4 class="font-semibold text-amber-400 text-sm mb-1">Prompt de seis partes</h4><p class="text-xs text-neutral-400">Resultado êÂ· Fuente de verdad êÂ· Restricciones êÂ· Autoridad êÂ· Contrato de salida êÂ· VerificaciêÂ³n. Es la Ficha del dêÂ­a 2, actualizada.</p></div>
 </div>
 <div class="flex justify-start mt-7">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done">LeêÂ­do</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span><span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- ====================== TOPICO 5 ====================== -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-4#topico-5" id="topico-5">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-4#topico-5" id="topico-5">
 <div class="flex items-start justify-between gap-4 mb-5">
 <div class="flex items-center gap-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">5</span>
 <h2 class="text-2xl font-bold">ê°Å¸Å½Å¡ê¯Â¸Â Esfuerzo, memoria y trabajo prolongado</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
-<div class="ARCKHê-prose">
-<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHê-block="m1-4-t5-p1">Cuando el modelo se ocupa del êÂ«cêÂ³moêÂ», te quedan tres botones que todavêÂ­a controlas y que la generaciêÂ³n anterior no tenêÂ­a de la misma manera: <strong class="text-amber-400">cuêÂ¡nto piensa</strong> (nivel de esfuerzo), <strong class="text-amber-400">lo que recuerda entre rondas</strong> (memoria en archivo) y <strong class="text-amber-400">cêÂ³mo te mantiene informado</strong> en trabajos que duran horas. Los tres sustituyen un montêÂ³n de instrucciones antiguas.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-4-t5-p2"><strong class="text-amber-400">El esfuerzo es el control principal.</strong> Las dos casas usan la misma escala de cinco niveles ê¢â¬âbajo, medio, alto, extra alto y mêÂ¡ximoê¢â¬â y dicen lo mismo: es el botêÂ³n que intercambia inteligencia por latencia y costo. En Fable 5.1, el nivel predeterminado es alto (en Claude Code) o medio (en el chat), y en nivel medio ofrece lo que Fable 5 ofrecêÂ­a en alto, a menor costo. En nivel bajo, compite en costo con modelos mêÂ¡s pequeêÂ±os y obtiene mejores puntuaciones. La guêÂ­a indica volver a probar la escala con cada generaciêÂ³n: <em>el mismo nombre de nivel no significa la misma cantidad de razonamiento entre modelos</em>. Regla prêÂ¡ctica de las guêÂ­as de Astra: extracciêÂ³n y formato, en nivel bajo; redacciêÂ³n y cambios de rutina, en medio; varios archivos y anêÂ¡lisis prolongado, en alto; refactorizaciêÂ³n amplia, en extra alto; decisiones de arquitectura que vas a ejecutar, en mêÂ¡ximo.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-4-t5-p3">El esfuerzo alto tiene un efecto secundario conocido: en tareas rutinarias, Fable êÂ«puede recopilar contexto y deliberar mêÂ¡s de lo que la tarea necesitaêÂ» y sentirse tentada a arreglar lo que nadie pidiêÂ³. La frase de la guêÂ­a que controla esto reemplaza diez reglas: <strong class="text-amber-400">ê¢â¬ÅNo agregues funcionalidades, refactorices ni introduzcas abstracciones mêÂ¡s allêÂ¡ de lo que exige la tarea. Haz lo mêÂ¡s simple que funcione bien.ê¢â¬Â</strong> Si la tarea termina, pero tarda demasiado, baja el nivel de esfuerzo antes de modificar el prompt.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-4-t5-p4"><strong class="text-amber-400">Memoria se convierte en un archivo ê¢â¬â y el modelo escribe en êÂ©l.</strong> El pilar Memoria del dêÂ­a 2 era lo que guardabas para que la IA lo leyera. Ahora Fable êÂ«se desempeêÂ±a especialmente bien cuando puede registrar lecciones de rondas anteriores y consultarlasêÂ». La instrucciêÂ³n oficial cabe en tres lêÂ­neas: êÂ«Guarda una lecciêÂ³n por archivo con un resumen de una lêÂ­nea al principio. Registra correcciones y enfoques confirmados, incluido por quêÂ© fueron importantes. No guardes lo que ya registran el repositorio o el historial; actualiza la nota existente en vez de duplicarla; elimina las notas que resulten ser incorrectasêÂ». Y para empezar: êÂ«Reflexiona sobre nuestras sesiones anteriores, identifica temas y lecciones y guêÂ¡rdalos en [carpeta]êÂ». Es el plan de mejora continua del dêÂ­a 3, solo que quien escribe el registro es el sistema.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-4-t5-p5"><strong class="text-amber-400">El trabajo largo requiere ritmo, no vigilancia.</strong> Fable 5.1 escribe <em>menos</em> actualizaciones durante las ejecuciones largas que Fable 5: el usuario ve al agente desaparecer durante minutos. La guêÂ­a indica primero borrar las lêÂ­neas antiguas que suprimêÂ­an la narraciêÂ³n (êÂ«guêÂ¡rdalo todo para la respuesta finalêÂ») y solo entonces pedir: êÂ«Antes de empezar, di en una lêÂ­nea quêÂ© vas a hacer; da actualizaciones breves mientras trabajas; termina con un resumen que se sostenga por sêÂ­ soloêÂ». Para los agentes que funcionan sin supervisiêÂ³n, tambiêÂ©n existe la herramienta de êÂ«enviar al usuarioêÂ», que entrega un mensaje intacto a mitad de la ejecuciêÂ³n; pero el modelo rara vez la usa si el prompt no se lo indica.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-4-t5-p6"><strong class="text-amber-400">Delegar se volviêÂ³ la norma.</strong> Fable envêÂ­a subagentes en paralelo con mêÂ¡s facilidad que las versiones anteriores; la guêÂ­a recomienda usarlos con frecuencia, indicar cuêÂ¡ndo conviene delegar y preferir la comunicaciêÂ³n asêÂ­ncrona: el orquestador sigue trabajando mientras ellos se ejecutan e interviene si alguno se desvêÂ­a. Para ti, que quizêÂ¡ no configures ningêÂºn agente, la lecciêÂ³n es la misma que el dêÂ­a 3: divide el sistema en etapas que puedan ejecutarse en paralelo y separa quiêÂ©n produce de quiêÂ©n verifica.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-4-t5-p7">Por êÂºltimo, el dinero. La 5.1 redujo el precio de lectura de cachêÂ©, y eso es lo que hace que el trabajo largo cueste hasta un 45% menos. Consecuencia prêÂ¡ctica mencionada en la propia guêÂ­a: compactar el historial temprano para ahorrar "puede que ya no sea la mejor opciêÂ³n"; prueba compactarlo mêÂ¡s tarde. Y el viejo consejo del curso sigue vigente: el esfuerzo adecuado para la tarea es el mêÂ­nimo que cumple con la definiciêÂ³n de terminado. EjecêÂºtala en dos niveles y compara con lo que se considera terminado; eso dice mêÂ¡s sobre tu caso que cualquier benchmark.</p>
+<div class="ARCKHÉ-prose">
+<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHÉ-block="m1-4-t5-p1">Cuando el modelo se ocupa del êÂ«cêÂ³moêÂ», te quedan tres botones que todavêÂ­a controlas y que la generaciêÂ³n anterior no tenêÂ­a de la misma manera: <strong class="text-amber-400">cuêÂ¡nto piensa</strong> (nivel de esfuerzo), <strong class="text-amber-400">lo que recuerda entre rondas</strong> (memoria en archivo) y <strong class="text-amber-400">cêÂ³mo te mantiene informado</strong> en trabajos que duran horas. Los tres sustituyen un montêÂ³n de instrucciones antiguas.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-4-t5-p2"><strong class="text-amber-400">El esfuerzo es el control principal.</strong> Las dos casas usan la misma escala de cinco niveles ê¢â¬âbajo, medio, alto, extra alto y mêÂ¡ximoê¢â¬â y dicen lo mismo: es el botêÂ³n que intercambia inteligencia por latencia y costo. En Fable 5.1, el nivel predeterminado es alto (en Claude Code) o medio (en el chat), y en nivel medio ofrece lo que Fable 5 ofrecêÂ­a en alto, a menor costo. En nivel bajo, compite en costo con modelos mêÂ¡s pequeêÂ±os y obtiene mejores puntuaciones. La guêÂ­a indica volver a probar la escala con cada generaciêÂ³n: <em>el mismo nombre de nivel no significa la misma cantidad de razonamiento entre modelos</em>. Regla prêÂ¡ctica de las guêÂ­as de Astra: extracciêÂ³n y formato, en nivel bajo; redacciêÂ³n y cambios de rutina, en medio; varios archivos y anêÂ¡lisis prolongado, en alto; refactorizaciêÂ³n amplia, en extra alto; decisiones de arquitectura que vas a ejecutar, en mêÂ¡ximo.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-4-t5-p3">El esfuerzo alto tiene un efecto secundario conocido: en tareas rutinarias, Fable êÂ«puede recopilar contexto y deliberar mêÂ¡s de lo que la tarea necesitaêÂ» y sentirse tentada a arreglar lo que nadie pidiêÂ³. La frase de la guêÂ­a que controla esto reemplaza diez reglas: <strong class="text-amber-400">ê¢â¬ÅNo agregues funcionalidades, refactorices ni introduzcas abstracciones mêÂ¡s allêÂ¡ de lo que exige la tarea. Haz lo mêÂ¡s simple que funcione bien.ê¢â¬Â</strong> Si la tarea termina, pero tarda demasiado, baja el nivel de esfuerzo antes de modificar el prompt.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-4-t5-p4"><strong class="text-amber-400">Memoria se convierte en un archivo ê¢â¬â y el modelo escribe en êÂ©l.</strong> El pilar Memoria del dêÂ­a 2 era lo que guardabas para que la IA lo leyera. Ahora Fable êÂ«se desempeêÂ±a especialmente bien cuando puede registrar lecciones de rondas anteriores y consultarlasêÂ». La instrucciêÂ³n oficial cabe en tres lêÂ­neas: êÂ«Guarda una lecciêÂ³n por archivo con un resumen de una lêÂ­nea al principio. Registra correcciones y enfoques confirmados, incluido por quêÂ© fueron importantes. No guardes lo que ya registran el repositorio o el historial; actualiza la nota existente en vez de duplicarla; elimina las notas que resulten ser incorrectasêÂ». Y para empezar: êÂ«Reflexiona sobre nuestras sesiones anteriores, identifica temas y lecciones y guêÂ¡rdalos en [carpeta]êÂ». Es el plan de mejora continua del dêÂ­a 3, solo que quien escribe el registro es el sistema.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-4-t5-p5"><strong class="text-amber-400">El trabajo largo requiere ritmo, no vigilancia.</strong> Fable 5.1 escribe <em>menos</em> actualizaciones durante las ejecuciones largas que Fable 5: el usuario ve al agente desaparecer durante minutos. La guêÂ­a indica primero borrar las lêÂ­neas antiguas que suprimêÂ­an la narraciêÂ³n (êÂ«guêÂ¡rdalo todo para la respuesta finalêÂ») y solo entonces pedir: êÂ«Antes de empezar, di en una lêÂ­nea quêÂ© vas a hacer; da actualizaciones breves mientras trabajas; termina con un resumen que se sostenga por sêÂ­ soloêÂ». Para los agentes que funcionan sin supervisiêÂ³n, tambiêÂ©n existe la herramienta de êÂ«enviar al usuarioêÂ», que entrega un mensaje intacto a mitad de la ejecuciêÂ³n; pero el modelo rara vez la usa si el prompt no se lo indica.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-4-t5-p6"><strong class="text-amber-400">Delegar se volviêÂ³ la norma.</strong> Fable envêÂ­a subagentes en paralelo con mêÂ¡s facilidad que las versiones anteriores; la guêÂ­a recomienda usarlos con frecuencia, indicar cuêÂ¡ndo conviene delegar y preferir la comunicaciêÂ³n asêÂ­ncrona: el orquestador sigue trabajando mientras ellos se ejecutan e interviene si alguno se desvêÂ­a. Para ti, que quizêÂ¡ no configures ningêÂºn agente, la lecciêÂ³n es la misma que el dêÂ­a 3: divide el sistema en etapas que puedan ejecutarse en paralelo y separa quiêÂ©n produce de quiêÂ©n verifica.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-4-t5-p7">Por êÂºltimo, el dinero. La 5.1 redujo el precio de lectura de cachêÂ©, y eso es lo que hace que el trabajo largo cueste hasta un 45% menos. Consecuencia prêÂ¡ctica mencionada en la propia guêÂ­a: compactar el historial temprano para ahorrar "puede que ya no sea la mejor opciêÂ³n"; prueba compactarlo mêÂ¡s tarde. Y el viejo consejo del curso sigue vigente: el esfuerzo adecuado para la tarea es el mêÂ­nimo que cumple con la definiciêÂ³n de terminado. EjecêÂºtala en dos niveles y compara con lo que se considera terminado; eso dice mêÂ¡s sobre tu caso que cualquier benchmark.</p>
 </div>
 <!-- tabela de esforêÂ§o -->
 <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wide mb-4">Los cinco niveles de esfuerzo (regla prêÂ¡ctica, set/2026)</h3>
@@ -718,29 +718,29 @@
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-4"><h4 class="font-semibold text-amber-400 text-sm mb-1">Ritmo, no vigilancia</h4><p class="text-xs text-neutral-400">Una lêÂ­nea antes, actualizaciones breves durante el proceso, un resumen que se sostenga al final. En trabajos sin supervisiêÂ³n, un mensaje intacto a mitad de la ronda.</p></div>
 </div>
 <div class="flex justify-start mt-7">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done">LeêÂ­do</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span><span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- ====================== TOPICO 6 ====================== -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-4#topico-6" id="topico-6">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-4#topico-6" id="topico-6">
 <div class="flex items-start justify-between gap-4 mb-5">
 <div class="flex items-center gap-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">6</span>
 <h2 class="text-2xl font-bold">ê°Å¸âÂ Proyecto: migrar a la Ficha de IntenciêÂ³n v2</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
-<div class="ARCKHê-prose">
-<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHê-block="m1-4-t6-p1">Terminaste el dêÂ­a 3 con una Ficha del Sistema ejecutada y validada. Hoy no la vas a tirar a la basura: va <strong class="text-amber-400">migrar</strong>. Cada pilar de la Ficha v1 tiene un lugar en la Ficha de IntenciêÂ³n v2, y la migraciêÂ³n es precisamente el ejercicio que muestra quêÂ© era una muleta, quêÂ© era un lêÂ­mite y quêÂ© faltaba. Al final, ejecutas el mismo caso real en ambos formatos y los comparas: esa comparaciêÂ³n demuestra que entendiste el cambio.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-4-t6-p2"><strong class="text-amber-400">Paso 1 ê¢â¬â Audita por sustracciêÂ³n.</strong> Toma la Ficha v1 y el prompt/documento que ejecuta el sistema. LêÂ­nea por lêÂ­nea, pregêÂºntate: êÂ«êÂ¿el modelo de hoy todavêÂ­a necesita esto?êÂ». Marca muletilla, lêÂ­mite o permiso. Borra las muletillas. Anota cuêÂ¡ntas lêÂ­neas eliminaste: esa es tu cifra de deuda pagada.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-4-t6-p3"><strong class="text-amber-400">Paso 2 ê¢â¬â Reescribe Contexto como fuente de verdad.</strong> Del contexto del dêÂ­a 2, separa lo que es <em>autoritativo</em> (el catêÂ¡logo, la tabla de plazos, la polêÂ­tica) en lugar de limitarte a describirlos. Di quêÂ© fuente prevalece si hay un conflicto y quêÂ© hacer cuando falten datos: seêÂ±alar la discrepancia, no inventar.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-4-t6-p4"><strong class="text-amber-400">Paso 3 ê¢â¬â Convierte las Reglas en autoridad.</strong> Escribe quêÂ© decide el sistema por sêÂ­ solo, las tres pausas con ejemplos de tu caso y los lêÂ­mites fijos que quedaron. Para cada pausa de alto riesgo, anota dêÂ³nde se garantiza fuera del texto (acceso, permiso, entorno).</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-4-t6-p5"><strong class="text-amber-400">Paso 4 ê¢â¬â Escribe Listo y VerificaciêÂ³n.</strong> Tu checklist de validaciêÂ³n del dêÂ­a 3 se convierte en la definiciêÂ³n de listo: la prueba que aplicas antes de aceptar. AêÂ±ade el requisito de evidencia ("reporta solo lo que puedas seêÂ±alar; si no lo verificaste, di que no lo verificaste") y separa quiêÂ©n verifica de quiêÂ©n produce.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-4-t6-p6"><strong class="text-amber-400">Paso 5 ê¢â¬â Ajusta el esfuerzo e instala la carpeta de lecciones.</strong> Elige el nivel de esfuerzo segêÂºn el tipo de caso (rutina en medio, interrupciêÂ³n en alto, por ejemplo). Crea la carpeta de aprendizajes con la regla de entrada, actualizaciêÂ³n y descarte, y agrega el primer fallo corregido el dêÂ­a 3.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-4-t6-p7"><strong class="text-amber-400">Paso 6 ê¢â¬â Ejecuta el mismo caso con los dos formatos y compêÂ¡ralos.</strong> Toma el caso real del dêÂ­a 3. EjecêÂºtalo con la Ficha v1 y con la v2, de preferencia con el mismo modelo y, si puedes, con dos modelos (uno de Anthropic y otro de OpenAI). Anota: êÂ¿preguntêÂ³ o hizo? êÂ¿Se detuvo donde debêÂ­a? êÂ¿PasêÂ³ la prueba de Listo? êÂ¿CuêÂ¡ntas lêÂ­neas de instrucciones usêÂ³? Esta tabla comparativa, junto con la Ficha v2 completada, es tu entrega del dêÂ­a 4.</p>
+<div class="ARCKHÉ-prose">
+<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHÉ-block="m1-4-t6-p1">Terminaste el dêÂ­a 3 con una Ficha del Sistema ejecutada y validada. Hoy no la vas a tirar a la basura: va <strong class="text-amber-400">migrar</strong>. Cada pilar de la Ficha v1 tiene un lugar en la Ficha de IntenciêÂ³n v2, y la migraciêÂ³n es precisamente el ejercicio que muestra quêÂ© era una muleta, quêÂ© era un lêÂ­mite y quêÂ© faltaba. Al final, ejecutas el mismo caso real en ambos formatos y los comparas: esa comparaciêÂ³n demuestra que entendiste el cambio.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-4-t6-p2"><strong class="text-amber-400">Paso 1 ê¢â¬â Audita por sustracciêÂ³n.</strong> Toma la Ficha v1 y el prompt/documento que ejecuta el sistema. LêÂ­nea por lêÂ­nea, pregêÂºntate: êÂ«êÂ¿el modelo de hoy todavêÂ­a necesita esto?êÂ». Marca muletilla, lêÂ­mite o permiso. Borra las muletillas. Anota cuêÂ¡ntas lêÂ­neas eliminaste: esa es tu cifra de deuda pagada.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-4-t6-p3"><strong class="text-amber-400">Paso 2 ê¢â¬â Reescribe Contexto como fuente de verdad.</strong> Del contexto del dêÂ­a 2, separa lo que es <em>autoritativo</em> (el catêÂ¡logo, la tabla de plazos, la polêÂ­tica) en lugar de limitarte a describirlos. Di quêÂ© fuente prevalece si hay un conflicto y quêÂ© hacer cuando falten datos: seêÂ±alar la discrepancia, no inventar.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-4-t6-p4"><strong class="text-amber-400">Paso 3 ê¢â¬â Convierte las Reglas en autoridad.</strong> Escribe quêÂ© decide el sistema por sêÂ­ solo, las tres pausas con ejemplos de tu caso y los lêÂ­mites fijos que quedaron. Para cada pausa de alto riesgo, anota dêÂ³nde se garantiza fuera del texto (acceso, permiso, entorno).</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-4-t6-p5"><strong class="text-amber-400">Paso 4 ê¢â¬â Escribe Listo y VerificaciêÂ³n.</strong> Tu checklist de validaciêÂ³n del dêÂ­a 3 se convierte en la definiciêÂ³n de listo: la prueba que aplicas antes de aceptar. AêÂ±ade el requisito de evidencia ("reporta solo lo que puedas seêÂ±alar; si no lo verificaste, di que no lo verificaste") y separa quiêÂ©n verifica de quiêÂ©n produce.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-4-t6-p6"><strong class="text-amber-400">Paso 5 ê¢â¬â Ajusta el esfuerzo e instala la carpeta de lecciones.</strong> Elige el nivel de esfuerzo segêÂºn el tipo de caso (rutina en medio, interrupciêÂ³n en alto, por ejemplo). Crea la carpeta de aprendizajes con la regla de entrada, actualizaciêÂ³n y descarte, y agrega el primer fallo corregido el dêÂ­a 3.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-4-t6-p7"><strong class="text-amber-400">Paso 6 ê¢â¬â Ejecuta el mismo caso con los dos formatos y compêÂ¡ralos.</strong> Toma el caso real del dêÂ­a 3. EjecêÂºtalo con la Ficha v1 y con la v2, de preferencia con el mismo modelo y, si puedes, con dos modelos (uno de Anthropic y otro de OpenAI). Anota: êÂ¿preguntêÂ³ o hizo? êÂ¿Se detuvo donde debêÂ­a? êÂ¿PasêÂ³ la prueba de Listo? êÂ¿CuêÂ¡ntas lêÂ­neas de instrucciones usêÂ³? Esta tabla comparativa, junto con la Ficha v2 completada, es tu entrega del dêÂ­a 4.</p>
 </div>
 <!-- mapa de migracao -->
 <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wide mb-4">Mapa de migraciêÂ³n ê¢â¬â Ficha v1 (dêÂ­a 3) ê¢â â Ficha de IntenciêÂ³n v2</h3>
@@ -804,9 +804,9 @@
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-4"><h4 class="font-semibold text-amber-400 text-sm mb-1">Ficha con fecha</h4><p class="text-xs text-neutral-400">Lo que es vêÂ¡lido en set/2026 se volverêÂ¡ a auditar en la prêÂ³xima generaciêÂ³n. El mêÂ©todo permanece; los hechos vencen.</p></div>
 </div>
 <div class="flex justify-start mt-7">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done">LeêÂ­do</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span><span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </div>
 </section>
@@ -814,7 +814,7 @@
 <!-- ====================== EXERCICIOS ====================== -->
 <section class="mb-14">
 <h2 class="text-2xl font-bold mb-2">ê°Å¸âºÂ ê¯Â¸Â Ejercicios prêÂ¡cticos</h2>
-<p class="text-neutral-400 mb-6 ARCKHê-prose">Hazlo con la Ficha del Sistema que preparaste el dêÂ­a 3. La respuesta modelo sigue el caso de la carpinterêÂ­a; lo que vale es tu caso.</p>
+<p class="text-neutral-400 mb-6 ARCKHÉ-prose">Hazlo con la Ficha del Sistema que preparaste el dêÂ­a 3. La respuesta modelo sigue el caso de la carpinterêÂ­a; lo que vale es tu caso.</p>
 <div class="bg-dark-800 border border-dark-600 rounded-xl p-6 mb-5">
 <h3 class="text-lg font-semibold mb-2">Ejercicio 1 ê¢â¬â AuditorêÂ­a por sustracciêÂ³n</h3>
 <p class="text-sm text-neutral-400 mb-3"><strong class="text-amber-400">Objetivo:</strong> Separar las muletas, las fronteras y los permisos de lo que ya escribiste, y eliminar las muletas.</p>
@@ -971,7 +971,7 @@ CONCLUSIêâN: la v2 logrêÂ³ que ambos modelos entregaran sin pregunt
 <section class="mb-14">
 <div class="bg-gradient-to-br from-amber-900/20 to-dark-800 rounded-xl border border-amber-500/30 p-6 sm:p-8">
 <h2 class="text-2xl font-bold mb-2 flex items-center"><span class="mr-2">ê°Å¸Â§Â­</span>Ficha de IntenciêÂ³n v2 + Tabla de comparaciêÂ³n</h2>
-<p class="text-neutral-300 mb-6 ARCKHê-prose">La Ficha del Sistema del dêÂ­a 3, adaptada a la generaciêÂ³n de sep/2026. Menos "cêÂ³mo" y mêÂ¡s "quêÂ©, hasta dêÂ³nde y cêÂ³mo saber que estêÂ¡ listo". Completa una por sistema, ponle fecha y ejecuta el mismo caso en los dos formatos.</p>
+<p class="text-neutral-300 mb-6 ARCKHÉ-prose">La Ficha del Sistema del dêÂ­a 3, adaptada a la generaciêÂ³n de sep/2026. Menos "cêÂ³mo" y mêÂ¡s "quêÂ©, hasta dêÂ³nde y cêÂ³mo saber que estêÂ¡ listo". Completa una por sistema, ponle fecha y ejecuta el mismo caso en los dos formatos.</p>
 <div class="space-y-3">
 <div class="bg-dark-800/60 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">Nombre del sistema êÂ· fecha de la Ficha êÂ· modelo(s) en los que se probêÂ³</div><div class="text-neutral-300 text-sm">Ejemplo: Asistente de atenciêÂ³n al cliente de Marcenaria Cedro êÂ· 5/set/2026 êÂ· Fable 5.1 (mêÂ©dio) e GPT-6 Astra (mêÂ©dio)</div></div>
 <div class="bg-dark-800/60 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">RESULTADO (quêÂ© queda listo, para quiêÂ©n y para decidir quêÂ©)</div><div class="text-neutral-300 text-sm">Ejemplo: Correo que agenda una visita têÂ©cnica para un cliente que escribe por correo; el dueêÂ±o arma la agenda de la semana con eso</div></div>
@@ -991,15 +991,15 @@ CONCLUSIêâN: la v2 logrêÂ³ que ambos modelos entregaran sin pregunt
 </section>
 <!-- ====================== CHECAGEM ====================== -->
 <section class="mb-14">
-<div class="ARCKHê-check bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHê-check="modulo-1-4#q1">
+<div class="ARCKHÉ-check bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-1-4#q1">
 <p class="font-medium mb-4">Un modelo de la generaciêÂ³n de set/2026 se detuvo a mitad de la tarea y preguntêÂ³ êÂ«êÂ¿puedo continuar?êÂ» para un paso que el pedido ya contemplaba. êÂ¿CuêÂ¡l es la correcciêÂ³n mêÂ¡s alineada con la Arquitectura de IntenciêÂ³n?</p>
-<div class="ARCKHê-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2.5 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="0" type="button">Agregar la regla "nunca hagas preguntas" al prompt</button>
-<button class="block w-full text-left px-4 py-2.5 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="1" type="button">Reescribe la autoridad: quêÂ© decide por su cuenta, las tres paradas en las que debe detenerse y êÂ«declara las suposiciones y sigueêÂ» para lo demêÂ¡s</button>
-<button class="block w-full text-left px-4 py-2.5 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="2" type="button">Detallar todos los pasos de la tarea para que no tenga dudas</button>
-<button class="block w-full text-left px-4 py-2.5 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="3" type="button">Subir el esfuerzo al mêÂ¡ximo, porque con un esfuerzo alto no pregunta</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2.5 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">Agregar la regla "nunca hagas preguntas" al prompt</button>
+<button class="block w-full text-left px-4 py-2.5 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">Reescribe la autoridad: quêÂ© decide por su cuenta, las tres paradas en las que debe detenerse y êÂ«declara las suposiciones y sigueêÂ» para lo demêÂ¡s</button>
+<button class="block w-full text-left px-4 py-2.5 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">Detallar todos los pasos de la tarea para que no tenga dudas</button>
+<button class="block w-full text-left px-4 py-2.5 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="3" type="button">Subir el esfuerzo al mêÂ¡ximo, porque con un esfuerzo alto no pregunta</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-ARCKHê-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 </section>
 <!-- ====================== FACILITADOR ====================== -->
@@ -1070,7 +1070,7 @@ CONCLUSIêâN: la v2 logrêÂ³ que ambos modelos entregaran sin pregunt
 </main>
 <footer class="border-t border-dark-600 py-8 mt-8">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>Arquitectura de IntenciêÂ³n ê¢â¬â una inmersiêÂ³n <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHê AI" rel="noopener" target="_blank">ARCKHê AI</a> êÂ· 2026</p>
+<p>Arquitectura de IntenciêÂ³n ê¢â¬â una inmersiêÂ³n <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a> êÂ· 2026</p>
 </div>
 </footer>
 <!-- SCRIPTS: nucleo v1 -->
@@ -1089,15 +1089,15 @@ CONCLUSIêâN: la v2 logrêÂ³ que ambos modelos entregaran sin pregunt
     function closeModal(){ document.querySelectorAll('.modal').forEach(m=>m.classList.add('hidden')); document.body.style.overflow='auto'; }
     document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
 
-    // Toggle sol/lua ê¢â â integra com ARCKHê.prefs (consistente entre paginas), com fallback v1.
+    // Toggle sol/lua ê¢â â integra com ARCKHÉ.prefs (consistente entre paginas), com fallback v1.
     (function () {
       var btn = document.getElementById('theme-toggle');
       if (!btn) return;
       btn.addEventListener('click', function () {
-        if (window.ARCKHê && ARCKHê.setPref && ARCKHê.getPrefs) {
-          var cur = ARCKHê.getPrefs().theme;
-          var next = (cur === 'claro' || cur === 'sepia') ? 'ARCKHê-dark' : 'claro';
-          ARCKHê.setPref('theme', next);
+        if (window.ARCKHÉ && ARCKHÉ.setPref && ARCKHÉ.getPrefs) {
+          var cur = ARCKHÉ.getPrefs().theme;
+          var next = (cur === 'claro' || cur === 'sepia') ? 'ARCKHÉ-dark' : 'claro';
+          ARCKHÉ.setPref('theme', next);
         } else {
           var html = document.documentElement;
           html.classList.toggle('dark');
@@ -1111,8 +1111,8 @@ CONCLUSIêâN: la v2 logrêÂ³ que ambos modelos entregaran sin pregunt
 <!-- Camada de aprendizagem v2 -->
 <script src="../assets/learn.js"></script>
 <script>
-    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') { window.ARCKHê.init(); }
-    if (window.ARCKHê && ARCKHê.registerCheck) ARCKHê.registerCheck('modulo-1-4#q1', {
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
+    if (window.ARCKHÉ && ARCKHÉ.registerCheck) ARCKHÉ.registerCheck('modulo-1-4#q1', {
       answer: 1,
       explain: {
         0: 'Errado ê¢â¬â "nunca pergunte" forêÂ§a um chute onde falta uma decisêÂ£o real. O guia recomenda definir o limiar, nêÂ£o proibir a pergunta.',

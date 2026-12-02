@@ -5,29 +5,29 @@
 <link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="arquitetura-intencao" name="ARCKHê-course"/>
-<title>Day 2 ê¢â¬â The 5 Pillars: structure the intent | Intent Architecture êÂ· ARCKHê AI</title>
+<meta content="arquitetura-intencao" name="ARCKHÉ-course"/>
+<title>Day 2 ê¢â¬â The 5 Pillars: structure the intent | Intent Architecture êÂ· ARCKHÉ AI</title>
 <!-- 1) ANTI-FOUC: bloqueante, ANTES do Tailwind. Aplica .dark + data-theme + prefs de leitura antes do 1o paint. Default dark/amber no erro. -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'amber' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'amber' };
       function clone(o){var r={};for(var x in o)r[x]=o[x];return r;}
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHê.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHê-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark'; }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'ARCKHê-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
@@ -35,7 +35,7 @@
       html.setAttribute('data-accent', p.accent || 'amber');
       html.setAttribute('data-line-width', String(p.lineWidth || 68));
       var s = html.style; var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -59,7 +59,7 @@
 <link href="../assets/learn.css" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <!-- Manifesto do curso (OBRIGATORIO, identico em TODA pagina) -->
-<script data-ARCKHê-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
   {
     "course": "arquitetura-intencao",
     "tracks": [
@@ -78,7 +78,7 @@
     .topic-explanation { display: none; }
     .topic-explanation.active { display: block; }
     html { scroll-behavior: smooth; }
-    [id^="topico-"], [data-ARCKHê-topic], main [id] { scroll-margin-top: 84px; }
+    [id^="topico-"], [data-ARCKHÉ-topic], main [id] { scroll-margin-top: 84px; }
 
     /* Light mode ê¢â¬â Parte 1: base */
     html:not(.dark) body { background-color: #f8fafc; }
@@ -131,9 +131,9 @@
       .wf-a:nth-child(4){animation-delay:.75s}
     }
   </style>
-<link href="https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao/ hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao/" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../dia-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">PT</a><a href="./dia-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">EN</a><a href="../es/dia-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">ES</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../dia-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">PT</a><a href="./dia-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">EN</a><a href="../es/dia-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">ES</a></div>
 <a class="skip" href="#conteudo">Skip to the content</a>
 <!-- NAVIGATION (identico em todas as paginas) -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
@@ -145,7 +145,7 @@
 <span class="font-bold text-lg hidden sm:inline">Intent Architecture</span>
 </a>
 <span class="text-neutral-600 hidden sm:inline">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHê AI" rel="noopener" target="_blank">ARCKHê AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-2.5 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="index.html">Start</a>
@@ -153,11 +153,11 @@
 <a class="px-2.5 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-amber-400 bg-amber-500/10" href="dia-2.html"><span class="sm:hidden">D2</span><span class="hidden sm:inline">Day 2</span></a>
 <a class="px-2.5 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="dia-3.html"><span class="sm:hidden">D3</span><span class="hidden sm:inline">Day 3</span></a>
 <a class="px-2.5 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="dia-4.html"><span class="sm:hidden">D4</span><span class="hidden sm:inline">Day 4</span></a>
-<button class="ml-1 inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHê-journey-open="" title="My journey" type="button">
+<button class="ml-1 inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHÉ-journey-open="" title="My journey" type="button">
 <span aria-hidden="true">ê¢âÂ·</span><span class="hidden sm:inline">Journey</span>
-<span aria-hidden="true" class="ARCKHê-journey-badge hidden" data-count="0" data-ARCKHê-journey-badge=""></span>
+<span aria-hidden="true" class="ARCKHÉ-journey-badge hidden" data-count="0" data-ARCKHÉ-journey-badge=""></span>
 </button>
-<button aria-expanded="false" class="ARCKHê-appearance-trigger inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHê-appearance-toggle="[data-ARCKHê-appearance]" title="Appearance and reading" type="button">
+<button aria-expanded="false" class="ARCKHÉ-appearance-trigger inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHÉ-appearance-toggle="[data-ARCKHÉ-appearance]" title="Appearance and reading" type="button">
 <span aria-hidden="true">ê¢ââ</span><span class="hidden sm:inline">Appearance</span>
 </button>
 <button aria-label="Toggle light/dark" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors" id="theme-toggle" title="Toggle light/dark">
@@ -168,40 +168,40 @@
 </div>
 </div>
 <!-- Painel de aparencia (escondido por padrao; data-open via JS) -->
-<div aria-label="Appearance and reading" class="ARCKHê-appearance-pop" data-ARCKHê-appearance="" role="dialog">
-<div class="ARCKHê-segment"><span class="ARCKHê-segment-label">Theme</span>
-<button data-ARCKHê-set-theme="ARCKHê-dark">Dark</button>
-<button data-ARCKHê-set-theme="claro">Clear</button>
-<button data-ARCKHê-set-theme="sepia">Sepia</button>
-<button data-ARCKHê-set-theme="foco">Focus</button>
-<button data-ARCKHê-set-theme="contraste">High contrast</button>
+<div aria-label="Appearance and reading" class="ARCKHÉ-appearance-pop" data-ARCKHÉ-appearance="" role="dialog">
+<div class="ARCKHÉ-segment"><span class="ARCKHÉ-segment-label">Theme</span>
+<button data-ARCKHÉ-set-theme="ARCKHÉ-dark">Dark</button>
+<button data-ARCKHÉ-set-theme="claro">Clear</button>
+<button data-ARCKHÉ-set-theme="sepia">Sepia</button>
+<button data-ARCKHÉ-set-theme="foco">Focus</button>
+<button data-ARCKHÉ-set-theme="contraste">High contrast</button>
 </div>
-<div class="ARCKHê-segment"><span class="ARCKHê-segment-label">Source</span>
-<button data-ARCKHê-set-font="inter">Inter</button>
-<button data-ARCKHê-set-font="system">System</button>
-<button data-ARCKHê-set-font="leitura">Reading</button>
+<div class="ARCKHÉ-segment"><span class="ARCKHÉ-segment-label">Source</span>
+<button data-ARCKHÉ-set-font="inter">Inter</button>
+<button data-ARCKHÉ-set-font="system">System</button>
+<button data-ARCKHÉ-set-font="leitura">Reading</button>
 </div>
-<div class="ARCKHê-segment"><span class="ARCKHê-segment-label">Size</span>
-<button data-ARCKHê-set-fontscale="100">A</button>
-<button data-ARCKHê-set-fontscale="112">A+</button>
-<button data-ARCKHê-set-fontscale="125">A++</button>
+<div class="ARCKHÉ-segment"><span class="ARCKHÉ-segment-label">Size</span>
+<button data-ARCKHÉ-set-fontscale="100">A</button>
+<button data-ARCKHÉ-set-fontscale="112">A+</button>
+<button data-ARCKHÉ-set-fontscale="125">A++</button>
 </div>
-<div class="ARCKHê-segment"><span class="ARCKHê-segment-label">Width</span>
-<button data-ARCKHê-set-linewidth="60">Narrow</button>
-<button data-ARCKHê-set-linewidth="68">Medium</button>
-<button data-ARCKHê-set-linewidth="75">Long</button>
+<div class="ARCKHÉ-segment"><span class="ARCKHÉ-segment-label">Width</span>
+<button data-ARCKHÉ-set-linewidth="60">Narrow</button>
+<button data-ARCKHÉ-set-linewidth="68">Medium</button>
+<button data-ARCKHÉ-set-linewidth="75">Long</button>
 </div>
-<div class="ARCKHê-segment"><span class="ARCKHê-segment-label">Between the lines</span>
-<button data-ARCKHê-set-leading="1.45">Compact</button>
-<button data-ARCKHê-set-leading="1.7">Comfortable</button>
+<div class="ARCKHÉ-segment"><span class="ARCKHÉ-segment-label">Between the lines</span>
+<button data-ARCKHÉ-set-leading="1.45">Compact</button>
+<button data-ARCKHÉ-set-leading="1.7">Comfortable</button>
 </div>
-<div aria-label="Accent color" class="ARCKHê-accent-grid">
-<button data-ARCKHê-set-accent="emerald" title="Emerald"></button>
-<button data-ARCKHê-set-accent="blue" title="Blue"></button>
-<button data-ARCKHê-set-accent="purple" title="Purple"></button>
-<button data-ARCKHê-set-accent="amber" title="Amber"></button>
-<button data-ARCKHê-set-accent="teal" title="Teal"></button>
-<button data-ARCKHê-set-accent="rose" title="Pink"></button>
+<div aria-label="Accent color" class="ARCKHÉ-accent-grid">
+<button data-ARCKHÉ-set-accent="emerald" title="Emerald"></button>
+<button data-ARCKHÉ-set-accent="blue" title="Blue"></button>
+<button data-ARCKHÉ-set-accent="purple" title="Purple"></button>
+<button data-ARCKHÉ-set-accent="amber" title="Amber"></button>
+<button data-ARCKHÉ-set-accent="teal" title="Teal"></button>
+<button data-ARCKHÉ-set-accent="rose" title="Pink"></button>
 </div>
 </div>
 </nav>
@@ -213,7 +213,7 @@
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
 <span class="inline-block px-3 py-1 bg-amber-500/20 text-amber-400 text-xs font-semibold rounded-full mb-4">DAY 2</span>
 <h1 class="text-3xl sm:text-4xl font-bold mb-3">ê°Å¸Â§Â± The 5 Pillars: Structuring Intent</h1>
-<p class="text-lg text-neutral-400 max-w-3xl ARCKHê-prose">The method in practice ê¢â¬â from an abstract idea to an operating system that delivers reliable, repeatable, aligned results.</p>
+<p class="text-lg text-neutral-400 max-w-3xl ARCKHÉ-prose">The method in practice ê¢â¬â from an abstract idea to an operating system that delivers reliable, repeatable, aligned results.</p>
 <!-- objetivos de aprendizagem -->
 <div class="mt-6 grid sm:grid-cols-2 gap-2 max-w-3xl">
 <div class="flex items-start gap-2 text-sm text-neutral-300"><span class="text-amber-400 mt-0.5">ê¢Åâ</span><span>Understand the chain Intent ê¢â â Context ê¢â â Process ê¢â â Result and use it to turn a vague idea into an operational model</span></div>
@@ -238,43 +238,43 @@
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
 <div class="lg:grid lg:grid-cols-[220px_1fr] lg:gap-10">
 <!-- ASIDE TOC -->
-<nav aria-label="Todayê¢â¬â¢s index" class="hidden lg:block sticky top-24 self-start text-sm" data-ARCKHê-toc="">
-<p class="text-neutral-400 mb-2">Section <span data-ARCKHê-section-counter=""></span></p>
+<nav aria-label="Todayê¢â¬â¢s index" class="hidden lg:block sticky top-24 self-start text-sm" data-ARCKHÉ-toc="">
+<p class="text-neutral-400 mb-2">Section <span data-ARCKHÉ-section-counter=""></span></p>
 <ol class="space-y-1">
-<li><a class="ARCKHê-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-1">1. The bridge from idea to execution</a></li>
-<li><a class="ARCKHê-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-2">2. Pillar 1: Context</a></li>
-<li><a class="ARCKHê-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-3">3. Pillar 2: Objectives</a></li>
-<li><a class="ARCKHê-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-4">4. Pillar 3: Rules</a></li>
-<li><a class="ARCKHê-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-5">5. Pillar 4: Memory</a></li>
-<li><a class="ARCKHê-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-6">6. Pillar 5: Validation</a></li>
-<li><a class="ARCKHê-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-7">7. The Canvas</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-1">1. The bridge from idea to execution</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-2">2. Pillar 1: Context</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-3">3. Pillar 2: Objectives</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-4">4. Pillar 3: Rules</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-5">5. Pillar 4: Memory</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-6">6. Pillar 5: Validation</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-7">7. The Canvas</a></li>
 </ol>
 </nav>
 <!-- COLUNA DE CONTEUDO -->
 <div>
 <!-- medidor do modulo -->
-<div aria-label="Day progress" aria-valuemax="100" aria-valuemin="0" class="mb-10" data-ARCKHê-meter="modulo:1-2" role="progressbar">
-<div class="flex justify-between text-sm mb-1.5"><span class="ARCKHê-meter-label" data-ARCKHê-meter-frac="">0 of 7</span><span class="text-amber-400 font-semibold" data-ARCKHê-meter-pct="">0%</span></div>
-<div class="ARCKHê-bar"><div class="ARCKHê-bar__fill" data-ARCKHê-meter-fill=""></div></div>
+<div aria-label="Day progress" aria-valuemax="100" aria-valuemin="0" class="mb-10" data-ARCKHÉ-meter="modulo:1-2" role="progressbar">
+<div class="flex justify-between text-sm mb-1.5"><span class="ARCKHÉ-meter-label" data-ARCKHÉ-meter-frac="">0 of 7</span><span class="text-amber-400 font-semibold" data-ARCKHÉ-meter-pct="">0%</span></div>
+<div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
 </div>
-<article data-ARCKHê-module="1-2" data-ARCKHê-track="1">
+<article data-ARCKHÉ-module="1-2" data-ARCKHÉ-track="1">
 <!-- ====================== TOPICO 1 ====================== -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-2#topico-1" id="topico-1">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-2#topico-1" id="topico-1">
 <div class="flex items-start justify-between gap-4 mb-5">
 <div class="flex items-center gap-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">1</span>
 <h2 class="text-2xl font-bold">ê°Å¸Åâ° The bridge from idea to execution: the chain Intention ê¢â â Context ê¢â â Process ê¢â â Result</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Flag a question about this topic" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Flag a question about this topic" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
-<div class="ARCKHê-prose">
-<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHê-block="m1-2-t1-p1">Every poorly used AI starts the same way: someone has an intent in mind and puts it straight into chat, expecting a finished result. The problem isn't the AIê¢â¬âthere are missing steps between the idea and the delivery. The Intent ê¢â â Context ê¢â â Process ê¢â â Result chain forms the bridge across those steps. When you cross it all the way, the AI stops guessing and starts executing.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t1-p2"><strong class="text-amber-400">Intention</strong> is what you really wantê¢â¬âalmost always vague. ê¢â¬ÅI want to improve customer serviceê¢â¬Â is pure intention. Nobody can execute that directly, not you and not the AI. Itê¢â¬â¢s a desire, not an instruction.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t1-p3"><strong class="text-amber-400">Context</strong> is everything the AI needs to know to understand the situation: who the business is, who the customer is, what the tone is, what already exists, and whatê¢â¬â¢s out of scope. Without context, the AI fills gaps with generic assumptionsê¢â¬âand generic assumptions are the source of 90% of useless answers.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t1-p4"><strong class="text-amber-400">Process</strong> is the sequence of steps that turns intention into a result, within rules and using memory. Itê¢â¬â¢s not ê¢â¬Åthe AI thinks and answers.ê¢â¬Â Itê¢â¬â¢s ê¢â¬Åreceive the question ê¢â â check what it knows about the customer ê¢â â apply the rules ê¢â â draft in the right tone ê¢â â validate before delivering.ê¢â¬Â Process is what makes the result REPEATABLE: tomorrow, with a different input, the same path runs again.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t1-p5"><strong class="text-amber-400">Outcome</strong> is the concrete, verifiable deliverable: the response sent, the text published, the report generated. And hereê¢â¬â¢s the keyê¢â¬âthe result only counts as a success if it meets the criteria you defined in the objective. A result without criteria is just ê¢â¬Åsomething the AI produced.ê¢â¬Â</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t1-p6">The magic of the chain is that it is <strong class="text-amber-400">directional</strong>. You canê¢â¬â¢t define a good process without context. You canê¢â¬â¢t validate a result without an objective. Each link supports the next. Skip one, and you get the Day 1 breakdowns: intent without structure becomes noise; context without an objective becomes overload.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t1-p7">In practice, moving through the chain means asking four questions in order: (1) What do I really want? (2) What does the AI need to know to understand this? (3) What steps and boundaries apply? (4) How do I know it turned out right? The <strong class="text-amber-400">5 pillars</strong> of today are exactly the detailed answers to these questions.</p>
+<div class="ARCKHÉ-prose">
+<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHÉ-block="m1-2-t1-p1">Every poorly used AI starts the same way: someone has an intent in mind and puts it straight into chat, expecting a finished result. The problem isn't the AIê¢â¬âthere are missing steps between the idea and the delivery. The Intent ê¢â â Context ê¢â â Process ê¢â â Result chain forms the bridge across those steps. When you cross it all the way, the AI stops guessing and starts executing.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t1-p2"><strong class="text-amber-400">Intention</strong> is what you really wantê¢â¬âalmost always vague. ê¢â¬ÅI want to improve customer serviceê¢â¬Â is pure intention. Nobody can execute that directly, not you and not the AI. Itê¢â¬â¢s a desire, not an instruction.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t1-p3"><strong class="text-amber-400">Context</strong> is everything the AI needs to know to understand the situation: who the business is, who the customer is, what the tone is, what already exists, and whatê¢â¬â¢s out of scope. Without context, the AI fills gaps with generic assumptionsê¢â¬âand generic assumptions are the source of 90% of useless answers.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t1-p4"><strong class="text-amber-400">Process</strong> is the sequence of steps that turns intention into a result, within rules and using memory. Itê¢â¬â¢s not ê¢â¬Åthe AI thinks and answers.ê¢â¬Â Itê¢â¬â¢s ê¢â¬Åreceive the question ê¢â â check what it knows about the customer ê¢â â apply the rules ê¢â â draft in the right tone ê¢â â validate before delivering.ê¢â¬Â Process is what makes the result REPEATABLE: tomorrow, with a different input, the same path runs again.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t1-p5"><strong class="text-amber-400">Outcome</strong> is the concrete, verifiable deliverable: the response sent, the text published, the report generated. And hereê¢â¬â¢s the keyê¢â¬âthe result only counts as a success if it meets the criteria you defined in the objective. A result without criteria is just ê¢â¬Åsomething the AI produced.ê¢â¬Â</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t1-p6">The magic of the chain is that it is <strong class="text-amber-400">directional</strong>. You canê¢â¬â¢t define a good process without context. You canê¢â¬â¢t validate a result without an objective. Each link supports the next. Skip one, and you get the Day 1 breakdowns: intent without structure becomes noise; context without an objective becomes overload.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t1-p7">In practice, moving through the chain means asking four questions in order: (1) What do I really want? (2) What does the AI need to know to understand this? (3) What steps and boundaries apply? (4) How do I know it turned out right? The <strong class="text-amber-400">5 pillars</strong> of today are exactly the detailed answers to these questions.</p>
 </div>
 <!-- SVG A: a cadeia -->
 <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-5 mb-8 overflow-hidden">
@@ -352,29 +352,29 @@
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-4"><h4 class="font-semibold text-amber-400 text-sm mb-1">An outcome only counts against a criterion</h4><p class="text-xs text-neutral-400">A deliverable that no one knows how to evaluate isnê¢â¬â¢t success ê¢â¬â itê¢â¬â¢s output. A reliable outcome is one that meets the criteria defined beforehand. Without criteria, you have activity, not results.</p></div>
 </div>
 <div class="flex justify-start mt-7">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done">Read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read</span>
 </button>
 </div>
 </section>
 <!-- ====================== TOPICO 2 ====================== -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-2#topico-2" id="topico-2">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-2#topico-2" id="topico-2">
 <div class="flex items-start justify-between gap-4 mb-5">
 <div class="flex items-center gap-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">2</span>
 <h2 class="text-2xl font-bold">ê°Å¸ââê¯Â¸Â Pillar 1: CONTEXT ê¢â¬â what the AI needs to know</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Flag a question about this topic" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Flag a question about this topic" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
-<div class="ARCKHê-prose">
-<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHê-block="m1-2-t2-p1">Context is the base of the five-pillar pyramid. Itê¢â¬â¢s everything the AI needs to know about the situation to stop giving generic answers. But thereê¢â¬â¢s a trap almost everyone falls into: thinking more context is always better. It isnê¢â¬â¢t. Context without an objective to filter it becomes a mountain of information that confuses more than it helps.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t2-p2">Think of context as the <strong class="text-amber-400">briefing</strong> youê¢â¬â¢d give a new employee on their first day. What the business is, who the customer is, what the house style is, what already exists, whatê¢â¬â¢s out of scope. An employee without a briefing makes things up; an AI without context does too.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t2-p3">Context has layers. Thereê¢â¬â¢s the context of the <strong class="text-amber-400">business</strong> (what we sell, who itê¢â¬â¢s for, what makes us different). It has the context of <strong class="text-amber-400">client/situation</strong> (who is on the other side, what they already know, and where they are in the journey). And thereê¢â¬â¢s the context of <strong class="text-amber-400">deliverable</strong> (expected format, channel, tone, language constraints). All three need to be clear.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t2-p4">The most common mistake isn't too little context ê¢â¬â it's unfocused context. Someone pastes the entire company manual, three PDFs, and six months of history, and thinks they're being thorough. They're creating noise. Now the AI has to guess which parts matter for this task. Too much context without filtering drowns out the signal.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t2-p5">The context filter is the <strong class="text-amber-400">objective</strong>. Always ask: ê¢â¬ÅDoes this information help the AI achieve the outcome I want?ê¢â¬Â If so, include it. If itê¢â¬â¢s just ê¢â¬Ågood to know,ê¢â¬Â leave it out. Thatê¢â¬â¢s why the pillars come in this order: context is the first thing you fill in, but the objective (the next pillar) tells you what context is relevant.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t2-p6">Good context is <strong class="text-amber-400">specific and actionable</strong>. ê¢â¬ÅFriendly customer serviceê¢â¬Â isnê¢â¬â¢t contextê¢â¬âitê¢â¬â¢s an adjective. ê¢â¬ÅWarm tone, addresses the customer as ê¢â¬Ëyou,ê¢â¬â¢ avoids slang, always confirms the product name before giving a priceê¢â¬Âê¢â¬âthatê¢â¬â¢s context AI can use.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t2-p7">A practical way to test whether your context is good: give it to someone else (without explaining anything) and see if they could do the task. If they still have questions, your AI does too ê¢â¬â it just doesnê¢â¬â¢t ask; it makes things up.</p>
+<div class="ARCKHÉ-prose">
+<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHÉ-block="m1-2-t2-p1">Context is the base of the five-pillar pyramid. Itê¢â¬â¢s everything the AI needs to know about the situation to stop giving generic answers. But thereê¢â¬â¢s a trap almost everyone falls into: thinking more context is always better. It isnê¢â¬â¢t. Context without an objective to filter it becomes a mountain of information that confuses more than it helps.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t2-p2">Think of context as the <strong class="text-amber-400">briefing</strong> youê¢â¬â¢d give a new employee on their first day. What the business is, who the customer is, what the house style is, what already exists, whatê¢â¬â¢s out of scope. An employee without a briefing makes things up; an AI without context does too.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t2-p3">Context has layers. Thereê¢â¬â¢s the context of the <strong class="text-amber-400">business</strong> (what we sell, who itê¢â¬â¢s for, what makes us different). It has the context of <strong class="text-amber-400">client/situation</strong> (who is on the other side, what they already know, and where they are in the journey). And thereê¢â¬â¢s the context of <strong class="text-amber-400">deliverable</strong> (expected format, channel, tone, language constraints). All three need to be clear.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t2-p4">The most common mistake isn't too little context ê¢â¬â it's unfocused context. Someone pastes the entire company manual, three PDFs, and six months of history, and thinks they're being thorough. They're creating noise. Now the AI has to guess which parts matter for this task. Too much context without filtering drowns out the signal.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t2-p5">The context filter is the <strong class="text-amber-400">objective</strong>. Always ask: ê¢â¬ÅDoes this information help the AI achieve the outcome I want?ê¢â¬Â If so, include it. If itê¢â¬â¢s just ê¢â¬Ågood to know,ê¢â¬Â leave it out. Thatê¢â¬â¢s why the pillars come in this order: context is the first thing you fill in, but the objective (the next pillar) tells you what context is relevant.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t2-p6">Good context is <strong class="text-amber-400">specific and actionable</strong>. ê¢â¬ÅFriendly customer serviceê¢â¬Â isnê¢â¬â¢t contextê¢â¬âitê¢â¬â¢s an adjective. ê¢â¬ÅWarm tone, addresses the customer as ê¢â¬Ëyou,ê¢â¬â¢ avoids slang, always confirms the product name before giving a priceê¢â¬Âê¢â¬âthatê¢â¬â¢s context AI can use.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t2-p7">A practical way to test whether your context is good: give it to someone else (without explaining anything) and see if they could do the task. If they still have questions, your AI does too ê¢â¬â it just doesnê¢â¬â¢t ask; it makes things up.</p>
 </div>
 <!-- exemplo pronto -->
 <p class="text-sm text-neutral-400 italic mb-3">Customer service assistant for a coffee shop that sells specialty beans online.</p>
@@ -424,29 +424,29 @@
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-4"><h4 class="font-semibold text-amber-400 text-sm mb-1">Specific and actionable, not an adjective</h4><p class="text-xs text-neutral-400">'Friendly customer service' is a wish. 'Use a friendly tone, no slang, confirm the product before giving the price' is context the AI can act on. Replace adjectives with observable behaviors.</p></div>
 </div>
 <div class="flex justify-start mt-7">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done">Read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read</span>
 </button>
 </div>
 </section>
 <!-- ====================== TOPICO 3 ====================== -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-2#topico-3" id="topico-3">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-2#topico-3" id="topico-3">
 <div class="flex items-start justify-between gap-4 mb-5">
 <div class="flex items-center gap-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">3</span>
 <h2 class="text-2xl font-bold">ê°Å¸Å½Â¯ Pillar 2: OBJECTIVES ê¢â¬â what success is and why</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Flag a question about this topic" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Flag a question about this topic" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
-<div class="ARCKHê-prose">
-<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHê-block="m1-2-t3-p1">If context is what the AI needs to know, the objective is where it's headed. It's the pillar that gives direction to all the others ê¢â¬â it filters the context, justifies the rules, and defines what validation will check. Without a clear objective, you have a well-informed AI walking in circles. An objective isn't "what I want it to do," it's "how I'll know it worked."</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t3-p2">A bad objective describes an <strong class="text-amber-400">activity</strong>: ê¢â¬Årespond to customers.ê¢â¬Â A good objective describes the <strong class="text-amber-400">target outcome</strong>: ê¢â¬Åresolve the customerê¢â¬â¢s question in the first response, without making them repeat it.ê¢â¬Â Feel the difference? The first is an endless task; the second has a verifiable finish line.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t3-p3">A good objective answers two questions: WHAT success is and WHY. The ê¢â¬Åwhatê¢â¬Â gives you the target. The <strong class="text-amber-400">ê¢â¬Åwhyê¢â¬Â</strong> provides the decision criterion for gray areas ê¢â¬â and every real system has gray areas. When the AI (or you) doesnê¢â¬â¢t know which path to take, the ê¢â¬Åwhyê¢â¬Â decides.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t3-p4">Objectives need to be <strong class="text-amber-400">observable</strong>. If you canê¢â¬â¢t look at the result and say ê¢â¬Åmetê¢â¬Â or ê¢â¬Ånot met,ê¢â¬Â the objective is still vague. ê¢â¬ÅImprove the experienceê¢â¬Â isnê¢â¬â¢t observable. ê¢â¬ÅCustomer gets the correct answer within 2 minutes, in the brandê¢â¬â¢s tone, with no invented informationê¢â¬Â is observableê¢â¬âyou can check it item by item.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t3-p5">Caution with the <strong class="text-amber-400">goal inflation</strong>. Expecting a single run to be fast, thorough, creative, safe, and cheap all at once is a recipe for mediocrity across the board. Good objectives set priorities: what is the MAIN outcome, and what constraints must it not violate? ê¢â¬ÅFast, but never inventing informationê¢â¬Â is better than ê¢â¬Åfast and accurate and complete and.ê¢â¬Â</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t3-p6">The objective also distinguishes relevant context from excess. Going back to the previous pillar: you only know the HR history is clutter because the objective is ê¢â¬Åanswer purchase questions.ê¢â¬Â Change the objective to ê¢â¬Åtrain a new customer service rep,ê¢â¬Â and the HR history becomes relevant. Context isnê¢â¬â¢t good or bad in itself ê¢â¬â itê¢â¬â¢s good or bad FOR AN OBJECTIVE.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t3-p7">A practical way to write it: complete the sentence "<strong class="text-amber-400">It worked when ___ , measured by ___ , because ___</strong>.ê¢â¬Â If you canê¢â¬â¢t fill in all three spaces, the objective isnê¢â¬â¢t ready yet.</p>
+<div class="ARCKHÉ-prose">
+<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHÉ-block="m1-2-t3-p1">If context is what the AI needs to know, the objective is where it's headed. It's the pillar that gives direction to all the others ê¢â¬â it filters the context, justifies the rules, and defines what validation will check. Without a clear objective, you have a well-informed AI walking in circles. An objective isn't "what I want it to do," it's "how I'll know it worked."</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t3-p2">A bad objective describes an <strong class="text-amber-400">activity</strong>: ê¢â¬Årespond to customers.ê¢â¬Â A good objective describes the <strong class="text-amber-400">target outcome</strong>: ê¢â¬Åresolve the customerê¢â¬â¢s question in the first response, without making them repeat it.ê¢â¬Â Feel the difference? The first is an endless task; the second has a verifiable finish line.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t3-p3">A good objective answers two questions: WHAT success is and WHY. The ê¢â¬Åwhatê¢â¬Â gives you the target. The <strong class="text-amber-400">ê¢â¬Åwhyê¢â¬Â</strong> provides the decision criterion for gray areas ê¢â¬â and every real system has gray areas. When the AI (or you) doesnê¢â¬â¢t know which path to take, the ê¢â¬Åwhyê¢â¬Â decides.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t3-p4">Objectives need to be <strong class="text-amber-400">observable</strong>. If you canê¢â¬â¢t look at the result and say ê¢â¬Åmetê¢â¬Â or ê¢â¬Ånot met,ê¢â¬Â the objective is still vague. ê¢â¬ÅImprove the experienceê¢â¬Â isnê¢â¬â¢t observable. ê¢â¬ÅCustomer gets the correct answer within 2 minutes, in the brandê¢â¬â¢s tone, with no invented informationê¢â¬Â is observableê¢â¬âyou can check it item by item.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t3-p5">Caution with the <strong class="text-amber-400">goal inflation</strong>. Expecting a single run to be fast, thorough, creative, safe, and cheap all at once is a recipe for mediocrity across the board. Good objectives set priorities: what is the MAIN outcome, and what constraints must it not violate? ê¢â¬ÅFast, but never inventing informationê¢â¬Â is better than ê¢â¬Åfast and accurate and complete and.ê¢â¬Â</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t3-p6">The objective also distinguishes relevant context from excess. Going back to the previous pillar: you only know the HR history is clutter because the objective is ê¢â¬Åanswer purchase questions.ê¢â¬Â Change the objective to ê¢â¬Åtrain a new customer service rep,ê¢â¬Â and the HR history becomes relevant. Context isnê¢â¬â¢t good or bad in itself ê¢â¬â itê¢â¬â¢s good or bad FOR AN OBJECTIVE.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t3-p7">A practical way to write it: complete the sentence "<strong class="text-amber-400">It worked when ___ , measured by ___ , because ___</strong>.ê¢â¬Â If you canê¢â¬â¢t fill in all three spaces, the objective isnê¢â¬â¢t ready yet.</p>
 </div>
 <!-- exemplo pronto -->
 <p class="text-sm text-neutral-400 italic mb-3">Customer service assistant for a small online clothing store.</p>
@@ -496,29 +496,29 @@
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-4"><h4 class="font-semibold text-amber-400 text-sm mb-1">Prioritize: one target, clear constraints</h4><p class="text-xs text-neutral-400">Trying to be fast + thorough + creative + cheap all at once delivers mediocrity across the board. Choose the main outcome and list the constraints it must not violate. ê¢â¬ÅFast, but never making things upê¢â¬Â beats ê¢â¬Åeverything at once.ê¢â¬Â</p></div>
 </div>
 <div class="flex justify-start mt-7">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done">Read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read</span>
 </button>
 </div>
 </section>
 <!-- ====================== TOPICO 4 ====================== -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-2#topico-4" id="topico-4">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-2#topico-4" id="topico-4">
 <div class="flex items-start justify-between gap-4 mb-5">
 <div class="flex items-center gap-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">4</span>
 <h2 class="text-2xl font-bold">ê°Å¸Å¡Â§ Pillar 3: RULES ê¢â¬â operating limits</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Flag a question about this topic" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Flag a question about this topic" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
-<div class="ARCKHê-prose">
-<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHê-block="m1-2-t4-p1">Context and objectives say what to do and where to go. Rules say where NOT to go. They are the operating boundaries ê¢â¬â the lines the AI does not cross, even if it seems like a good idea at the time. And here lies a dangerous failure mode: the more you automate, the more each error multiplies. Automation without rules isnê¢â¬â¢t just unproductive ê¢â¬â itê¢â¬â¢s risky.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t4-p2">A rule is different from an objective. An objective is what you want to happen; <strong class="text-amber-400">rule</strong> is what you wonê¢â¬â¢t allow to happen under any circumstances. ê¢â¬ÅResolve the question quicklyê¢â¬Â is an objective. ê¢â¬ÅNever provide a price without confirming the exact productê¢â¬Â is a rule. The objective can be flexible; the rule canê¢â¬â¢t.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t4-p3">Rules exist because AI is <strong class="text-amber-400">confident even when itê¢â¬â¢s wrong</strong>. It wonê¢â¬â¢t hesitate to invent a delivery deadline or promise a discount that doesnê¢â¬â¢t exist. Rules are the barriers that keep its confidence from becoming your problem. Think of them as the handrails on a staircase: most of the time you donê¢â¬â¢t even touch them, but when you stumble, they keep you from falling.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t4-p4">There are three types of rules every system needs. <strong class="text-amber-400">Prohibitions</strong> (what it must never do: make up information, promise what it canê¢â¬â¢t deliver, talk about competitors, give legal or medical advice). <strong class="text-amber-400">Obligations</strong> (what it must always do: verify identity before sharing sensitive information, cite the source, maintain the tone). And <strong class="text-amber-400">escape routes</strong> (what to do when something is out of scope: ê¢â¬Åif itê¢â¬â¢s a serious complaint, refer it to a human; donê¢â¬â¢t try to resolve it on your ownê¢â¬Â).</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t4-p5">A <strong class="text-amber-400">escape route</strong> is the most underestimated and most important rule. Systems donê¢â¬â¢t break on the happy pathê¢â¬âthey break at the edges. Explicitly defining what the AI does when it DOESNê¢â¬â¢T know, when the request is out of scope, or when the risk is high is what separates a professional system from a toy. Without an escape route, the AI improvises exactly when improvising is most dangerous.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t4-p6">The more automated it is, the more the rules matterê¢â¬âand thatê¢â¬â¢s the counterintuitive part. When YOU respond to every message, your judgment is the rule. When AI responds to 500 messages on its own, a rule error doesnê¢â¬â¢t happen once: it happens 500 times before you notice. <strong class="text-amber-400">Scale multiplies successes AND errors.</strong> Rules ensure that only successes scale.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t4-p7">A good rule is specific and testable, just like an objective. ê¢â¬ÅBe careful with dataê¢â¬Â isnê¢â¬â¢t a rule. ê¢â¬ÅNever repeat an SSN, address, or credit card number in the responseê¢â¬Â is a ruleê¢â¬âyou can check whether it was violated.</p>
+<div class="ARCKHÉ-prose">
+<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHÉ-block="m1-2-t4-p1">Context and objectives say what to do and where to go. Rules say where NOT to go. They are the operating boundaries ê¢â¬â the lines the AI does not cross, even if it seems like a good idea at the time. And here lies a dangerous failure mode: the more you automate, the more each error multiplies. Automation without rules isnê¢â¬â¢t just unproductive ê¢â¬â itê¢â¬â¢s risky.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t4-p2">A rule is different from an objective. An objective is what you want to happen; <strong class="text-amber-400">rule</strong> is what you wonê¢â¬â¢t allow to happen under any circumstances. ê¢â¬ÅResolve the question quicklyê¢â¬Â is an objective. ê¢â¬ÅNever provide a price without confirming the exact productê¢â¬Â is a rule. The objective can be flexible; the rule canê¢â¬â¢t.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t4-p3">Rules exist because AI is <strong class="text-amber-400">confident even when itê¢â¬â¢s wrong</strong>. It wonê¢â¬â¢t hesitate to invent a delivery deadline or promise a discount that doesnê¢â¬â¢t exist. Rules are the barriers that keep its confidence from becoming your problem. Think of them as the handrails on a staircase: most of the time you donê¢â¬â¢t even touch them, but when you stumble, they keep you from falling.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t4-p4">There are three types of rules every system needs. <strong class="text-amber-400">Prohibitions</strong> (what it must never do: make up information, promise what it canê¢â¬â¢t deliver, talk about competitors, give legal or medical advice). <strong class="text-amber-400">Obligations</strong> (what it must always do: verify identity before sharing sensitive information, cite the source, maintain the tone). And <strong class="text-amber-400">escape routes</strong> (what to do when something is out of scope: ê¢â¬Åif itê¢â¬â¢s a serious complaint, refer it to a human; donê¢â¬â¢t try to resolve it on your ownê¢â¬Â).</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t4-p5">A <strong class="text-amber-400">escape route</strong> is the most underestimated and most important rule. Systems donê¢â¬â¢t break on the happy pathê¢â¬âthey break at the edges. Explicitly defining what the AI does when it DOESNê¢â¬â¢T know, when the request is out of scope, or when the risk is high is what separates a professional system from a toy. Without an escape route, the AI improvises exactly when improvising is most dangerous.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t4-p6">The more automated it is, the more the rules matterê¢â¬âand thatê¢â¬â¢s the counterintuitive part. When YOU respond to every message, your judgment is the rule. When AI responds to 500 messages on its own, a rule error doesnê¢â¬â¢t happen once: it happens 500 times before you notice. <strong class="text-amber-400">Scale multiplies successes AND errors.</strong> Rules ensure that only successes scale.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t4-p7">A good rule is specific and testable, just like an objective. ê¢â¬ÅBe careful with dataê¢â¬Â isnê¢â¬â¢t a rule. ê¢â¬ÅNever repeat an SSN, address, or credit card number in the responseê¢â¬Â is a ruleê¢â¬âyou can check whether it was violated.</p>
 </div>
 <!-- TIMELINE: os trêÂªs tipos de regra como processo -->
 <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wide mb-4">The three types of rule, in order</h3>
@@ -587,29 +587,29 @@
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-4"><h4 class="font-semibold text-amber-400 text-sm mb-1">Scale multiplies rule errors</h4><p class="text-xs text-neutral-400">When you respond, your judgment is the rule. When AI responds 500 times, a hole in the rule becomes 500 holes before you notice. Automation without rules isnê¢â¬â¢t unproductiveê¢â¬âit multiplies risk.</p></div>
 </div>
 <div class="flex justify-start mt-7">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done">Read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read</span>
 </button>
 </div>
 </section>
 <!-- ====================== TOPICO 5 ====================== -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-2#topico-5" id="topico-5">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-2#topico-5" id="topico-5">
 <div class="flex items-start justify-between gap-4 mb-5">
 <div class="flex items-center gap-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">5</span>
 <h2 class="text-2xl font-bold">ê°Å¸Â§Â  Pillar 4: MEMORY ê¢â¬â what persists between runs</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Flag a question about this topic" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Flag a question about this topic" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
-<div class="ARCKHê-prose">
-<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHê-block="m1-2-t5-p1">The first three pillars work within ONE run. Memory is what connects one run to the next. Itê¢â¬â¢s the pillar that makes your system STOP starting from scratch every time. Without memory, you have to re-explain everything each timeê¢â¬âand the AI repeats the same mistakes, forgets your preferences, and never improves. With memory, the system accumulates knowledge. Thatê¢â¬â¢s the difference between a tool and something that learns from you.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t5-p2">Memory here isn't the technical jargon of a 'context window.' It's an architecture concept: what patterns, knowledge, and decisions should <strong class="text-amber-400">persist</strong> so you donê¢â¬â¢t have to recreate them every time you run them. Itê¢â¬â¢s the difference between an employee you train once and an intern who changes every week.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t5-p3">There are three things worth memorizing. <strong class="text-amber-400">Patterns and preferences</strong>: ê¢â¬Åwe always sign responses with the storeê¢â¬â¢s name,ê¢â¬Â ê¢â¬Åour tone avoids excessive exclamation points,ê¢â¬Â ê¢â¬Åthis customer has purchased before and prefers to be addressed by their first name.ê¢â¬Â <strong class="text-amber-400">Stable knowledge</strong>: the catalog, the exchange policy, the FAQsê¢â¬âinformation that changes slowly and doesnê¢â¬â¢t need to be pasted in every time. <strong class="text-amber-400">Decisions already made</strong>: ê¢â¬Åweê¢â¬â¢ve already decided we donê¢â¬â¢t provide phone support,ê¢â¬Â ê¢â¬Åthe standard response to a discount request is Xê¢â¬Âê¢â¬âso you donê¢â¬â¢t reopen the same discussion every time.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t5-p4">The classic mistake is treating every interaction as the first one. The person explains the business again, pastes in the catalog again, and rewrites the rules in every conversation. That's inefficient and, worse, inconsistent ê¢â¬â because each time they explain it a little differently, and the system responds a little differently. Memory is what ensures <strong class="text-amber-400">consistency</strong> over time, not just within a single response.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t5-p5">Memory is also where the system IMPROVES. Every time you correct the AI ('no, our turnaround time is 2 days, not 3'), this <strong class="text-amber-400">correction</strong> should become memory ê¢â¬â otherwise, youê¢â¬â¢ll fix the same thing tomorrow. A well-designed system captures corrections and good examples, then reuses them. Without that, youê¢â¬â¢re in a Sisyphus loop: pushing the same rock every day.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t5-p6">But memory has the same limit as context: not everything is worth remembering. Memorizing junk is as bad as remembering nothingê¢â¬âit becomes a bloated history of outdated information that pollutes responses. The rule is: memorize what is <strong class="text-amber-400">stable and reusable</strong>. Information that changes all the time isnê¢â¬â¢t memory; itê¢â¬â¢s momentary data. And memory needs to be updated: an outdated policy stored in memory is worse than no policy at all, because the AI applies it with confidence.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t5-p7">In practice, your memory can be simple: a living document with 'business facts,' 'tone and patterns,' 'decisions,' and 'recent corrections.' You don't need sophisticated technology to get started. You need the discipline to write something once and reuse it every time.</p>
+<div class="ARCKHÉ-prose">
+<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHÉ-block="m1-2-t5-p1">The first three pillars work within ONE run. Memory is what connects one run to the next. Itê¢â¬â¢s the pillar that makes your system STOP starting from scratch every time. Without memory, you have to re-explain everything each timeê¢â¬âand the AI repeats the same mistakes, forgets your preferences, and never improves. With memory, the system accumulates knowledge. Thatê¢â¬â¢s the difference between a tool and something that learns from you.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t5-p2">Memory here isn't the technical jargon of a 'context window.' It's an architecture concept: what patterns, knowledge, and decisions should <strong class="text-amber-400">persist</strong> so you donê¢â¬â¢t have to recreate them every time you run them. Itê¢â¬â¢s the difference between an employee you train once and an intern who changes every week.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t5-p3">There are three things worth memorizing. <strong class="text-amber-400">Patterns and preferences</strong>: ê¢â¬Åwe always sign responses with the storeê¢â¬â¢s name,ê¢â¬Â ê¢â¬Åour tone avoids excessive exclamation points,ê¢â¬Â ê¢â¬Åthis customer has purchased before and prefers to be addressed by their first name.ê¢â¬Â <strong class="text-amber-400">Stable knowledge</strong>: the catalog, the exchange policy, the FAQsê¢â¬âinformation that changes slowly and doesnê¢â¬â¢t need to be pasted in every time. <strong class="text-amber-400">Decisions already made</strong>: ê¢â¬Åweê¢â¬â¢ve already decided we donê¢â¬â¢t provide phone support,ê¢â¬Â ê¢â¬Åthe standard response to a discount request is Xê¢â¬Âê¢â¬âso you donê¢â¬â¢t reopen the same discussion every time.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t5-p4">The classic mistake is treating every interaction as the first one. The person explains the business again, pastes in the catalog again, and rewrites the rules in every conversation. That's inefficient and, worse, inconsistent ê¢â¬â because each time they explain it a little differently, and the system responds a little differently. Memory is what ensures <strong class="text-amber-400">consistency</strong> over time, not just within a single response.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t5-p5">Memory is also where the system IMPROVES. Every time you correct the AI ('no, our turnaround time is 2 days, not 3'), this <strong class="text-amber-400">correction</strong> should become memory ê¢â¬â otherwise, youê¢â¬â¢ll fix the same thing tomorrow. A well-designed system captures corrections and good examples, then reuses them. Without that, youê¢â¬â¢re in a Sisyphus loop: pushing the same rock every day.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t5-p6">But memory has the same limit as context: not everything is worth remembering. Memorizing junk is as bad as remembering nothingê¢â¬âit becomes a bloated history of outdated information that pollutes responses. The rule is: memorize what is <strong class="text-amber-400">stable and reusable</strong>. Information that changes all the time isnê¢â¬â¢t memory; itê¢â¬â¢s momentary data. And memory needs to be updated: an outdated policy stored in memory is worse than no policy at all, because the AI applies it with confidence.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t5-p7">In practice, your memory can be simple: a living document with 'business facts,' 'tone and patterns,' 'decisions,' and 'recent corrections.' You don't need sophisticated technology to get started. You need the discipline to write something once and reuse it every time.</p>
 </div>
 <!-- exemplo pronto -->
 <p class="text-sm text-neutral-400 italic mb-3">Customer service assistant for a tattoo studio.</p>
@@ -659,29 +659,29 @@
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-4"><h4 class="font-semibold text-amber-400 text-sm mb-1">Remember stable information; always update it</h4><p class="text-xs text-neutral-400">Only memorize what is stable and reusable; memorized junk creates as much clutter as having no memory. And outdated memory is worse than noneê¢â¬âthe AI applies the old policy with complete confidence.</p></div>
 </div>
 <div class="flex justify-start mt-7">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done">Read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read</span>
 </button>
 </div>
 </section>
 <!-- ====================== TOPICO 6 ====================== -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-2#topico-6" id="topico-6">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-2#topico-6" id="topico-6">
 <div class="flex items-start justify-between gap-4 mb-5">
 <div class="flex items-center gap-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">6</span>
 <h2 class="text-2xl font-bold">ê¢Åâ¦ Pillar 5: VALIDATION ê¢â¬â how to know if itê¢â¬â¢s right</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Flag a question about this topic" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Flag a question about this topic" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
-<div class="ARCKHê-prose">
-<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHê-block="m1-2-t6-p1">This is the pillar that completes the system ê¢â¬â and the one most often ignored. Validation is how you know, without relying on your own eyes every time, whether the result is correct. Without it, the most treacherous collapse of all occurs: the illusion of productivity. The AI produces a lot, quickly, with an impeccable appearance ê¢â¬â and you assume itê¢â¬â¢s right because it LOOKS right. Impressive volume isnê¢â¬â¢t quality. Validation is what distinguishes the two.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t6-p2">AI is dangerously good at <strong class="text-amber-400">seem right</strong>. It writes confidently, formats things beautifully, uses the right toneê¢â¬âand may deliver completely wrong information with the same air of certainty as when itê¢â¬â¢s right. Thatê¢â¬â¢s why ê¢â¬Ålooks goodê¢â¬Â can never be your standard. You need validation that doesnê¢â¬â¢t depend on appearances.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t6-p3">Validation answers one question: ê¢â¬ÅHow do I know this is right WITHOUT having to check it by eye myself every time?ê¢â¬Â It comes directly from the objective. Remember the <strong class="text-amber-400">'it worked when ___, measured by ___'</strong>? That ê¢â¬Åmeasured byê¢â¬Â is your validation criterion. A well-crafted objective already gives you half of the validation criteria.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t6-p4">There are levels of validation, from the simplest to the most robust. <strong class="text-amber-400">Checklist</strong>: a list of criteria every output must meet (ê¢â¬Ådid it answer the question? is the tone right? did it make up any information? did it cite the source?ê¢â¬Â). <strong class="text-amber-400">Automatic rule</strong>: checks that donê¢â¬â¢t need you (ê¢â¬Ådoes the response include a price? Then it must match the price listê¢â¬Â). <strong class="text-amber-400">Cross-check</strong>: ask the AI itself to critique the output against the criteria before delivering it. And <strong class="text-amber-400">human sampling</strong>: you donê¢â¬â¢t check everything, but you check a sample to calibrate your trust in the system.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t6-p5">The key point: validation has to be <strong class="text-amber-400">DEFINED UP FRONT</strong> of the result. If you only know whether itê¢â¬â¢s good after seeing it, you donê¢â¬â¢t have validation ê¢â¬â you have an opinion. The standard for truth is written in advance so anyone (or the AI itself) can apply it and reach the same conclusion. Thatê¢â¬â¢s what makes the result TRUSTWORTHY in the literal sense: you can trust it without reinspecting everything.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t6-p6">Validation is also what lets you scale safely. Without it, automation is a gamble ê¢â¬â you multiply production without multiplying quality assurance. With it, you can let AI run because you have a filter that catches errors before they become problems. Validation is the <strong class="text-amber-400">safety net</strong> that lets you move faster.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t6-p7">The most common mistake: confusing 'the AI responded' with 'the AI got it right.' A generated response is output; a validated response is a result. Professional systems never trust raw output ê¢â¬â there's always a <strong class="text-amber-400">validation gate</strong> between what the AI generates and what becomes a real deliverable.</p>
+<div class="ARCKHÉ-prose">
+<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHÉ-block="m1-2-t6-p1">This is the pillar that completes the system ê¢â¬â and the one most often ignored. Validation is how you know, without relying on your own eyes every time, whether the result is correct. Without it, the most treacherous collapse of all occurs: the illusion of productivity. The AI produces a lot, quickly, with an impeccable appearance ê¢â¬â and you assume itê¢â¬â¢s right because it LOOKS right. Impressive volume isnê¢â¬â¢t quality. Validation is what distinguishes the two.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t6-p2">AI is dangerously good at <strong class="text-amber-400">seem right</strong>. It writes confidently, formats things beautifully, uses the right toneê¢â¬âand may deliver completely wrong information with the same air of certainty as when itê¢â¬â¢s right. Thatê¢â¬â¢s why ê¢â¬Ålooks goodê¢â¬Â can never be your standard. You need validation that doesnê¢â¬â¢t depend on appearances.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t6-p3">Validation answers one question: ê¢â¬ÅHow do I know this is right WITHOUT having to check it by eye myself every time?ê¢â¬Â It comes directly from the objective. Remember the <strong class="text-amber-400">'it worked when ___, measured by ___'</strong>? That ê¢â¬Åmeasured byê¢â¬Â is your validation criterion. A well-crafted objective already gives you half of the validation criteria.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t6-p4">There are levels of validation, from the simplest to the most robust. <strong class="text-amber-400">Checklist</strong>: a list of criteria every output must meet (ê¢â¬Ådid it answer the question? is the tone right? did it make up any information? did it cite the source?ê¢â¬Â). <strong class="text-amber-400">Automatic rule</strong>: checks that donê¢â¬â¢t need you (ê¢â¬Ådoes the response include a price? Then it must match the price listê¢â¬Â). <strong class="text-amber-400">Cross-check</strong>: ask the AI itself to critique the output against the criteria before delivering it. And <strong class="text-amber-400">human sampling</strong>: you donê¢â¬â¢t check everything, but you check a sample to calibrate your trust in the system.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t6-p5">The key point: validation has to be <strong class="text-amber-400">DEFINED UP FRONT</strong> of the result. If you only know whether itê¢â¬â¢s good after seeing it, you donê¢â¬â¢t have validation ê¢â¬â you have an opinion. The standard for truth is written in advance so anyone (or the AI itself) can apply it and reach the same conclusion. Thatê¢â¬â¢s what makes the result TRUSTWORTHY in the literal sense: you can trust it without reinspecting everything.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t6-p6">Validation is also what lets you scale safely. Without it, automation is a gamble ê¢â¬â you multiply production without multiplying quality assurance. With it, you can let AI run because you have a filter that catches errors before they become problems. Validation is the <strong class="text-amber-400">safety net</strong> that lets you move faster.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t6-p7">The most common mistake: confusing 'the AI responded' with 'the AI got it right.' A generated response is output; a validated response is a result. Professional systems never trust raw output ê¢â¬â there's always a <strong class="text-amber-400">validation gate</strong> between what the AI generates and what becomes a real deliverable.</p>
 </div>
 <!-- exemplo pronto -->
 <p class="text-sm text-neutral-400 italic mb-3">Assistant that drafts customer service replies for an online course.</p>
@@ -731,29 +731,29 @@
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-4"><h4 class="font-semibold text-amber-400 text-sm mb-1">Generated response ê¢â°Â  validated response</h4><p class="text-xs text-neutral-400">Generating is production; validating is the result. Confusing the two is the illusion of productivity. A professional system always puts a validation gate between what the AI generates and what becomes a real deliverable.</p></div>
 </div>
 <div class="flex justify-start mt-7">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done">Read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read</span>
 </button>
 </div>
 </section>
 <!-- ====================== TOPICO 7 ====================== -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-2#topico-7" id="topico-7">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-2#topico-7" id="topico-7">
 <div class="flex items-start justify-between gap-4 mb-5">
 <div class="flex items-center gap-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">7</span>
 <h2 class="text-2xl font-bold">ê°Å¸âÂºê¯Â¸Â The Intent Architecture Canvas</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Flag a question about this topic" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Flag a question about this topic" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
-<div class="ARCKHê-prose">
-<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHê-block="m1-2-t7-p1">You assembled the five pieces separately. Now they become a system. The Intention Architecture Canvas is a single sheet that brings together Context, Objectives, Rules, Memory, and Validation for a real intention ê¢â¬â yours. Itê¢â¬â¢s not a slide exercise: itê¢â¬â¢s the operational document that turns ê¢â¬ÅI want AI to do Xê¢â¬Â into something that runs reliably, repeatedly, and in alignment. When the five fields work together, youê¢â¬â¢ve stopped improvising and started designing.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t7-p2">The Canvas works because the pillars aren't independent ê¢â¬â they <strong class="text-amber-400">fit</strong>. The objective filters the context. The rules protect the objective. Memory feeds the context without starting over. Validation checks the objective. Filling in the Canvas forces these connections to surface. When one field doesnê¢â¬â¢t connect to the others, youê¢â¬â¢ve found a gap in your system.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t7-p3">A <strong class="text-amber-400">filling order</strong> matters. Start with INTENT in one sentence (even if itê¢â¬â¢s vague). Then OBJECTIVE, because it filters everything else. Next, CONTEXT (only what serves the objective), RULES (the limits that protect the objective), MEMORY (what persists so you donê¢â¬â¢t start over), and finally VALIDATION (derived directly from the objective). This is the chain from topic 1 turned into a document.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t7-p4">The Canvas has a <strong class="text-amber-400">consistency check</strong> built in. Reread the five fields and ask: Does the validation really check the objective? Do the rules protect against the real risks? Does the context include anything the objective doesnê¢â¬â¢t call for? Does the memory capture recurring things? If any answer is no, the system has a crack ê¢â¬â and itê¢â¬â¢s better to find it now, on paper, than in production.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t7-p5">A good Canvas fits on ONE page. Thatê¢â¬â¢s intentional. If you need five pages, either the intention is too big (split it in two) or youê¢â¬â¢re filling it with clutter (go back to the objective filter). The space constraint forces you to <strong class="text-amber-400">prioritization</strong> ê¢â¬â which is precisely the skill that separates an architect from a hoarder.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t7-p6">The Canvas isn't static. It's a <strong class="text-amber-400">living document</strong>: memory grows with corrections, rules gain new edge cases, and validation gets refined as you discover errors. Filling out the Canvas today is version 1. Using, reviewing, and improving it is what makes it a real asset for your business.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t7-p7">And hereê¢â¬â¢s the conceptual leap for today: when you fill out the Canvas, your focus is no longer on the AI ê¢â¬â itê¢â¬â¢s on the <strong class="text-amber-400">SYSTEM that guides the AI</strong>. You stopped thinking ê¢â¬Åwhat prompt should I write?ê¢â¬Â and started thinking ê¢â¬Åwhat structure makes every run reliable?ê¢â¬Â Thatê¢â¬â¢s the step up to Intent Architecture. The Canvas is its tangible form.</p>
+<div class="ARCKHÉ-prose">
+<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHÉ-block="m1-2-t7-p1">You assembled the five pieces separately. Now they become a system. The Intention Architecture Canvas is a single sheet that brings together Context, Objectives, Rules, Memory, and Validation for a real intention ê¢â¬â yours. Itê¢â¬â¢s not a slide exercise: itê¢â¬â¢s the operational document that turns ê¢â¬ÅI want AI to do Xê¢â¬Â into something that runs reliably, repeatedly, and in alignment. When the five fields work together, youê¢â¬â¢ve stopped improvising and started designing.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t7-p2">The Canvas works because the pillars aren't independent ê¢â¬â they <strong class="text-amber-400">fit</strong>. The objective filters the context. The rules protect the objective. Memory feeds the context without starting over. Validation checks the objective. Filling in the Canvas forces these connections to surface. When one field doesnê¢â¬â¢t connect to the others, youê¢â¬â¢ve found a gap in your system.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t7-p3">A <strong class="text-amber-400">filling order</strong> matters. Start with INTENT in one sentence (even if itê¢â¬â¢s vague). Then OBJECTIVE, because it filters everything else. Next, CONTEXT (only what serves the objective), RULES (the limits that protect the objective), MEMORY (what persists so you donê¢â¬â¢t start over), and finally VALIDATION (derived directly from the objective). This is the chain from topic 1 turned into a document.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t7-p4">The Canvas has a <strong class="text-amber-400">consistency check</strong> built in. Reread the five fields and ask: Does the validation really check the objective? Do the rules protect against the real risks? Does the context include anything the objective doesnê¢â¬â¢t call for? Does the memory capture recurring things? If any answer is no, the system has a crack ê¢â¬â and itê¢â¬â¢s better to find it now, on paper, than in production.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t7-p5">A good Canvas fits on ONE page. Thatê¢â¬â¢s intentional. If you need five pages, either the intention is too big (split it in two) or youê¢â¬â¢re filling it with clutter (go back to the objective filter). The space constraint forces you to <strong class="text-amber-400">prioritization</strong> ê¢â¬â which is precisely the skill that separates an architect from a hoarder.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t7-p6">The Canvas isn't static. It's a <strong class="text-amber-400">living document</strong>: memory grows with corrections, rules gain new edge cases, and validation gets refined as you discover errors. Filling out the Canvas today is version 1. Using, reviewing, and improving it is what makes it a real asset for your business.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t7-p7">And hereê¢â¬â¢s the conceptual leap for today: when you fill out the Canvas, your focus is no longer on the AI ê¢â¬â itê¢â¬â¢s on the <strong class="text-amber-400">SYSTEM that guides the AI</strong>. You stopped thinking ê¢â¬Åwhat prompt should I write?ê¢â¬Â and started thinking ê¢â¬Åwhat structure makes every run reliable?ê¢â¬Â Thatê¢â¬â¢s the step up to Intent Architecture. The Canvas is its tangible form.</p>
 </div>
 <!-- SVG B: o templo dos 5 pilares -->
 <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-5 mb-8 overflow-hidden">
@@ -844,9 +844,9 @@
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-4"><h4 class="font-semibold text-amber-400 text-sm mb-1">A living document, not a trophy</h4><p class="text-xs text-neutral-400">Memory grows through corrections, rules gain sharper boundaries, and validation improves with the mistakes you uncover. Today's Canvas is v1. The real value comes from using, reviewing, and improving it ê¢â¬â that's how it becomes a business asset.</p></div>
 </div>
 <div class="flex justify-start mt-7">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done">Read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read</span>
 </button>
 </div>
 </section>
@@ -854,7 +854,7 @@
 <!-- E1) EXERCICIOS PRATICOS -->
 <section class="mb-14">
 <h2 class="text-2xl font-bold mb-2">ê°Å¸âºÂ ê¯Â¸Â Practical Exercises</h2>
-<p class="text-neutral-400 mb-6 ARCKHê-prose">Use your real case. The answer key is an example, not the only correct answer.</p>
+<p class="text-neutral-400 mb-6 ARCKHÉ-prose">Use your real case. The answer key is an example, not the only correct answer.</p>
 <div class="bg-dark-800 border border-dark-600 rounded-xl p-6 mb-5">
 <h3 class="text-lg font-semibold mb-2">1. Crossing the chain: from vague intent to an operational model</h3>
 <p class="text-sm text-amber-400 mb-2"><strong>Objective:</strong> Practice turning an abstract intention into the chain Intention ê¢â â Context ê¢â â Process ê¢â â Outcome.</p>
@@ -1016,7 +1016,7 @@ Coherence test: validation checks the objective (yes); rules guard against real 
 <section class="mb-14">
 <div class="bg-gradient-to-br from-amber-900/20 to-dark-800 rounded-xl border border-amber-500/30 p-6 sm:p-8">
 <h2 class="text-2xl font-bold mb-2 flex items-center"><span class="mr-2">ê°Å¸Â§Â©</span>Intent Architecture Canvas (the 5 Pillars on one sheet)</h2>
-<p class="text-neutral-300 mb-6 ARCKHê-prose">A single page that brings together the 5 pillars for a real intention. Fill it out in this order: Intention ê¢â â Objective ê¢â â Context ê¢â â Rules ê¢â â Memory ê¢â â Validation. The example for each field comes from a small business customer service assistant. Itê¢â¬â¢s intentionally limited to one page: if it goes beyond that, either the intention is too big (split it in two) or it needs filtering (go back to the objective).</p>
+<p class="text-neutral-300 mb-6 ARCKHÉ-prose">A single page that brings together the 5 pillars for a real intention. Fill it out in this order: Intention ê¢â â Objective ê¢â â Context ê¢â â Rules ê¢â â Memory ê¢â â Validation. The example for each field comes from a small business customer service assistant. Itê¢â¬â¢s intentionally limited to one page: if it goes beyond that, either the intention is too big (split it in two) or it needs filtering (go back to the objective).</p>
 <div class="space-y-3">
 <div class="bg-dark-800/60 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">Intention (1 honest sentence, even if vague)</div><div class="text-neutral-300 text-sm">Example: Reliably answer my storeê¢â¬â¢s customersê¢â¬â¢ questions on WhatsApp without my having to be online all the time.</div></div>
 <div class="bg-dark-800/60 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">Objective (it worked when ___, measured by ___, because ___)</div><div class="text-neutral-300 text-sm">Example: Success means the customer gets the correct information they came for (product, price, timeline, exchange) in up to 1 response, in the brandê¢â¬â¢s tone, with nothing made up; measured by the validation checklist; because every question left unanswered becomes an abandoned cart.</div></div>
@@ -1030,15 +1030,15 @@ Coherence test: validation checks the objective (yes); rules guard against real 
 </section>
 <!-- E3) CHECAGEM LEVE -->
 <section class="mb-14">
-<div class="ARCKHê-check bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHê-check="modulo-1-2#q1">
+<div class="ARCKHÉ-check bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-1-2#q1">
 <p class="font-medium mb-4">You paste the entire company manual, three PDFs, and six months of history into the chat, but the AIê¢â¬â¢s answers get worse and more confusing. Based on the 5 pillars, whatê¢â¬â¢s the most likely diagnosis?</p>
-<div class="ARCKHê-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2.5 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="0" type="button">Missing context ê¢â¬â you need to add even more information</button>
-<button class="block w-full text-left px-4 py-2.5 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="1" type="button">Context without an objective became excess ê¢â¬â the objective that filters whatê¢â¬â¢s relevant is missing</button>
-<button class="block w-full text-left px-4 py-2.5 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="2" type="button">It's a memory problemê¢â¬âthe AI forgot the PDFs</button>
-<button class="block w-full text-left px-4 py-2.5 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="3" type="button">Itê¢â¬â¢s a validation problemê¢â¬âthe checklist is wrong</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2.5 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">Missing context ê¢â¬â you need to add even more information</button>
+<button class="block w-full text-left px-4 py-2.5 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">Context without an objective became excess ê¢â¬â the objective that filters whatê¢â¬â¢s relevant is missing</button>
+<button class="block w-full text-left px-4 py-2.5 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">It's a memory problemê¢â¬âthe AI forgot the PDFs</button>
+<button class="block w-full text-left px-4 py-2.5 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="3" type="button">Itê¢â¬â¢s a validation problemê¢â¬âthe checklist is wrong</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-ARCKHê-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 </section>
 <!-- E4) FACILITADOR -->
@@ -1088,7 +1088,7 @@ Coherence test: validation checks the objective (yes); rules guard against real 
 </main>
 <footer class="border-t border-dark-600 py-8 mt-8">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>Intent Architecture ê¢â¬â an immersion <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHê AI" rel="noopener" target="_blank">ARCKHê AI</a> êÂ· 2026</p>
+<p>Intent Architecture ê¢â¬â an immersion <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a> êÂ· 2026</p>
 </div>
 </footer>
 <!-- SCRIPTS: nucleo v1 -->
@@ -1107,15 +1107,15 @@ Coherence test: validation checks the objective (yes); rules guard against real 
     function closeModal(){ document.querySelectorAll('.modal').forEach(m=>m.classList.add('hidden')); document.body.style.overflow='auto'; }
     document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
 
-    // Toggle sol/lua ê¢â â integra com ARCKHê.prefs (consistente entre paginas), com fallback v1.
+    // Toggle sol/lua ê¢â â integra com ARCKHÉ.prefs (consistente entre paginas), com fallback v1.
     (function () {
       var btn = document.getElementById('theme-toggle');
       if (!btn) return;
       btn.addEventListener('click', function () {
-        if (window.ARCKHê && ARCKHê.setPref && ARCKHê.getPrefs) {
-          var cur = ARCKHê.getPrefs().theme;
-          var next = (cur === 'claro' || cur === 'sepia') ? 'ARCKHê-dark' : 'claro';
-          ARCKHê.setPref('theme', next);
+        if (window.ARCKHÉ && ARCKHÉ.setPref && ARCKHÉ.getPrefs) {
+          var cur = ARCKHÉ.getPrefs().theme;
+          var next = (cur === 'claro' || cur === 'sepia') ? 'ARCKHÉ-dark' : 'claro';
+          ARCKHÉ.setPref('theme', next);
         } else {
           var html = document.documentElement;
           html.classList.toggle('dark');
@@ -1129,8 +1129,8 @@ Coherence test: validation checks the objective (yes); rules guard against real 
 <!-- Camada de aprendizagem v2 -->
 <script src="../assets/learn.js"></script>
 <script>
-    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') { window.ARCKHê.init(); }
-    if (window.ARCKHê && ARCKHê.registerCheck) ARCKHê.registerCheck('modulo-1-2#q1', {
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
+    if (window.ARCKHÉ && ARCKHÉ.registerCheck) ARCKHÉ.registerCheck('modulo-1-2#q1', {
       answer: 1,
       explain: {
         0: "Errado. O problema nêÂ£o êÂ© falta de informaêÂ§êÂ£o ê¢â¬â êÂ© o contrêÂ¡rio. Adicionar mais sêÂ³ aumenta o ruêÂ­do. O sintoma 'piorou com mais contexto' indica excesso, nêÂ£o escassez.",

@@ -5,29 +5,29 @@
 <link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="arquitetura-intencao" name="ARCKHê-course"/>
-<title>DêÂ­a 2 ê¢â¬â Los 5 Pilares: estructurar la intenciêÂ³n | Arquitectura de IntenciêÂ³n êÂ· ARCKHê AI</title>
+<meta content="arquitetura-intencao" name="ARCKHÉ-course"/>
+<title>DêÂ­a 2 ê¢â¬â Los 5 Pilares: estructurar la intenciêÂ³n | Arquitectura de IntenciêÂ³n êÂ· ARCKHÉ AI</title>
 <!-- 1) ANTI-FOUC: bloqueante, ANTES do Tailwind. Aplica .dark + data-theme + prefs de leitura antes do 1o paint. Default dark/amber no erro. -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'amber' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'amber' };
       function clone(o){var r={};for(var x in o)r[x]=o[x];return r;}
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHê.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHê-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark'; }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'ARCKHê-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
@@ -35,7 +35,7 @@
       html.setAttribute('data-accent', p.accent || 'amber');
       html.setAttribute('data-line-width', String(p.lineWidth || 68));
       var s = html.style; var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -59,7 +59,7 @@
 <link href="../assets/learn.css" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <!-- Manifesto do curso (OBRIGATORIO, identico em TODA pagina) -->
-<script data-ARCKHê-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
   {
     "course": "arquitetura-intencao",
     "tracks": [
@@ -78,7 +78,7 @@
     .topic-explanation { display: none; }
     .topic-explanation.active { display: block; }
     html { scroll-behavior: smooth; }
-    [id^="topico-"], [data-ARCKHê-topic], main [id] { scroll-margin-top: 84px; }
+    [id^="topico-"], [data-ARCKHÉ-topic], main [id] { scroll-margin-top: 84px; }
 
     /* Light mode ê¢â¬â Parte 1: base */
     html:not(.dark) body { background-color: #f8fafc; }
@@ -131,9 +131,9 @@
       .wf-a:nth-child(4){animation-delay:.75s}
     }
   </style>
-<link href="https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao/ hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao/" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../dia-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">PT</a><a href="../en/dia-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">EN</a><a href="./dia-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">ES</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../dia-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">PT</a><a href="../en/dia-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">EN</a><a href="./dia-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">ES</a></div>
 <a class="skip" href="#conteudo">Pasar al contenido</a>
 <!-- NAVIGATION (identico em todas as paginas) -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
@@ -145,7 +145,7 @@
 <span class="font-bold text-lg hidden sm:inline">Arquitectura de IntenciêÂ³n</span>
 </a>
 <span class="text-neutral-600 hidden sm:inline">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHê AI" rel="noopener" target="_blank">ARCKHê AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-2.5 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="index.html">Inicio</a>
@@ -153,11 +153,11 @@
 <a class="px-2.5 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-amber-400 bg-amber-500/10" href="dia-2.html"><span class="sm:hidden">D2</span><span class="hidden sm:inline">DêÂ­a 2</span></a>
 <a class="px-2.5 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="dia-3.html"><span class="sm:hidden">D3</span><span class="hidden sm:inline">DêÂ­a 3</span></a>
 <a class="px-2.5 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="dia-4.html"><span class="sm:hidden">D4</span><span class="hidden sm:inline">DêÂ­a 4</span></a>
-<button class="ml-1 inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHê-journey-open="" title="Mi recorrido" type="button">
+<button class="ml-1 inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHÉ-journey-open="" title="Mi recorrido" type="button">
 <span aria-hidden="true">ê¢âÂ·</span><span class="hidden sm:inline">Recorrido</span>
-<span aria-hidden="true" class="ARCKHê-journey-badge hidden" data-count="0" data-ARCKHê-journey-badge=""></span>
+<span aria-hidden="true" class="ARCKHÉ-journey-badge hidden" data-count="0" data-ARCKHÉ-journey-badge=""></span>
 </button>
-<button aria-expanded="false" class="ARCKHê-appearance-trigger inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHê-appearance-toggle="[data-ARCKHê-appearance]" title="Apariencia y lectura" type="button">
+<button aria-expanded="false" class="ARCKHÉ-appearance-trigger inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHÉ-appearance-toggle="[data-ARCKHÉ-appearance]" title="Apariencia y lectura" type="button">
 <span aria-hidden="true">ê¢ââ</span><span class="hidden sm:inline">Apariencia</span>
 </button>
 <button aria-label="Alternar claro/oscuro" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors" id="theme-toggle" title="Alternar claro/oscuro">
@@ -168,40 +168,40 @@
 </div>
 </div>
 <!-- Painel de aparencia (escondido por padrao; data-open via JS) -->
-<div aria-label="Apariencia y lectura" class="ARCKHê-appearance-pop" data-ARCKHê-appearance="" role="dialog">
-<div class="ARCKHê-segment"><span class="ARCKHê-segment-label">Tema</span>
-<button data-ARCKHê-set-theme="ARCKHê-dark">Oscuro</button>
-<button data-ARCKHê-set-theme="claro">Claro</button>
-<button data-ARCKHê-set-theme="sepia">Sepia</button>
-<button data-ARCKHê-set-theme="foco">Enfoque</button>
-<button data-ARCKHê-set-theme="contraste">Alto contraste</button>
+<div aria-label="Apariencia y lectura" class="ARCKHÉ-appearance-pop" data-ARCKHÉ-appearance="" role="dialog">
+<div class="ARCKHÉ-segment"><span class="ARCKHÉ-segment-label">Tema</span>
+<button data-ARCKHÉ-set-theme="ARCKHÉ-dark">Oscuro</button>
+<button data-ARCKHÉ-set-theme="claro">Claro</button>
+<button data-ARCKHÉ-set-theme="sepia">Sepia</button>
+<button data-ARCKHÉ-set-theme="foco">Enfoque</button>
+<button data-ARCKHÉ-set-theme="contraste">Alto contraste</button>
 </div>
-<div class="ARCKHê-segment"><span class="ARCKHê-segment-label">Fuente</span>
-<button data-ARCKHê-set-font="inter">Inter</button>
-<button data-ARCKHê-set-font="system">Sistema</button>
-<button data-ARCKHê-set-font="leitura">Lectura</button>
+<div class="ARCKHÉ-segment"><span class="ARCKHÉ-segment-label">Fuente</span>
+<button data-ARCKHÉ-set-font="inter">Inter</button>
+<button data-ARCKHÉ-set-font="system">Sistema</button>
+<button data-ARCKHÉ-set-font="leitura">Lectura</button>
 </div>
-<div class="ARCKHê-segment"><span class="ARCKHê-segment-label">TamaêÂ±o</span>
-<button data-ARCKHê-set-fontscale="100">A</button>
-<button data-ARCKHê-set-fontscale="112">A+</button>
-<button data-ARCKHê-set-fontscale="125">A++</button>
+<div class="ARCKHÉ-segment"><span class="ARCKHÉ-segment-label">TamaêÂ±o</span>
+<button data-ARCKHÉ-set-fontscale="100">A</button>
+<button data-ARCKHÉ-set-fontscale="112">A+</button>
+<button data-ARCKHÉ-set-fontscale="125">A++</button>
 </div>
-<div class="ARCKHê-segment"><span class="ARCKHê-segment-label">Ancho</span>
-<button data-ARCKHê-set-linewidth="60">Estrecho</button>
-<button data-ARCKHê-set-linewidth="68">Medio</button>
-<button data-ARCKHê-set-linewidth="75">Largo</button>
+<div class="ARCKHÉ-segment"><span class="ARCKHÉ-segment-label">Ancho</span>
+<button data-ARCKHÉ-set-linewidth="60">Estrecho</button>
+<button data-ARCKHÉ-set-linewidth="68">Medio</button>
+<button data-ARCKHÉ-set-linewidth="75">Largo</button>
 </div>
-<div class="ARCKHê-segment"><span class="ARCKHê-segment-label">Entrelinea</span>
-<button data-ARCKHê-set-leading="1.45">Compacto</button>
-<button data-ARCKHê-set-leading="1.7">CêÂ³modo</button>
+<div class="ARCKHÉ-segment"><span class="ARCKHÉ-segment-label">Entrelinea</span>
+<button data-ARCKHÉ-set-leading="1.45">Compacto</button>
+<button data-ARCKHÉ-set-leading="1.7">CêÂ³modo</button>
 </div>
-<div aria-label="Color de acento" class="ARCKHê-accent-grid">
-<button data-ARCKHê-set-accent="emerald" title="Esmeralda"></button>
-<button data-ARCKHê-set-accent="blue" title="Azul"></button>
-<button data-ARCKHê-set-accent="purple" title="Morado"></button>
-<button data-ARCKHê-set-accent="amber" title="êÂmbar"></button>
-<button data-ARCKHê-set-accent="teal" title="Teal"></button>
-<button data-ARCKHê-set-accent="rose" title="Rosa"></button>
+<div aria-label="Color de acento" class="ARCKHÉ-accent-grid">
+<button data-ARCKHÉ-set-accent="emerald" title="Esmeralda"></button>
+<button data-ARCKHÉ-set-accent="blue" title="Azul"></button>
+<button data-ARCKHÉ-set-accent="purple" title="Morado"></button>
+<button data-ARCKHÉ-set-accent="amber" title="êÂmbar"></button>
+<button data-ARCKHÉ-set-accent="teal" title="Teal"></button>
+<button data-ARCKHÉ-set-accent="rose" title="Rosa"></button>
 </div>
 </div>
 </nav>
@@ -213,7 +213,7 @@
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
 <span class="inline-block px-3 py-1 bg-amber-500/20 text-amber-400 text-xs font-semibold rounded-full mb-4">DêÂA 2</span>
 <h1 class="text-3xl sm:text-4xl font-bold mb-3">ê°Å¸Â§Â± Los 5 Pilares: estructurar la intenciêÂ³n</h1>
-<p class="text-lg text-neutral-400 max-w-3xl ARCKHê-prose">El mêÂ©todo en la prêÂ¡ctica: de la idea abstracta al sistema operativo que ofrece resultados confiables, repetibles y alineados.</p>
+<p class="text-lg text-neutral-400 max-w-3xl ARCKHÉ-prose">El mêÂ©todo en la prêÂ¡ctica: de la idea abstracta al sistema operativo que ofrece resultados confiables, repetibles y alineados.</p>
 <!-- objetivos de aprendizagem -->
 <div class="mt-6 grid sm:grid-cols-2 gap-2 max-w-3xl">
 <div class="flex items-start gap-2 text-sm text-neutral-300"><span class="text-amber-400 mt-0.5">ê¢Åâ</span><span>Entender la cadena IntenciêÂ³n ê¢â â Contexto ê¢â â Proceso ê¢â â Resultado y usarla para transformar una idea vaga en un modelo operativo</span></div>
@@ -238,43 +238,43 @@
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
 <div class="lg:grid lg:grid-cols-[220px_1fr] lg:gap-10">
 <!-- ASIDE TOC -->
-<nav aria-label="êÂndice del dêÂ­a" class="hidden lg:block sticky top-24 self-start text-sm" data-ARCKHê-toc="">
-<p class="text-neutral-400 mb-2">SecciêÂ³n <span data-ARCKHê-section-counter=""></span></p>
+<nav aria-label="êÂndice del dêÂ­a" class="hidden lg:block sticky top-24 self-start text-sm" data-ARCKHÉ-toc="">
+<p class="text-neutral-400 mb-2">SecciêÂ³n <span data-ARCKHÉ-section-counter=""></span></p>
 <ol class="space-y-1">
-<li><a class="ARCKHê-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-1">1. El puente de la idea a la ejecuciêÂ³n</a></li>
-<li><a class="ARCKHê-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-2">2. Pilar 1: Contexto</a></li>
-<li><a class="ARCKHê-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-3">3. Pilar 2: Objetivos</a></li>
-<li><a class="ARCKHê-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-4">4. Pilar 3: Reglas</a></li>
-<li><a class="ARCKHê-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-5">5. Pilar 4: Memoria</a></li>
-<li><a class="ARCKHê-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-6">6. Pilar 5: ValidaciêÂ³n</a></li>
-<li><a class="ARCKHê-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-7">7. El Canvas</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-1">1. El puente de la idea a la ejecuciêÂ³n</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-2">2. Pilar 1: Contexto</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-3">3. Pilar 2: Objetivos</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-4">4. Pilar 3: Reglas</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-5">5. Pilar 4: Memoria</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-6">6. Pilar 5: ValidaciêÂ³n</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-7">7. El Canvas</a></li>
 </ol>
 </nav>
 <!-- COLUNA DE CONTEUDO -->
 <div>
 <!-- medidor do modulo -->
-<div aria-label="Progreso del dêÂ­a" aria-valuemax="100" aria-valuemin="0" class="mb-10" data-ARCKHê-meter="modulo:1-2" role="progressbar">
-<div class="flex justify-between text-sm mb-1.5"><span class="ARCKHê-meter-label" data-ARCKHê-meter-frac="">0 de 7</span><span class="text-amber-400 font-semibold" data-ARCKHê-meter-pct="">0%</span></div>
-<div class="ARCKHê-bar"><div class="ARCKHê-bar__fill" data-ARCKHê-meter-fill=""></div></div>
+<div aria-label="Progreso del dêÂ­a" aria-valuemax="100" aria-valuemin="0" class="mb-10" data-ARCKHÉ-meter="modulo:1-2" role="progressbar">
+<div class="flex justify-between text-sm mb-1.5"><span class="ARCKHÉ-meter-label" data-ARCKHÉ-meter-frac="">0 de 7</span><span class="text-amber-400 font-semibold" data-ARCKHÉ-meter-pct="">0%</span></div>
+<div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
 </div>
-<article data-ARCKHê-module="1-2" data-ARCKHê-track="1">
+<article data-ARCKHÉ-module="1-2" data-ARCKHÉ-track="1">
 <!-- ====================== TOPICO 1 ====================== -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-2#topico-1" id="topico-1">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-2#topico-1" id="topico-1">
 <div class="flex items-start justify-between gap-4 mb-5">
 <div class="flex items-center gap-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">1</span>
 <h2 class="text-2xl font-bold">ê°Å¸Åâ° El puente ideaê¢â âejecuciêÂ³n: la cadena IntenciêÂ³n ê¢â â Contexto ê¢â â Proceso ê¢â â Resultado</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
-<div class="ARCKHê-prose">
-<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHê-block="m1-2-t1-p1">Todo uso inadecuado de la IA empieza igual: alguien tiene una intenciêÂ³n en mente y la lleva directamente al chat, esperando que el resultado salga listo. El problema no es la IA: faltan peldaêÂ±os entre la idea y la entrega. La cadena IntenciêÂ³n ê¢â â Contexto ê¢â â Proceso ê¢â â Resultado es el puente que forman esos peldaêÂ±os. Cuando la recorres completa, la IA deja de adivinar y empieza a ejecutar.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t1-p2"><strong class="text-amber-400">IntenciêÂ³n</strong> es lo que quieres en el fondo, casi siempre de forma vaga. êÂ«Quiero mejorar la atenciêÂ³nêÂ» es pura intenciêÂ³n. Nadie puede ejecutar eso directamente, ni têÂº ni la IA. Es un deseo, no una instrucciêÂ³n.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t1-p3"><strong class="text-amber-400">Contexto</strong> es todo lo que la IA necesita saber para entender la situaciêÂ³n: quiêÂ©n es el negocio, quiêÂ©n es el cliente, cuêÂ¡l es el tono, quêÂ© existe ya y quêÂ© estêÂ¡ fuera de alcance. Sin contexto, la IA llena los vacêÂ­os con suposiciones genêÂ©ricas, y las suposiciones genêÂ©ricas son el origen del 90% de las respuestas inêÂºtiles.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t1-p4"><strong class="text-amber-400">Proceso</strong> es la secuencia de pasos que transforma la intenciêÂ³n en un resultado, dentro de unas reglas y usando memoria. No es êÂ«la IA piensa y respondeêÂ». Es êÂ«recibe la pregunta ê¢â â consulta lo que sabe sobre el cliente ê¢â â aplica las reglas ê¢â â redacta con el tono adecuado ê¢â â valida antes de entregarêÂ». El proceso es lo que hace que el resultado sea REPETIBLE: maêÂ±ana, con otro insumo, se vuelve a ejecutar el mismo recorrido.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t1-p5"><strong class="text-amber-400">Resultado</strong> es la entrega concreta y verificable: la respuesta enviada, el texto publicado, el informe generado. Y aquêÂ­ estêÂ¡ el truco: el resultado solo cuenta como êÂ©xito si cumple los criterios que definiste en el objetivo. Un resultado sin criterios es solo êÂ«algo que produjo la IAêÂ».</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t1-p6">La magia de la cadena es que es <strong class="text-amber-400">direccional</strong>. No puedes definir un buen proceso sin contexto. No puedes validar un resultado sin un objetivo. Cada eslabêÂ³n sostiene al siguiente. Saltarse uno es lo que provoca los colapsos del DêÂ­a 1: la intenciêÂ³n sin estructura se vuelve ruido; el contexto sin objetivo se vuelve exceso.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t1-p7">En la prêÂ¡ctica, recorrer la cadena consiste en hacer cuatro preguntas en orden: (1) êÂ¿QuêÂ© quiero realmente? (2) êÂ¿QuêÂ© necesita saber la IA para entenderlo? (3) êÂ¿QuêÂ© pasos y lêÂ­mites se aplican? (4) êÂ¿CêÂ³mo sêÂ© que quedêÂ³ bien? Los <strong class="text-amber-400">5 pilares</strong> de hoy son exactamente el detalle de esas preguntas.</p>
+<div class="ARCKHÉ-prose">
+<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHÉ-block="m1-2-t1-p1">Todo uso inadecuado de la IA empieza igual: alguien tiene una intenciêÂ³n en mente y la lleva directamente al chat, esperando que el resultado salga listo. El problema no es la IA: faltan peldaêÂ±os entre la idea y la entrega. La cadena IntenciêÂ³n ê¢â â Contexto ê¢â â Proceso ê¢â â Resultado es el puente que forman esos peldaêÂ±os. Cuando la recorres completa, la IA deja de adivinar y empieza a ejecutar.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t1-p2"><strong class="text-amber-400">IntenciêÂ³n</strong> es lo que quieres en el fondo, casi siempre de forma vaga. êÂ«Quiero mejorar la atenciêÂ³nêÂ» es pura intenciêÂ³n. Nadie puede ejecutar eso directamente, ni têÂº ni la IA. Es un deseo, no una instrucciêÂ³n.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t1-p3"><strong class="text-amber-400">Contexto</strong> es todo lo que la IA necesita saber para entender la situaciêÂ³n: quiêÂ©n es el negocio, quiêÂ©n es el cliente, cuêÂ¡l es el tono, quêÂ© existe ya y quêÂ© estêÂ¡ fuera de alcance. Sin contexto, la IA llena los vacêÂ­os con suposiciones genêÂ©ricas, y las suposiciones genêÂ©ricas son el origen del 90% de las respuestas inêÂºtiles.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t1-p4"><strong class="text-amber-400">Proceso</strong> es la secuencia de pasos que transforma la intenciêÂ³n en un resultado, dentro de unas reglas y usando memoria. No es êÂ«la IA piensa y respondeêÂ». Es êÂ«recibe la pregunta ê¢â â consulta lo que sabe sobre el cliente ê¢â â aplica las reglas ê¢â â redacta con el tono adecuado ê¢â â valida antes de entregarêÂ». El proceso es lo que hace que el resultado sea REPETIBLE: maêÂ±ana, con otro insumo, se vuelve a ejecutar el mismo recorrido.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t1-p5"><strong class="text-amber-400">Resultado</strong> es la entrega concreta y verificable: la respuesta enviada, el texto publicado, el informe generado. Y aquêÂ­ estêÂ¡ el truco: el resultado solo cuenta como êÂ©xito si cumple los criterios que definiste en el objetivo. Un resultado sin criterios es solo êÂ«algo que produjo la IAêÂ».</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t1-p6">La magia de la cadena es que es <strong class="text-amber-400">direccional</strong>. No puedes definir un buen proceso sin contexto. No puedes validar un resultado sin un objetivo. Cada eslabêÂ³n sostiene al siguiente. Saltarse uno es lo que provoca los colapsos del DêÂ­a 1: la intenciêÂ³n sin estructura se vuelve ruido; el contexto sin objetivo se vuelve exceso.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t1-p7">En la prêÂ¡ctica, recorrer la cadena consiste en hacer cuatro preguntas en orden: (1) êÂ¿QuêÂ© quiero realmente? (2) êÂ¿QuêÂ© necesita saber la IA para entenderlo? (3) êÂ¿QuêÂ© pasos y lêÂ­mites se aplican? (4) êÂ¿CêÂ³mo sêÂ© que quedêÂ³ bien? Los <strong class="text-amber-400">5 pilares</strong> de hoy son exactamente el detalle de esas preguntas.</p>
 </div>
 <!-- SVG A: a cadeia -->
 <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-5 mb-8 overflow-hidden">
@@ -352,29 +352,29 @@
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-4"><h4 class="font-semibold text-amber-400 text-sm mb-1">El resultado solo cuenta si cumple un criterio</h4><p class="text-xs text-neutral-400">Una entrega que nadie sabe evaluar no es un êÂ©xito: es producciêÂ³n. Un resultado confiable es el que cumple con el criterio definido de antemano. Sin un criterio, tienes actividad, no resultados.</p></div>
 </div>
 <div class="flex justify-start mt-7">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done">LeêÂ­do</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span><span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- ====================== TOPICO 2 ====================== -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-2#topico-2" id="topico-2">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-2#topico-2" id="topico-2">
 <div class="flex items-start justify-between gap-4 mb-5">
 <div class="flex items-center gap-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">2</span>
 <h2 class="text-2xl font-bold">ê°Å¸ââê¯Â¸Â Pilar 1: CONTEXTO ê¢â¬â lo que la IA necesita saber</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
-<div class="ARCKHê-prose">
-<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHê-block="m1-2-t2-p1">El contexto es la base de la pirêÂ¡mide de los 5 pilares. Es todo lo que la IA necesita saber sobre la situaciêÂ³n para dejar de responder de forma genêÂ©rica. Pero hay una trampa en la que casi todos caen: creer que mêÂ¡s contexto siempre es mejor. No lo es. Sin un objetivo que lo filtre, el contexto se convierte en una montaêÂ±a de informaciêÂ³n que confunde mêÂ¡s de lo que ayuda.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t2-p2">Piensa en el contexto como el <strong class="text-amber-400">briefing</strong> que le darêÂ­as a un empleado nuevo el primer dêÂ­a. De quêÂ© trata el negocio, quiêÂ©n es el cliente, cuêÂ¡l es el tono de la casa, quêÂ© existe ya y quêÂ© estêÂ¡ fuera de alcance. Un empleado sin instrucciones inventa; una IA sin contexto tambiêÂ©n.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t2-p3">El contexto tiene capas. EstêÂ¡ el contexto de <strong class="text-amber-400">negocio</strong> (quêÂ© vendemos, a quiêÂ©n, cuêÂ¡l es nuestra diferencia). Tiene el contexto del <strong class="text-amber-400">cliente/situaciêÂ³n</strong> (quiêÂ©n estêÂ¡ del otro lado, quêÂ© sabe ya y en quêÂ© punto del recorrido estêÂ¡). Y estêÂ¡ el contexto de la <strong class="text-amber-400">entrega</strong> (formato esperado, canal, tono, restricciones de lenguaje). Los tres deben quedar claros.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t2-p4">El error mêÂ¡s comêÂºn no es tener poco contexto, sino tener contexto sin enfoque. La persona pega el manual completo de la empresa, tres PDF y el historial de seis meses, y cree que asêÂ­ estêÂ¡ dando toda la informaciêÂ³n. En realidad, estêÂ¡ generando ruido. Ahora la IA tiene que adivinar quêÂ© parte de todo eso importa para esta tarea. Demasiado contexto sin filtro ahoga la seêÂ±al en el ruido.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t2-p5">El filtro del contexto es el <strong class="text-amber-400">objetivo</strong>. PregêÂºntate siempre: êÂ«êÂ¿esta informaciêÂ³n ayuda a la IA a lograr el resultado que quiero?êÂ». Si sêÂ­, inclêÂºyela. Si es solo êÂ«bueno saberloêÂ», dêÂ©jala fuera. Por eso los pilares aparecen en este orden: el contexto es lo primero que se completa, pero el objetivo (el siguiente pilar) indica quêÂ© contexto es relevante.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t2-p6">Un buen contexto es <strong class="text-amber-400">especêÂ­fico y prêÂ¡ctico</strong>. êÂ«AtenciêÂ³n amableêÂ» no es contexto: es un adjetivo. êÂ«Usa un tono cêÂ¡lido, trata al cliente de ê¢â¬ÅtêÂºê¢â¬Â, evita la jerga y siempre confirma el nombre del producto antes de dar el precioêÂ»: eso es contexto que la IA puede usar.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t2-p7">Una forma prêÂ¡ctica de comprobar si tu contexto es adecuado: dêÂ¡selo a otra persona (sin explicarle nada) y mira si podrêÂ­a hacer la tarea. Si todavêÂ­a tiene preguntas, tu IA tambiêÂ©n las tiene; solo que no pregunta, inventa.</p>
+<div class="ARCKHÉ-prose">
+<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHÉ-block="m1-2-t2-p1">El contexto es la base de la pirêÂ¡mide de los 5 pilares. Es todo lo que la IA necesita saber sobre la situaciêÂ³n para dejar de responder de forma genêÂ©rica. Pero hay una trampa en la que casi todos caen: creer que mêÂ¡s contexto siempre es mejor. No lo es. Sin un objetivo que lo filtre, el contexto se convierte en una montaêÂ±a de informaciêÂ³n que confunde mêÂ¡s de lo que ayuda.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t2-p2">Piensa en el contexto como el <strong class="text-amber-400">briefing</strong> que le darêÂ­as a un empleado nuevo el primer dêÂ­a. De quêÂ© trata el negocio, quiêÂ©n es el cliente, cuêÂ¡l es el tono de la casa, quêÂ© existe ya y quêÂ© estêÂ¡ fuera de alcance. Un empleado sin instrucciones inventa; una IA sin contexto tambiêÂ©n.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t2-p3">El contexto tiene capas. EstêÂ¡ el contexto de <strong class="text-amber-400">negocio</strong> (quêÂ© vendemos, a quiêÂ©n, cuêÂ¡l es nuestra diferencia). Tiene el contexto del <strong class="text-amber-400">cliente/situaciêÂ³n</strong> (quiêÂ©n estêÂ¡ del otro lado, quêÂ© sabe ya y en quêÂ© punto del recorrido estêÂ¡). Y estêÂ¡ el contexto de la <strong class="text-amber-400">entrega</strong> (formato esperado, canal, tono, restricciones de lenguaje). Los tres deben quedar claros.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t2-p4">El error mêÂ¡s comêÂºn no es tener poco contexto, sino tener contexto sin enfoque. La persona pega el manual completo de la empresa, tres PDF y el historial de seis meses, y cree que asêÂ­ estêÂ¡ dando toda la informaciêÂ³n. En realidad, estêÂ¡ generando ruido. Ahora la IA tiene que adivinar quêÂ© parte de todo eso importa para esta tarea. Demasiado contexto sin filtro ahoga la seêÂ±al en el ruido.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t2-p5">El filtro del contexto es el <strong class="text-amber-400">objetivo</strong>. PregêÂºntate siempre: êÂ«êÂ¿esta informaciêÂ³n ayuda a la IA a lograr el resultado que quiero?êÂ». Si sêÂ­, inclêÂºyela. Si es solo êÂ«bueno saberloêÂ», dêÂ©jala fuera. Por eso los pilares aparecen en este orden: el contexto es lo primero que se completa, pero el objetivo (el siguiente pilar) indica quêÂ© contexto es relevante.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t2-p6">Un buen contexto es <strong class="text-amber-400">especêÂ­fico y prêÂ¡ctico</strong>. êÂ«AtenciêÂ³n amableêÂ» no es contexto: es un adjetivo. êÂ«Usa un tono cêÂ¡lido, trata al cliente de ê¢â¬ÅtêÂºê¢â¬Â, evita la jerga y siempre confirma el nombre del producto antes de dar el precioêÂ»: eso es contexto que la IA puede usar.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t2-p7">Una forma prêÂ¡ctica de comprobar si tu contexto es adecuado: dêÂ¡selo a otra persona (sin explicarle nada) y mira si podrêÂ­a hacer la tarea. Si todavêÂ­a tiene preguntas, tu IA tambiêÂ©n las tiene; solo que no pregunta, inventa.</p>
 </div>
 <!-- exemplo pronto -->
 <p class="text-sm text-neutral-400 italic mb-3">Asistente de atenciêÂ³n al cliente de una cafeterêÂ­a que vende granos especiales en lêÂ­nea.</p>
@@ -424,29 +424,29 @@
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-4"><h4 class="font-semibold text-amber-400 text-sm mb-1">EspecêÂ­fico y prêÂ¡ctico, no un adjetivo</h4><p class="text-xs text-neutral-400">'AtenciêÂ³n amable' es un deseo. 'Trata al cliente de têÂº, sin jerga, confirma el producto antes de dar el precio' es contexto que la IA puede ejecutar. Cambia los adjetivos por comportamientos observables.</p></div>
 </div>
 <div class="flex justify-start mt-7">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done">LeêÂ­do</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span><span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- ====================== TOPICO 3 ====================== -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-2#topico-3" id="topico-3">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-2#topico-3" id="topico-3">
 <div class="flex items-start justify-between gap-4 mb-5">
 <div class="flex items-center gap-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">3</span>
 <h2 class="text-2xl font-bold">ê°Å¸Å½Â¯ Pilar 2: OBJETIVOS ê¢â¬â quêÂ© es el êÂ©xito y por quêÂ©</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
-<div class="ARCKHê-prose">
-<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHê-block="m1-2-t3-p1">Si el contexto es lo que la IA necesita saber, el objetivo es hacia dêÂ³nde se dirige. Es el pilar que orienta a todos los demêÂ¡s: filtra el contexto, justifica las reglas y define quêÂ© se va a revisar en la validaciêÂ³n. Sin un objetivo claro, tienes una IA bien informada que da vueltas en cêÂ­rculo. El objetivo no es êÂ«lo que quiero que hagaêÂ», sino êÂ«cêÂ³mo voy a saber si saliêÂ³ bienêÂ».</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t3-p2">Un objetivo malo describe la <strong class="text-amber-400">actividad</strong>: "responder a los clientes". Un buen objetivo describe el <strong class="text-amber-400">resultado objetivo</strong>: "resolver la duda del cliente en la primera respuesta, sin que tenga que repetir la pregunta". êÂ¿Notas la diferencia? El primero es una tarea infinita; el segundo tiene una lêÂ­nea de llegada verificable.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t3-p3">Un buen objetivo responde dos preguntas: QUêâ° es el êÂ©xito y POR QUêâ°. El êÂ«quêÂ©êÂ» define el objetivo. El <strong class="text-amber-400">ê¢â¬Åpor quêÂ©ê¢â¬Â</strong> da el criterio de decisiêÂ³n para los casos grises ê¢â¬ây todo sistema real tiene casos grises. Cuando la IA (o têÂº) no sabe quêÂ© camino seguir, lo que decide es el êÂ«por quêÂ©êÂ».</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t3-p4">Los objetivos deben ser <strong class="text-amber-400">observables</strong>. Si no puedes mirar el resultado y decir êÂ«lo logrêÂ³êÂ» o êÂ«no lo logrêÂ³êÂ», el objetivo todavêÂ­a es vago. êÂ«Mejorar la experienciaêÂ» no es observable. êÂ«El cliente recibe una respuesta correcta en hasta 2 minutos, con el tono de la marca y sin informaciêÂ³n inventadaêÂ» sêÂ­ es observable: puedes comprobarlo punto por punto.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t3-p5">Cuidado con la <strong class="text-amber-400">inflaciêÂ³n de objetivos</strong>. Intentar que una misma ejecuciêÂ³n sea rêÂ¡pida, profunda, creativa, segura y barata al mismo tiempo es una receta para la mediocridad en todo. Los buenos objetivos establecen prioridades: êÂ¿cuêÂ¡l es el resultado PRINCIPAL y quêÂ© restricciones no puede infringir? êÂ«RêÂ¡pido, pero sin inventar informaciêÂ³nêÂ» es mejor que êÂ«rêÂ¡pido, preciso, completo yêÂ».</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t3-p6">El objetivo tambiêÂ©n permite distinguir el contexto relevante del exceso. Volviendo al pilar anterior: solo sabes que el historial de RR. HH. es ruido porque el objetivo es êÂ«resolver una consulta de compraêÂ». Cambia el objetivo a êÂ«capacitar a un nuevo agente de atenciêÂ³nêÂ» y RR. HH. se vuelve relevante. El contexto no es bueno ni malo en sêÂ­ mismo: es bueno o malo PARA UN OBJETIVO.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t3-p7">Forma prêÂ¡ctica de escribir: completa la frase êÂ«<strong class="text-amber-400">FuncionêÂ³ cuando ___ , medido por ___ , porque ___</strong>.êÂ» Si no puedes completar los tres espacios, el objetivo todavêÂ­a no estêÂ¡ listo.</p>
+<div class="ARCKHÉ-prose">
+<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHÉ-block="m1-2-t3-p1">Si el contexto es lo que la IA necesita saber, el objetivo es hacia dêÂ³nde se dirige. Es el pilar que orienta a todos los demêÂ¡s: filtra el contexto, justifica las reglas y define quêÂ© se va a revisar en la validaciêÂ³n. Sin un objetivo claro, tienes una IA bien informada que da vueltas en cêÂ­rculo. El objetivo no es êÂ«lo que quiero que hagaêÂ», sino êÂ«cêÂ³mo voy a saber si saliêÂ³ bienêÂ».</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t3-p2">Un objetivo malo describe la <strong class="text-amber-400">actividad</strong>: "responder a los clientes". Un buen objetivo describe el <strong class="text-amber-400">resultado objetivo</strong>: "resolver la duda del cliente en la primera respuesta, sin que tenga que repetir la pregunta". êÂ¿Notas la diferencia? El primero es una tarea infinita; el segundo tiene una lêÂ­nea de llegada verificable.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t3-p3">Un buen objetivo responde dos preguntas: QUêâ° es el êÂ©xito y POR QUêâ°. El êÂ«quêÂ©êÂ» define el objetivo. El <strong class="text-amber-400">ê¢â¬Åpor quêÂ©ê¢â¬Â</strong> da el criterio de decisiêÂ³n para los casos grises ê¢â¬ây todo sistema real tiene casos grises. Cuando la IA (o têÂº) no sabe quêÂ© camino seguir, lo que decide es el êÂ«por quêÂ©êÂ».</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t3-p4">Los objetivos deben ser <strong class="text-amber-400">observables</strong>. Si no puedes mirar el resultado y decir êÂ«lo logrêÂ³êÂ» o êÂ«no lo logrêÂ³êÂ», el objetivo todavêÂ­a es vago. êÂ«Mejorar la experienciaêÂ» no es observable. êÂ«El cliente recibe una respuesta correcta en hasta 2 minutos, con el tono de la marca y sin informaciêÂ³n inventadaêÂ» sêÂ­ es observable: puedes comprobarlo punto por punto.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t3-p5">Cuidado con la <strong class="text-amber-400">inflaciêÂ³n de objetivos</strong>. Intentar que una misma ejecuciêÂ³n sea rêÂ¡pida, profunda, creativa, segura y barata al mismo tiempo es una receta para la mediocridad en todo. Los buenos objetivos establecen prioridades: êÂ¿cuêÂ¡l es el resultado PRINCIPAL y quêÂ© restricciones no puede infringir? êÂ«RêÂ¡pido, pero sin inventar informaciêÂ³nêÂ» es mejor que êÂ«rêÂ¡pido, preciso, completo yêÂ».</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t3-p6">El objetivo tambiêÂ©n permite distinguir el contexto relevante del exceso. Volviendo al pilar anterior: solo sabes que el historial de RR. HH. es ruido porque el objetivo es êÂ«resolver una consulta de compraêÂ». Cambia el objetivo a êÂ«capacitar a un nuevo agente de atenciêÂ³nêÂ» y RR. HH. se vuelve relevante. El contexto no es bueno ni malo en sêÂ­ mismo: es bueno o malo PARA UN OBJETIVO.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t3-p7">Forma prêÂ¡ctica de escribir: completa la frase êÂ«<strong class="text-amber-400">FuncionêÂ³ cuando ___ , medido por ___ , porque ___</strong>.êÂ» Si no puedes completar los tres espacios, el objetivo todavêÂ­a no estêÂ¡ listo.</p>
 </div>
 <!-- exemplo pronto -->
 <p class="text-sm text-neutral-400 italic mb-3">Asistente de atenciêÂ³n al cliente de una pequeêÂ±a tienda online de ropa.</p>
@@ -496,29 +496,29 @@
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-4"><h4 class="font-semibold text-amber-400 text-sm mb-1">Prioriza: un objetivo, restricciones claras</h4><p class="text-xs text-neutral-400">Querer rapidez + profundidad + creatividad + bajo costo al mismo tiempo conduce a una mediocridad general. Elige el resultado principal y enumera las restricciones que no puede incumplir. êÂ«RêÂ¡pido, pero sin inventar nuncaêÂ» supera a êÂ«todo al mismo tiempoêÂ».</p></div>
 </div>
 <div class="flex justify-start mt-7">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done">LeêÂ­do</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span><span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- ====================== TOPICO 4 ====================== -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-2#topico-4" id="topico-4">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-2#topico-4" id="topico-4">
 <div class="flex items-start justify-between gap-4 mb-5">
 <div class="flex items-center gap-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">4</span>
 <h2 class="text-2xl font-bold">ê°Å¸Å¡Â§ Pilar 3: REGLAS ê¢â¬â lêÂ­mites de operaciêÂ³n</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
-<div class="ARCKHê-prose">
-<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHê-block="m1-2-t4-p1">El contexto y el objetivo indican quêÂ© hacer y hacia dêÂ³nde ir. Las reglas indican por dêÂ³nde NO pasar. Son los lêÂ­mites operativos: las lêÂ­neas que la IA no cruza, aunque en ese momento parezca una buena idea. AquêÂ­ se esconde un colapso peligroso: cuanto mêÂ¡s automatizas, mêÂ¡s se multiplica cada error. La automatizaciêÂ³n sin reglas no solo es improductiva: es arriesgada.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t4-p2">La regla es distinta del objetivo. El objetivo es lo que quieres que ocurra; <strong class="text-amber-400">regla</strong> es lo que no aceptas que ocurra bajo ninguna circunstancia. êÂ«Resolver la duda rêÂ¡pidoêÂ» es un objetivo. êÂ«Nunca informar un precio sin confirmar el producto exactoêÂ» es una regla. El objetivo puede ser flexible; la regla, no.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t4-p3">Las reglas existen porque la IA es <strong class="text-amber-400">confiada incluso cuando estêÂ¡ equivocada</strong>. No duda al inventar un plazo de entrega ni al prometer un descuento que no existe. Las reglas son las barreras que impiden que su confianza se convierta en un problema para ti. Piensa en ellas como los pasamanos de una escalera: la mayor parte del tiempo ni los tocas, pero cuando tropiezas evitan que te caigas.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t4-p4">Hay tres tipos de reglas que todo sistema necesita. <strong class="text-amber-400">Prohibiciones</strong> (quêÂ© nunca hacer: inventar datos, prometer lo que no puedes cumplir, hablar de la competencia, dar consejos legales o mêÂ©dicos). <strong class="text-amber-400">Obligaciones</strong> (quêÂ© hacer siempre: confirmar la identidad antes de compartir datos sensibles, citar la fuente, mantener el tono). Y <strong class="text-amber-400">rutas de escape</strong> (quêÂ© hacer cuando algo queda fuera de alcance: 'si se trata de una queja grave, deriva el caso a una persona; no intentes resolverlo por tu cuenta').</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t4-p5">A <strong class="text-amber-400">ruta de escape</strong> es la regla mêÂ¡s subestimada y la mêÂ¡s importante. Los sistemas no se rompen cuando todo sale bien: se rompen en los bordes. Definir explêÂ­citamente quêÂ© hace la IA cuando NO sabe, cuando la solicitud estêÂ¡ fuera del alcance o cuando el riesgo es alto es lo que separa un sistema profesional de un juguete. Sin una ruta de escape, la IA improvisa justo cuando improvisar es mêÂ¡s peligroso.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t4-p6">Cuanto mêÂ¡s automatizado estêÂ¡ todo, mêÂ¡s importan las reglas, y esa es la parte contraintuitiva. Cuando TêÅ¡ respondes cada mensaje, tu criterio es la regla. Cuando la IA responde 500 mensajes por sêÂ­ sola, un error en la regla no ocurre una vez: ocurre 500 veces antes de que te des cuenta. <strong class="text-amber-400">La escala multiplica los aciertos Y los errores.</strong> Las reglas garantizan que solo los aciertos escalen.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t4-p7">Una buena regla es especêÂ­fica y comprobable, igual que un objetivo. êÂ«Ten cuidado con los datosêÂ» no es una regla. êÂ«Nunca repitas el CPF, la direcciêÂ³n ni el nêÂºmero de tarjeta en la respuestaêÂ» sêÂ­ lo es: se puede comprobar si se incumpliêÂ³.</p>
+<div class="ARCKHÉ-prose">
+<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHÉ-block="m1-2-t4-p1">El contexto y el objetivo indican quêÂ© hacer y hacia dêÂ³nde ir. Las reglas indican por dêÂ³nde NO pasar. Son los lêÂ­mites operativos: las lêÂ­neas que la IA no cruza, aunque en ese momento parezca una buena idea. AquêÂ­ se esconde un colapso peligroso: cuanto mêÂ¡s automatizas, mêÂ¡s se multiplica cada error. La automatizaciêÂ³n sin reglas no solo es improductiva: es arriesgada.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t4-p2">La regla es distinta del objetivo. El objetivo es lo que quieres que ocurra; <strong class="text-amber-400">regla</strong> es lo que no aceptas que ocurra bajo ninguna circunstancia. êÂ«Resolver la duda rêÂ¡pidoêÂ» es un objetivo. êÂ«Nunca informar un precio sin confirmar el producto exactoêÂ» es una regla. El objetivo puede ser flexible; la regla, no.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t4-p3">Las reglas existen porque la IA es <strong class="text-amber-400">confiada incluso cuando estêÂ¡ equivocada</strong>. No duda al inventar un plazo de entrega ni al prometer un descuento que no existe. Las reglas son las barreras que impiden que su confianza se convierta en un problema para ti. Piensa en ellas como los pasamanos de una escalera: la mayor parte del tiempo ni los tocas, pero cuando tropiezas evitan que te caigas.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t4-p4">Hay tres tipos de reglas que todo sistema necesita. <strong class="text-amber-400">Prohibiciones</strong> (quêÂ© nunca hacer: inventar datos, prometer lo que no puedes cumplir, hablar de la competencia, dar consejos legales o mêÂ©dicos). <strong class="text-amber-400">Obligaciones</strong> (quêÂ© hacer siempre: confirmar la identidad antes de compartir datos sensibles, citar la fuente, mantener el tono). Y <strong class="text-amber-400">rutas de escape</strong> (quêÂ© hacer cuando algo queda fuera de alcance: 'si se trata de una queja grave, deriva el caso a una persona; no intentes resolverlo por tu cuenta').</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t4-p5">A <strong class="text-amber-400">ruta de escape</strong> es la regla mêÂ¡s subestimada y la mêÂ¡s importante. Los sistemas no se rompen cuando todo sale bien: se rompen en los bordes. Definir explêÂ­citamente quêÂ© hace la IA cuando NO sabe, cuando la solicitud estêÂ¡ fuera del alcance o cuando el riesgo es alto es lo que separa un sistema profesional de un juguete. Sin una ruta de escape, la IA improvisa justo cuando improvisar es mêÂ¡s peligroso.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t4-p6">Cuanto mêÂ¡s automatizado estêÂ¡ todo, mêÂ¡s importan las reglas, y esa es la parte contraintuitiva. Cuando TêÅ¡ respondes cada mensaje, tu criterio es la regla. Cuando la IA responde 500 mensajes por sêÂ­ sola, un error en la regla no ocurre una vez: ocurre 500 veces antes de que te des cuenta. <strong class="text-amber-400">La escala multiplica los aciertos Y los errores.</strong> Las reglas garantizan que solo los aciertos escalen.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t4-p7">Una buena regla es especêÂ­fica y comprobable, igual que un objetivo. êÂ«Ten cuidado con los datosêÂ» no es una regla. êÂ«Nunca repitas el CPF, la direcciêÂ³n ni el nêÂºmero de tarjeta en la respuestaêÂ» sêÂ­ lo es: se puede comprobar si se incumpliêÂ³.</p>
 </div>
 <!-- TIMELINE: os trêÂªs tipos de regra como processo -->
 <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wide mb-4">Los tres tipos de reglas, en secuencia</h3>
@@ -587,29 +587,29 @@
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-4"><h4 class="font-semibold text-amber-400 text-sm mb-1">La escala multiplica el error de la regla</h4><p class="text-xs text-neutral-400">Cuando têÂº respondes, tu criterio es la regla. Cuando la IA responde 500 veces, una falla en la regla se convierte en 500 fallas antes de que la veas. La automatizaciêÂ³n sin reglas no es improductiva: es un riesgo multiplicado.</p></div>
 </div>
 <div class="flex justify-start mt-7">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done">LeêÂ­do</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span><span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- ====================== TOPICO 5 ====================== -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-2#topico-5" id="topico-5">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-2#topico-5" id="topico-5">
 <div class="flex items-start justify-between gap-4 mb-5">
 <div class="flex items-center gap-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">5</span>
 <h2 class="text-2xl font-bold">ê°Å¸Â§Â  Pilar 4: MEMORIA ê¢â¬â lo que persiste entre ejecuciones</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
-<div class="ARCKHê-prose">
-<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHê-block="m1-2-t5-p1">Los tres primeros pilares funcionan dentro de UNA ejecuciêÂ³n. La memoria es lo que conecta una ejecuciêÂ³n con la siguiente. Es el pilar que hace que tu sistema DEJE de empezar desde cero cada vez. Sin memoria, vuelves a explicar todo en cada uso, y la IA repite los mismos errores, olvida tus preferencias y nunca mejora. Con memoria, el sistema acumula. Esa es la diferencia entre una herramienta y algo que aprende contigo.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t5-p2">Memoria, aquêÂ­, no es el têÂ©rmino têÂ©cnico de "ventana de contexto". Es un concepto de arquitectura: quêÂ© patrones, conocimientos y decisiones deben <strong class="text-amber-400">persistir</strong> para que no tengas que volver a crearlos en cada ejecuciêÂ³n. Es la diferencia entre un empleado al que capacitas una vez y un pasante que cambia cada semana.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t5-p3">Hay tres cosas que vale la pena memorizar. <strong class="text-amber-400">Patrones y preferencias</strong>: 'siempre firmamos las respuestas con el nombre de la tienda', 'nuestro tono evita el exceso de signos de exclamaciêÂ³n', 'este cliente ya comprêÂ³ antes y prefiere que lo llamen por su nombre'. <strong class="text-amber-400">Conocimiento estable</strong>: el catêÂ¡logo, la polêÂ­tica de cambios, las preguntas frecuentes ê¢â¬â informaciêÂ³n que cambia lentamente y no hace falta volver a pegar cada vez. <strong class="text-amber-400">Decisiones ya tomadas</strong>: 'ya decidimos que no atendemos por telêÂ©fono', 'la respuesta estêÂ¡ndar para las solicitudes de descuento es X' ê¢â¬â para no volver a abrir la misma discusiêÂ³n una y otra vez.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t5-p4">El error clêÂ¡sico es tratar cada interacciêÂ³n como si fuera la primera. La persona vuelve a explicar el negocio, pega de nuevo el catêÂ¡logo y reescribe las reglas en cada conversaciêÂ³n. Eso es improductivo y, peor aêÂºn, inconsistente, porque cada vez lo explica de forma un poco diferente y el sistema responde de forma un poco diferente. La memoria es lo que garantiza <strong class="text-amber-400">consistencia</strong> a lo largo del tiempo, no solo dentro de una respuesta.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t5-p5">La memoria tambiêÂ©n es donde el sistema MEJORA. Cada vez que corriges a la IA ("no, nuestro plazo es de 2 dêÂ­as, no 3"), esa <strong class="text-amber-400">correcciêÂ³n</strong> deberêÂ­a convertirse en memoria; si no, maêÂ±ana vas a corregir lo mismo. Un sistema bien diseêÂ±ado captura las correcciones y los buenos ejemplos, y los reutiliza. Sin eso, estêÂ¡s en un bucle de SêÂ­sifo: empujas la misma piedra todos los dêÂ­as.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t5-p6">Pero la memoria tiene el mismo lêÂ­mite que el contexto: no todo merece ser recordado. Memorizar basura es tan malo como no memorizar nada: se convierte en un historial inflado de informaciêÂ³n desactualizada que contamina las respuestas. La regla es: memoriza lo que <strong class="text-amber-400">estable y reutilizable</strong>. La informaciêÂ³n que cambia a cada rato no es memoria, es un dato del momento. Y la memoria debe actualizarse: una polêÂ­tica antigua memorizada es peor que no tener ninguna, porque la IA la aplica con confianza.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t5-p7">En la prêÂ¡ctica, tu memoria puede ser sencilla: un documento vivo con "datos del negocio", "tono y patrones", "decisiones" y "correcciones recientes". No necesitas tecnologêÂ­a sofisticada para empezar. Necesitas disciplina para escribir una vez y reutilizar siempre.</p>
+<div class="ARCKHÉ-prose">
+<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHÉ-block="m1-2-t5-p1">Los tres primeros pilares funcionan dentro de UNA ejecuciêÂ³n. La memoria es lo que conecta una ejecuciêÂ³n con la siguiente. Es el pilar que hace que tu sistema DEJE de empezar desde cero cada vez. Sin memoria, vuelves a explicar todo en cada uso, y la IA repite los mismos errores, olvida tus preferencias y nunca mejora. Con memoria, el sistema acumula. Esa es la diferencia entre una herramienta y algo que aprende contigo.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t5-p2">Memoria, aquêÂ­, no es el têÂ©rmino têÂ©cnico de "ventana de contexto". Es un concepto de arquitectura: quêÂ© patrones, conocimientos y decisiones deben <strong class="text-amber-400">persistir</strong> para que no tengas que volver a crearlos en cada ejecuciêÂ³n. Es la diferencia entre un empleado al que capacitas una vez y un pasante que cambia cada semana.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t5-p3">Hay tres cosas que vale la pena memorizar. <strong class="text-amber-400">Patrones y preferencias</strong>: 'siempre firmamos las respuestas con el nombre de la tienda', 'nuestro tono evita el exceso de signos de exclamaciêÂ³n', 'este cliente ya comprêÂ³ antes y prefiere que lo llamen por su nombre'. <strong class="text-amber-400">Conocimiento estable</strong>: el catêÂ¡logo, la polêÂ­tica de cambios, las preguntas frecuentes ê¢â¬â informaciêÂ³n que cambia lentamente y no hace falta volver a pegar cada vez. <strong class="text-amber-400">Decisiones ya tomadas</strong>: 'ya decidimos que no atendemos por telêÂ©fono', 'la respuesta estêÂ¡ndar para las solicitudes de descuento es X' ê¢â¬â para no volver a abrir la misma discusiêÂ³n una y otra vez.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t5-p4">El error clêÂ¡sico es tratar cada interacciêÂ³n como si fuera la primera. La persona vuelve a explicar el negocio, pega de nuevo el catêÂ¡logo y reescribe las reglas en cada conversaciêÂ³n. Eso es improductivo y, peor aêÂºn, inconsistente, porque cada vez lo explica de forma un poco diferente y el sistema responde de forma un poco diferente. La memoria es lo que garantiza <strong class="text-amber-400">consistencia</strong> a lo largo del tiempo, no solo dentro de una respuesta.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t5-p5">La memoria tambiêÂ©n es donde el sistema MEJORA. Cada vez que corriges a la IA ("no, nuestro plazo es de 2 dêÂ­as, no 3"), esa <strong class="text-amber-400">correcciêÂ³n</strong> deberêÂ­a convertirse en memoria; si no, maêÂ±ana vas a corregir lo mismo. Un sistema bien diseêÂ±ado captura las correcciones y los buenos ejemplos, y los reutiliza. Sin eso, estêÂ¡s en un bucle de SêÂ­sifo: empujas la misma piedra todos los dêÂ­as.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t5-p6">Pero la memoria tiene el mismo lêÂ­mite que el contexto: no todo merece ser recordado. Memorizar basura es tan malo como no memorizar nada: se convierte en un historial inflado de informaciêÂ³n desactualizada que contamina las respuestas. La regla es: memoriza lo que <strong class="text-amber-400">estable y reutilizable</strong>. La informaciêÂ³n que cambia a cada rato no es memoria, es un dato del momento. Y la memoria debe actualizarse: una polêÂ­tica antigua memorizada es peor que no tener ninguna, porque la IA la aplica con confianza.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t5-p7">En la prêÂ¡ctica, tu memoria puede ser sencilla: un documento vivo con "datos del negocio", "tono y patrones", "decisiones" y "correcciones recientes". No necesitas tecnologêÂ­a sofisticada para empezar. Necesitas disciplina para escribir una vez y reutilizar siempre.</p>
 </div>
 <!-- exemplo pronto -->
 <p class="text-sm text-neutral-400 italic mb-3">Asistente de atenciêÂ³n al cliente de un estudio de tatuajes.</p>
@@ -659,29 +659,29 @@
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-4"><h4 class="font-semibold text-amber-400 text-sm mb-1">Memoriza lo estable, actualiza siempre</h4><p class="text-xs text-neutral-400">Solo vale la pena memorizar lo que es estable y reutilizable; la informaciêÂ³n inêÂºtil memorizada contamina tanto como la falta de memoria. Y una memoria desactualizada es peor que no tener ninguna: la IA aplica la polêÂ­tica vieja con toda confianza.</p></div>
 </div>
 <div class="flex justify-start mt-7">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done">LeêÂ­do</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span><span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- ====================== TOPICO 6 ====================== -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-2#topico-6" id="topico-6">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-2#topico-6" id="topico-6">
 <div class="flex items-start justify-between gap-4 mb-5">
 <div class="flex items-center gap-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">6</span>
 <h2 class="text-2xl font-bold">ê¢Åâ¦ Pilar 5: VALIDACIêâN ê¢â¬â cêÂ³mo saber si estêÂ¡ bien</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
-<div class="ARCKHê-prose">
-<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHê-block="m1-2-t6-p1">Este es el pilar que cierra el sistema y el mêÂ¡s ignorado. La validaciêÂ³n es cêÂ³mo sabes, sin depender de tu propia mirada cada vez, si el resultado es correcto. Sin ella, ocurre el colapso mêÂ¡s engaêÂ±oso de todos: la ilusiêÂ³n de productividad. La IA produce mucho y rêÂ¡pido, con una apariencia impecable, y têÂº asumes que estêÂ¡ bien porque PARECE estar bien. Un volumen atractivo no es calidad. La validaciêÂ³n es lo que distingue ambas cosas.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t6-p2">La IA es peligrosamente buena para <strong class="text-amber-400">parecer correcta</strong>. Escribe con confianza, da un formato atractivo, usa el tono adecuadoê¢â¬Â¦ y puede estar entregando informaciêÂ³n completamente equivocada con la misma apariencia que una respuesta correcta. Por eso, êÂ«parece buenoêÂ» nunca puede ser tu criterio. Necesitas una validaciêÂ³n que no dependa de la apariencia.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t6-p3">La ValidaciêÂ³n responde una pregunta: êÂ«êÂ¿cêÂ³mo sêÂ© que esto estêÂ¡ bien SIN tener que ser yo quien lo revise a simple vista cada vez?êÂ». Surge directamente del objetivo. Recuerda el <strong class="text-amber-400">'saliêÂ³ bien cuando ___, medido por ___'</strong>? Ese 'medido por' ES tu criterio de validaciêÂ³n. Un objetivo bien formulado ya deja lista la mitad de la validaciêÂ³n.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t6-p4">Hay niveles de validaciêÂ³n, desde el mêÂ¡s simple hasta el mêÂ¡s sêÂ³lido. <strong class="text-amber-400">Lista de verificaciêÂ³n</strong>: una lista de criterios que todo resultado debe cumplir ('êÂ¿respondiêÂ³ la pregunta? êÂ¿estêÂ¡ en el tono adecuado? êÂ¿no inventêÂ³ datos? êÂ¿citêÂ³ la fuente?'). <strong class="text-amber-400">Regla automêÂ¡tica</strong>: verificaciones que no te necesitan ('êÂ¿la respuesta incluye un precio? Entonces debe coincidir con la tabla'). <strong class="text-amber-400">RevisiêÂ³n cruzada</strong>: pedirle a la propia IA que critique el resultado segêÂºn los criterios antes de entregarlo. Y <strong class="text-amber-400">muestreo humano</strong>: no lo revisas todo, pero verificas una muestra para calibrar la confianza en el sistema.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t6-p5">El punto clave: la validaciêÂ³n tiene que ser <strong class="text-amber-400">DEFINIBLE DE ANTEMANO</strong> del resultado. Si solo sabes si estêÂ¡ bien despuêÂ©s de verlo, no tienes validaciêÂ³n: tienes una opiniêÂ³n. El criterio de verdad se escribe antes, para que cualquier persona (o la propia IA) pueda aplicarlo y llegar a la misma conclusiêÂ³n. Eso es lo que hace que el resultado sea CONFIABLE en el sentido literal: puedes confiar en êÂ©l sin volver a inspeccionarlo todo.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t6-p6">La ValidaciêÂ³n tambiêÂ©n es lo que permite escalar con seguridad. Sin ella, automatizar es apostar: multiplicas la producciêÂ³n sin multiplicar la garantêÂ­a de calidad. Con ella, puedes dejar que la IA trabaje porque tienes un filtro que detecta lo que sale mal antes de que se convierta en un problema. La ValidaciêÂ³n es el <strong class="text-amber-400">cinturêÂ³n de seguridad</strong> que permite acelerar.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t6-p7">El error mêÂ¡s comêÂºn: confundir êÂ«la IA respondiêÂ³êÂ» con êÂ«la IA acertêÂ³êÂ». Una respuesta generada es producciêÂ³n; una respuesta validada es un resultado. Los sistemas profesionales nunca confêÂ­an en la producciêÂ³n sin revisar: siempre hay un <strong class="text-amber-400">puerta de validaciêÂ³n</strong> entre lo que genera la IA y lo que se convierte en una entrega real.</p>
+<div class="ARCKHÉ-prose">
+<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHÉ-block="m1-2-t6-p1">Este es el pilar que cierra el sistema y el mêÂ¡s ignorado. La validaciêÂ³n es cêÂ³mo sabes, sin depender de tu propia mirada cada vez, si el resultado es correcto. Sin ella, ocurre el colapso mêÂ¡s engaêÂ±oso de todos: la ilusiêÂ³n de productividad. La IA produce mucho y rêÂ¡pido, con una apariencia impecable, y têÂº asumes que estêÂ¡ bien porque PARECE estar bien. Un volumen atractivo no es calidad. La validaciêÂ³n es lo que distingue ambas cosas.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t6-p2">La IA es peligrosamente buena para <strong class="text-amber-400">parecer correcta</strong>. Escribe con confianza, da un formato atractivo, usa el tono adecuadoê¢â¬Â¦ y puede estar entregando informaciêÂ³n completamente equivocada con la misma apariencia que una respuesta correcta. Por eso, êÂ«parece buenoêÂ» nunca puede ser tu criterio. Necesitas una validaciêÂ³n que no dependa de la apariencia.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t6-p3">La ValidaciêÂ³n responde una pregunta: êÂ«êÂ¿cêÂ³mo sêÂ© que esto estêÂ¡ bien SIN tener que ser yo quien lo revise a simple vista cada vez?êÂ». Surge directamente del objetivo. Recuerda el <strong class="text-amber-400">'saliêÂ³ bien cuando ___, medido por ___'</strong>? Ese 'medido por' ES tu criterio de validaciêÂ³n. Un objetivo bien formulado ya deja lista la mitad de la validaciêÂ³n.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t6-p4">Hay niveles de validaciêÂ³n, desde el mêÂ¡s simple hasta el mêÂ¡s sêÂ³lido. <strong class="text-amber-400">Lista de verificaciêÂ³n</strong>: una lista de criterios que todo resultado debe cumplir ('êÂ¿respondiêÂ³ la pregunta? êÂ¿estêÂ¡ en el tono adecuado? êÂ¿no inventêÂ³ datos? êÂ¿citêÂ³ la fuente?'). <strong class="text-amber-400">Regla automêÂ¡tica</strong>: verificaciones que no te necesitan ('êÂ¿la respuesta incluye un precio? Entonces debe coincidir con la tabla'). <strong class="text-amber-400">RevisiêÂ³n cruzada</strong>: pedirle a la propia IA que critique el resultado segêÂºn los criterios antes de entregarlo. Y <strong class="text-amber-400">muestreo humano</strong>: no lo revisas todo, pero verificas una muestra para calibrar la confianza en el sistema.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t6-p5">El punto clave: la validaciêÂ³n tiene que ser <strong class="text-amber-400">DEFINIBLE DE ANTEMANO</strong> del resultado. Si solo sabes si estêÂ¡ bien despuêÂ©s de verlo, no tienes validaciêÂ³n: tienes una opiniêÂ³n. El criterio de verdad se escribe antes, para que cualquier persona (o la propia IA) pueda aplicarlo y llegar a la misma conclusiêÂ³n. Eso es lo que hace que el resultado sea CONFIABLE en el sentido literal: puedes confiar en êÂ©l sin volver a inspeccionarlo todo.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t6-p6">La ValidaciêÂ³n tambiêÂ©n es lo que permite escalar con seguridad. Sin ella, automatizar es apostar: multiplicas la producciêÂ³n sin multiplicar la garantêÂ­a de calidad. Con ella, puedes dejar que la IA trabaje porque tienes un filtro que detecta lo que sale mal antes de que se convierta en un problema. La ValidaciêÂ³n es el <strong class="text-amber-400">cinturêÂ³n de seguridad</strong> que permite acelerar.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t6-p7">El error mêÂ¡s comêÂºn: confundir êÂ«la IA respondiêÂ³êÂ» con êÂ«la IA acertêÂ³êÂ». Una respuesta generada es producciêÂ³n; una respuesta validada es un resultado. Los sistemas profesionales nunca confêÂ­an en la producciêÂ³n sin revisar: siempre hay un <strong class="text-amber-400">puerta de validaciêÂ³n</strong> entre lo que genera la IA y lo que se convierte en una entrega real.</p>
 </div>
 <!-- exemplo pronto -->
 <p class="text-sm text-neutral-400 italic mb-3">Asistente que redacta respuestas de atenciêÂ³n al cliente para un curso en lêÂ­nea.</p>
@@ -731,29 +731,29 @@
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-4"><h4 class="font-semibold text-amber-400 text-sm mb-1">Respuesta generada ê¢â°Â  respuesta validada</h4><p class="text-xs text-neutral-400">Generar es producciêÂ³n; validar es resultado. Confundir ambas cosas es una ilusiêÂ³n de productividad. Un sistema profesional siempre pone una puerta de validaciêÂ³n entre lo que genera la IA y lo que se convierte en una entrega real.</p></div>
 </div>
 <div class="flex justify-start mt-7">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done">LeêÂ­do</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span><span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- ====================== TOPICO 7 ====================== -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-2#topico-7" id="topico-7">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-2#topico-7" id="topico-7">
 <div class="flex items-start justify-between gap-4 mb-5">
 <div class="flex items-center gap-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">7</span>
 <h2 class="text-2xl font-bold">ê°Å¸âÂºê¯Â¸Â El Canvas de Arquitectura de IntenciêÂ³n</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
-<div class="ARCKHê-prose">
-<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHê-block="m1-2-t7-p1">Preparaste las cinco piezas por separado. Ahora se convierten en un sistema. El Lienzo de Arquitectura de IntenciêÂ³n es una sola hoja que reêÂºne Contexto, Objetivos, Reglas, Memoria y ValidaciêÂ³n para una intenciêÂ³n real: la tuya. No es un ejercicio para una presentaciêÂ³n: es el documento operativo que transforma êÂ«quiero que la IA haga XêÂ» en algo que funciona de forma confiable, repetible y alineada. Cuando los cinco campos se conectan entre sêÂ­, dejas de improvisar y empiezas a diseêÂ±ar.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t7-p2">El Canvas funciona porque los pilares no son independientes: se <strong class="text-amber-400">encajan</strong>. El objetivo filtra el contexto. Las reglas protegen el objetivo. La memoria aporta al contexto sin empezar de nuevo. La validaciêÂ³n comprueba el objetivo. Completar el Canvas obliga a hacer visibles estas conexiones. Cuando un campo no se relaciona con los demêÂ¡s, encontraste una brecha en tu sistema.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t7-p3">A <strong class="text-amber-400">orden de llenado</strong> importa. Empieza por la INTENCIêâN en una frase (aunque sea vaga). DespuêÂ©s, el OBJETIVO, porque es lo que filtra todo lo demêÂ¡s. Luego el CONTEXTO (solo lo que sirve al objetivo), las REGLAS (los lêÂ­mites que protegen el objetivo), la MEMORIA (lo que persiste para no empezar de nuevo) y, por êÂºltimo, la VALIDACIêâN (derivada directamente del objetivo). Es la cadena del tema 1 convertida en documento.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t7-p4">El Canvas tiene un <strong class="text-amber-400">prueba de coherencia</strong> integrado. Vuelve a leer los cinco campos y pregêÂºntate: êÂ¿la validaciêÂ³n realmente comprueba el objetivo? êÂ¿Las reglas protegen contra los riesgos reales? êÂ¿El contexto incluye algo que el objetivo no pide? êÂ¿La memoria captura lo que se repite? Si aparece algêÂºn êÂ«noêÂ», el sistema tiene una grieta; es mejor encontrarla ahora, sobre el papel, que en producciêÂ³n.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t7-p5">Un buen Canvas cabe en UNA hoja. Es intencional. Si necesitas cinco pêÂ¡ginas, o la intenciêÂ³n es demasiado grande (divêÂ­dela en dos) o estêÂ¡s llenêÂ¡ndola de cosas innecesarias (vuelve al filtro del objetivo). La limitaciêÂ³n de espacio obliga a <strong class="text-amber-400">priorizaciêÂ³n</strong> ê¢â¬â que es precisamente la habilidad que distingue al arquitecto del acumulador.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t7-p6">El Canvas no es estêÂ¡tico. Es un <strong class="text-amber-400">documento vivo</strong>: la memoria crece con las correcciones, las reglas incorporan nuevos casos lêÂ­mite y la validaciêÂ³n se afina a medida que descubres errores. Completar el Canvas hoy es la versiêÂ³n 1. Usarlo, revisarlo y mejorarlo es lo que lo convierte en un activo real de tu negocio.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-2-t7-p7">Y aquêÂ­ estêÂ¡ el salto conceptual del dêÂ­a: al completar el Canvas, tu foco ya no estêÂ¡ en la IA, sino en el <strong class="text-amber-400">SISTEMA que orienta a la IA</strong>. Dejaste de pensar êÂ«êÂ¿quêÂ© prompt escribo?êÂ» y empezaste a pensar êÂ«êÂ¿quêÂ© estructura hace que cualquier ejecuciêÂ³n sea confiable?êÂ». Ese es el escalêÂ³n de la Arquitectura de IntenciêÂ³n. El Canvas es su forma tangible.</p>
+<div class="ARCKHÉ-prose">
+<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHÉ-block="m1-2-t7-p1">Preparaste las cinco piezas por separado. Ahora se convierten en un sistema. El Lienzo de Arquitectura de IntenciêÂ³n es una sola hoja que reêÂºne Contexto, Objetivos, Reglas, Memoria y ValidaciêÂ³n para una intenciêÂ³n real: la tuya. No es un ejercicio para una presentaciêÂ³n: es el documento operativo que transforma êÂ«quiero que la IA haga XêÂ» en algo que funciona de forma confiable, repetible y alineada. Cuando los cinco campos se conectan entre sêÂ­, dejas de improvisar y empiezas a diseêÂ±ar.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t7-p2">El Canvas funciona porque los pilares no son independientes: se <strong class="text-amber-400">encajan</strong>. El objetivo filtra el contexto. Las reglas protegen el objetivo. La memoria aporta al contexto sin empezar de nuevo. La validaciêÂ³n comprueba el objetivo. Completar el Canvas obliga a hacer visibles estas conexiones. Cuando un campo no se relaciona con los demêÂ¡s, encontraste una brecha en tu sistema.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t7-p3">A <strong class="text-amber-400">orden de llenado</strong> importa. Empieza por la INTENCIêâN en una frase (aunque sea vaga). DespuêÂ©s, el OBJETIVO, porque es lo que filtra todo lo demêÂ¡s. Luego el CONTEXTO (solo lo que sirve al objetivo), las REGLAS (los lêÂ­mites que protegen el objetivo), la MEMORIA (lo que persiste para no empezar de nuevo) y, por êÂºltimo, la VALIDACIêâN (derivada directamente del objetivo). Es la cadena del tema 1 convertida en documento.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t7-p4">El Canvas tiene un <strong class="text-amber-400">prueba de coherencia</strong> integrado. Vuelve a leer los cinco campos y pregêÂºntate: êÂ¿la validaciêÂ³n realmente comprueba el objetivo? êÂ¿Las reglas protegen contra los riesgos reales? êÂ¿El contexto incluye algo que el objetivo no pide? êÂ¿La memoria captura lo que se repite? Si aparece algêÂºn êÂ«noêÂ», el sistema tiene una grieta; es mejor encontrarla ahora, sobre el papel, que en producciêÂ³n.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t7-p5">Un buen Canvas cabe en UNA hoja. Es intencional. Si necesitas cinco pêÂ¡ginas, o la intenciêÂ³n es demasiado grande (divêÂ­dela en dos) o estêÂ¡s llenêÂ¡ndola de cosas innecesarias (vuelve al filtro del objetivo). La limitaciêÂ³n de espacio obliga a <strong class="text-amber-400">priorizaciêÂ³n</strong> ê¢â¬â que es precisamente la habilidad que distingue al arquitecto del acumulador.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t7-p6">El Canvas no es estêÂ¡tico. Es un <strong class="text-amber-400">documento vivo</strong>: la memoria crece con las correcciones, las reglas incorporan nuevos casos lêÂ­mite y la validaciêÂ³n se afina a medida que descubres errores. Completar el Canvas hoy es la versiêÂ³n 1. Usarlo, revisarlo y mejorarlo es lo que lo convierte en un activo real de tu negocio.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t7-p7">Y aquêÂ­ estêÂ¡ el salto conceptual del dêÂ­a: al completar el Canvas, tu foco ya no estêÂ¡ en la IA, sino en el <strong class="text-amber-400">SISTEMA que orienta a la IA</strong>. Dejaste de pensar êÂ«êÂ¿quêÂ© prompt escribo?êÂ» y empezaste a pensar êÂ«êÂ¿quêÂ© estructura hace que cualquier ejecuciêÂ³n sea confiable?êÂ». Ese es el escalêÂ³n de la Arquitectura de IntenciêÂ³n. El Canvas es su forma tangible.</p>
 </div>
 <!-- SVG B: o templo dos 5 pilares -->
 <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-5 mb-8 overflow-hidden">
@@ -844,9 +844,9 @@
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-4"><h4 class="font-semibold text-amber-400 text-sm mb-1">Documento vivo, no trofeo</h4><p class="text-xs text-neutral-400">La memoria crece con las correcciones, las reglas se delimitan y la validaciêÂ³n se afina con los errores descubiertos. El Canvas de hoy es la v1. El valor real viene de usarlo, revisarlo y mejorarlo; asêÂ­ se convierte en un activo del negocio.</p></div>
 </div>
 <div class="flex justify-start mt-7">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done">LeêÂ­do</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span><span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </div>
 </section>
@@ -854,7 +854,7 @@
 <!-- E1) EXERCICIOS PRATICOS -->
 <section class="mb-14">
 <h2 class="text-2xl font-bold mb-2">ê°Å¸âºÂ ê¯Â¸Â Ejercicios prêÂ¡cticos</h2>
-<p class="text-neutral-400 mb-6 ARCKHê-prose">Hazlo con tu caso real. La respuesta modelo es un ejemplo, no la êÂºnica respuesta correcta.</p>
+<p class="text-neutral-400 mb-6 ARCKHÉ-prose">Hazlo con tu caso real. La respuesta modelo es un ejemplo, no la êÂºnica respuesta correcta.</p>
 <div class="bg-dark-800 border border-dark-600 rounded-xl p-6 mb-5">
 <h3 class="text-lg font-semibold mb-2">1. Recorrer la cadena: de la intenciêÂ³n vaga al modelo operativo</h3>
 <p class="text-sm text-amber-400 mb-2"><strong>Objetivo:</strong> Entrenar la transformaciêÂ³n de una intenciêÂ³n abstracta en la cadena IntenciêÂ³n ê¢â â Contexto ê¢â â Proceso ê¢â â Resultado.</p>
@@ -1016,7 +1016,7 @@ Prueba de coherencia: la validaciêÂ³n comprueba el objetivo (sêÂ­); la
 <section class="mb-14">
 <div class="bg-gradient-to-br from-amber-900/20 to-dark-800 rounded-xl border border-amber-500/30 p-6 sm:p-8">
 <h2 class="text-2xl font-bold mb-2 flex items-center"><span class="mr-2">ê°Å¸Â§Â©</span>Canvas de Arquitectura de IntenciêÂ³n (los 5 Pilares en una hoja)</h2>
-<p class="text-neutral-300 mb-6 ARCKHê-prose">Una sola hoja que reêÂºne los 5 pilares para una intenciêÂ³n real. ComplêÂ©tala en este orden: IntenciêÂ³n ê¢â â Objetivo ê¢â â Contexto ê¢â â Reglas ê¢â â Memoria ê¢â â ValidaciêÂ³n. El ejemplo de cada campo corresponde al asistente de atenciêÂ³n al cliente de un pequeêÂ±o negocio. EstêÂ¡ hecha para caber en una pêÂ¡gina: si ocupa mêÂ¡s, o la intenciêÂ³n es demasiado grande (divêÂ­dela en dos) o falta un filtro (vuelve al objetivo).</p>
+<p class="text-neutral-300 mb-6 ARCKHÉ-prose">Una sola hoja que reêÂºne los 5 pilares para una intenciêÂ³n real. ComplêÂ©tala en este orden: IntenciêÂ³n ê¢â â Objetivo ê¢â â Contexto ê¢â â Reglas ê¢â â Memoria ê¢â â ValidaciêÂ³n. El ejemplo de cada campo corresponde al asistente de atenciêÂ³n al cliente de un pequeêÂ±o negocio. EstêÂ¡ hecha para caber en una pêÂ¡gina: si ocupa mêÂ¡s, o la intenciêÂ³n es demasiado grande (divêÂ­dela en dos) o falta un filtro (vuelve al objetivo).</p>
 <div class="space-y-3">
 <div class="bg-dark-800/60 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">IntenciêÂ³n (1 frase honesta, aunque sea vaga)</div><div class="text-neutral-300 text-sm">Ejemplo: Responder de forma confiable las preguntas de los clientes de mi tienda por WhatsApp, sin que yo tenga que estar en lêÂ­nea todo el tiempo.</div></div>
 <div class="bg-dark-800/60 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">Objetivo (saliêÂ³ bien cuando ___, medido por ___, porque ___)</div><div class="text-neutral-300 text-sm">Ejemplo: FuncionêÂ³ cuando el cliente recibe la informaciêÂ³n correcta que buscaba (producto, precio, plazo, cambio) en hasta 1 respuesta, con el tono de la marca y sin informaciêÂ³n inventada; medido con la lista de validaciêÂ³n; porque cada pregunta sin resolver en el momento se convierte en un carrito abandonado.</div></div>
@@ -1030,15 +1030,15 @@ Prueba de coherencia: la validaciêÂ³n comprueba el objetivo (sêÂ­); la
 </section>
 <!-- E3) CHECAGEM LEVE -->
 <section class="mb-14">
-<div class="ARCKHê-check bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHê-check="modulo-1-2#q1">
+<div class="ARCKHÉ-check bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-1-2#q1">
 <p class="font-medium mb-4">Pegas en el chat el manual completo de la empresa, tres PDF y seis meses de historial, pero las respuestas de la IA empeoran y se vuelven confusas. SegêÂºn los 5 pilares, êÂ¿cuêÂ¡l es el diagnêÂ³stico mêÂ¡s probable?</p>
-<div class="ARCKHê-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2.5 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="0" type="button">Falta contexto ê¢â¬â necesitas agregar aêÂºn mêÂ¡s informaciêÂ³n</button>
-<button class="block w-full text-left px-4 py-2.5 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="1" type="button">El contexto sin objetivo se convirtiêÂ³ en exceso: falta el objetivo que filtra lo relevante</button>
-<button class="block w-full text-left px-4 py-2.5 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="2" type="button">Es un problema de memoria: la IA olvidêÂ³ los PDF</button>
-<button class="block w-full text-left px-4 py-2.5 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="3" type="button">Es un problema de validaciêÂ³n: la lista de verificaciêÂ³n estêÂ¡ mal</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2.5 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">Falta contexto ê¢â¬â necesitas agregar aêÂºn mêÂ¡s informaciêÂ³n</button>
+<button class="block w-full text-left px-4 py-2.5 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">El contexto sin objetivo se convirtiêÂ³ en exceso: falta el objetivo que filtra lo relevante</button>
+<button class="block w-full text-left px-4 py-2.5 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">Es un problema de memoria: la IA olvidêÂ³ los PDF</button>
+<button class="block w-full text-left px-4 py-2.5 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="3" type="button">Es un problema de validaciêÂ³n: la lista de verificaciêÂ³n estêÂ¡ mal</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-ARCKHê-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 </section>
 <!-- E4) FACILITADOR -->
@@ -1088,7 +1088,7 @@ Prueba de coherencia: la validaciêÂ³n comprueba el objetivo (sêÂ­); la
 </main>
 <footer class="border-t border-dark-600 py-8 mt-8">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>Arquitectura de IntenciêÂ³n ê¢â¬â una inmersiêÂ³n <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHê AI" rel="noopener" target="_blank">ARCKHê AI</a> êÂ· 2026</p>
+<p>Arquitectura de IntenciêÂ³n ê¢â¬â una inmersiêÂ³n <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a> êÂ· 2026</p>
 </div>
 </footer>
 <!-- SCRIPTS: nucleo v1 -->
@@ -1107,15 +1107,15 @@ Prueba de coherencia: la validaciêÂ³n comprueba el objetivo (sêÂ­); la
     function closeModal(){ document.querySelectorAll('.modal').forEach(m=>m.classList.add('hidden')); document.body.style.overflow='auto'; }
     document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
 
-    // Toggle sol/lua ê¢â â integra com ARCKHê.prefs (consistente entre paginas), com fallback v1.
+    // Toggle sol/lua ê¢â â integra com ARCKHÉ.prefs (consistente entre paginas), com fallback v1.
     (function () {
       var btn = document.getElementById('theme-toggle');
       if (!btn) return;
       btn.addEventListener('click', function () {
-        if (window.ARCKHê && ARCKHê.setPref && ARCKHê.getPrefs) {
-          var cur = ARCKHê.getPrefs().theme;
-          var next = (cur === 'claro' || cur === 'sepia') ? 'ARCKHê-dark' : 'claro';
-          ARCKHê.setPref('theme', next);
+        if (window.ARCKHÉ && ARCKHÉ.setPref && ARCKHÉ.getPrefs) {
+          var cur = ARCKHÉ.getPrefs().theme;
+          var next = (cur === 'claro' || cur === 'sepia') ? 'ARCKHÉ-dark' : 'claro';
+          ARCKHÉ.setPref('theme', next);
         } else {
           var html = document.documentElement;
           html.classList.toggle('dark');
@@ -1129,8 +1129,8 @@ Prueba de coherencia: la validaciêÂ³n comprueba el objetivo (sêÂ­); la
 <!-- Camada de aprendizagem v2 -->
 <script src="../assets/learn.js"></script>
 <script>
-    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') { window.ARCKHê.init(); }
-    if (window.ARCKHê && ARCKHê.registerCheck) ARCKHê.registerCheck('modulo-1-2#q1', {
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
+    if (window.ARCKHÉ && ARCKHÉ.registerCheck) ARCKHÉ.registerCheck('modulo-1-2#q1', {
       answer: 1,
       explain: {
         0: "Errado. O problema nêÂ£o êÂ© falta de informaêÂ§êÂ£o ê¢â¬â êÂ© o contrêÂ¡rio. Adicionar mais sêÂ³ aumenta o ruêÂ­do. O sintoma 'piorou com mais contexto' indica excesso, nêÂ£o escassez.",

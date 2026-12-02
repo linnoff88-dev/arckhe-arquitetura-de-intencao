@@ -1,6 +1,6 @@
 # Trilha "Arquitetura de IntenêÂ§êÂ£o" ê¢â¬â Blueprint (4 dias)
 
-> Curso HTML self-contained no padrêÂ£o **ARCKHê AI `formato-curso-v2`** (camada de
+> Curso HTML self-contained no padrêÂ£o **ARCKHÉ AI `formato-curso-v2`** (camada de
 > aprendizagem: progresso, marcar lido, dêÂºvida, anotaêÂ§êÂ£o/highlight, "minha jornada",
 > export/import, temas, modo leitura). Serve tambêÂ©m de **roteiro para o curso presencial**.
 
@@ -45,7 +45,7 @@ domêÂ­nios (conteêÂºdo/marca, planejamento de produto, automaêÂ§�
 
 ## Estrutura de arquivos
 - `index.html` ê¢â¬â landing da trilha: hero com a pirêÂ¢mide, os 4 dias como mêÂ³dulos, "o que vocêÂª
-  vai aprender", prêÂ©-requisitos, CTA ARCKHê AI.
+  vai aprender", prêÂ©-requisitos, CTA ARCKHÉ AI.
 - `dia-1.html`, `dia-2.html`, `dia-3.html`, `dia-4.html` ê¢â¬â uma pêÂ¡gina por dia.
 - Tudo self-contained (HTML + Tailwind CDN + JS inline), abre em `file://`, padrêÂ£o v2.
 

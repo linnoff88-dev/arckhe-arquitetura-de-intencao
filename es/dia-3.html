@@ -5,29 +5,29 @@
 <link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="arquitetura-intencao" name="ARCKHê-course"/>
-<title>DêÂ­a 3 ê¢â¬â El Sistema: de la intenciêÂ³n al resultado | Arquitectura de IntenciêÂ³n êÂ· ARCKHê AI</title>
+<meta content="arquitetura-intencao" name="ARCKHÉ-course"/>
+<title>DêÂ­a 3 ê¢â¬â El Sistema: de la intenciêÂ³n al resultado | Arquitectura de IntenciêÂ³n êÂ· ARCKHÉ AI</title>
 <!-- 1) ANTI-FOUC: bloqueante, ANTES do Tailwind. Aplica .dark + data-theme + prefs de leitura antes do 1o paint. Default dark/amber no erro. -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'amber' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'amber' };
       function clone(o){var r={};for(var x in o)r[x]=o[x];return r;}
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHê.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHê-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark'; }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'ARCKHê-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
@@ -35,7 +35,7 @@
       html.setAttribute('data-accent', p.accent || 'amber');
       html.setAttribute('data-line-width', String(p.lineWidth || 68));
       var s = html.style; var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -59,7 +59,7 @@
 <link href="../assets/learn.css" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <!-- Manifesto do curso (OBRIGATORIO, identico em TODA pagina) -->
-<script data-ARCKHê-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
   {
     "course": "arquitetura-intencao",
     "tracks": [
@@ -78,7 +78,7 @@
     .topic-explanation { display: none; }
     .topic-explanation.active { display: block; }
     html { scroll-behavior: smooth; }
-    [id^="topico-"], [data-ARCKHê-topic], main [id] { scroll-margin-top: 84px; }
+    [id^="topico-"], [data-ARCKHÉ-topic], main [id] { scroll-margin-top: 84px; }
 
     /* Light mode ê¢â¬â Parte 1: base */
     html:not(.dark) body { background-color: #f8fafc; }
@@ -131,9 +131,9 @@
       .wf-a:nth-child(4){animation-delay:.75s}
     }
   </style>
-<link href="https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao/ hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao/" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../dia-3.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">PT</a><a href="../en/dia-3.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">EN</a><a href="./dia-3.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">ES</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../dia-3.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">PT</a><a href="../en/dia-3.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">EN</a><a href="./dia-3.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">ES</a></div>
 <a class="skip" href="#conteudo">Pasar al contenido</a>
 <!-- NAVIGATION (identico em todas as paginas) -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
@@ -145,7 +145,7 @@
 <span class="font-bold text-lg hidden sm:inline">Arquitectura de IntenciêÂ³n</span>
 </a>
 <span class="text-neutral-600 hidden sm:inline">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHê AI" rel="noopener" target="_blank">ARCKHê AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-2.5 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="index.html">Inicio</a>
@@ -153,11 +153,11 @@
 <a class="px-2.5 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="dia-2.html"><span class="sm:hidden">D2</span><span class="hidden sm:inline">DêÂ­a 2</span></a>
 <a class="px-2.5 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-amber-400 bg-amber-500/10" href="dia-3.html"><span class="sm:hidden">D3</span><span class="hidden sm:inline">DêÂ­a 3</span></a>
 <a class="px-2.5 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="dia-4.html"><span class="sm:hidden">D4</span><span class="hidden sm:inline">DêÂ­a 4</span></a>
-<button class="ml-1 inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHê-journey-open="" title="Mi recorrido" type="button">
+<button class="ml-1 inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHÉ-journey-open="" title="Mi recorrido" type="button">
 <span aria-hidden="true">ê¢âÂ·</span><span class="hidden sm:inline">Recorrido</span>
-<span aria-hidden="true" class="ARCKHê-journey-badge hidden" data-count="0" data-ARCKHê-journey-badge=""></span>
+<span aria-hidden="true" class="ARCKHÉ-journey-badge hidden" data-count="0" data-ARCKHÉ-journey-badge=""></span>
 </button>
-<button aria-expanded="false" class="ARCKHê-appearance-trigger inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHê-appearance-toggle="[data-ARCKHê-appearance]" title="Apariencia y lectura" type="button">
+<button aria-expanded="false" class="ARCKHÉ-appearance-trigger inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHÉ-appearance-toggle="[data-ARCKHÉ-appearance]" title="Apariencia y lectura" type="button">
 <span aria-hidden="true">ê¢ââ</span><span class="hidden sm:inline">Apariencia</span>
 </button>
 <button aria-label="Alternar claro/oscuro" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors" id="theme-toggle" title="Alternar claro/oscuro">
@@ -168,40 +168,40 @@
 </div>
 </div>
 <!-- Painel de aparencia (escondido por padrao; data-open via JS) -->
-<div aria-label="Apariencia y lectura" class="ARCKHê-appearance-pop" data-ARCKHê-appearance="" role="dialog">
-<div class="ARCKHê-segment"><span class="ARCKHê-segment-label">Tema</span>
-<button data-ARCKHê-set-theme="ARCKHê-dark">Oscuro</button>
-<button data-ARCKHê-set-theme="claro">Claro</button>
-<button data-ARCKHê-set-theme="sepia">Sepia</button>
-<button data-ARCKHê-set-theme="foco">Enfoque</button>
-<button data-ARCKHê-set-theme="contraste">Alto contraste</button>
+<div aria-label="Apariencia y lectura" class="ARCKHÉ-appearance-pop" data-ARCKHÉ-appearance="" role="dialog">
+<div class="ARCKHÉ-segment"><span class="ARCKHÉ-segment-label">Tema</span>
+<button data-ARCKHÉ-set-theme="ARCKHÉ-dark">Oscuro</button>
+<button data-ARCKHÉ-set-theme="claro">Claro</button>
+<button data-ARCKHÉ-set-theme="sepia">Sepia</button>
+<button data-ARCKHÉ-set-theme="foco">Enfoque</button>
+<button data-ARCKHÉ-set-theme="contraste">Alto contraste</button>
 </div>
-<div class="ARCKHê-segment"><span class="ARCKHê-segment-label">Fuente</span>
-<button data-ARCKHê-set-font="inter">Inter</button>
-<button data-ARCKHê-set-font="system">Sistema</button>
-<button data-ARCKHê-set-font="leitura">Lectura</button>
+<div class="ARCKHÉ-segment"><span class="ARCKHÉ-segment-label">Fuente</span>
+<button data-ARCKHÉ-set-font="inter">Inter</button>
+<button data-ARCKHÉ-set-font="system">Sistema</button>
+<button data-ARCKHÉ-set-font="leitura">Lectura</button>
 </div>
-<div class="ARCKHê-segment"><span class="ARCKHê-segment-label">TamaêÂ±o</span>
-<button data-ARCKHê-set-fontscale="100">A</button>
-<button data-ARCKHê-set-fontscale="112">A+</button>
-<button data-ARCKHê-set-fontscale="125">A++</button>
+<div class="ARCKHÉ-segment"><span class="ARCKHÉ-segment-label">TamaêÂ±o</span>
+<button data-ARCKHÉ-set-fontscale="100">A</button>
+<button data-ARCKHÉ-set-fontscale="112">A+</button>
+<button data-ARCKHÉ-set-fontscale="125">A++</button>
 </div>
-<div class="ARCKHê-segment"><span class="ARCKHê-segment-label">Ancho</span>
-<button data-ARCKHê-set-linewidth="60">Estrecho</button>
-<button data-ARCKHê-set-linewidth="68">Medio</button>
-<button data-ARCKHê-set-linewidth="75">Largo</button>
+<div class="ARCKHÉ-segment"><span class="ARCKHÉ-segment-label">Ancho</span>
+<button data-ARCKHÉ-set-linewidth="60">Estrecho</button>
+<button data-ARCKHÉ-set-linewidth="68">Medio</button>
+<button data-ARCKHÉ-set-linewidth="75">Largo</button>
 </div>
-<div class="ARCKHê-segment"><span class="ARCKHê-segment-label">Entrelinea</span>
-<button data-ARCKHê-set-leading="1.45">Compacto</button>
-<button data-ARCKHê-set-leading="1.7">CêÂ³modo</button>
+<div class="ARCKHÉ-segment"><span class="ARCKHÉ-segment-label">Entrelinea</span>
+<button data-ARCKHÉ-set-leading="1.45">Compacto</button>
+<button data-ARCKHÉ-set-leading="1.7">CêÂ³modo</button>
 </div>
-<div aria-label="Color de acento" class="ARCKHê-accent-grid">
-<button data-ARCKHê-set-accent="emerald" title="Esmeralda"></button>
-<button data-ARCKHê-set-accent="blue" title="Azul"></button>
-<button data-ARCKHê-set-accent="purple" title="Morado"></button>
-<button data-ARCKHê-set-accent="amber" title="êÂmbar"></button>
-<button data-ARCKHê-set-accent="teal" title="Teal"></button>
-<button data-ARCKHê-set-accent="rose" title="Rosa"></button>
+<div aria-label="Color de acento" class="ARCKHÉ-accent-grid">
+<button data-ARCKHÉ-set-accent="emerald" title="Esmeralda"></button>
+<button data-ARCKHÉ-set-accent="blue" title="Azul"></button>
+<button data-ARCKHÉ-set-accent="purple" title="Morado"></button>
+<button data-ARCKHÉ-set-accent="amber" title="êÂmbar"></button>
+<button data-ARCKHÉ-set-accent="teal" title="Teal"></button>
+<button data-ARCKHÉ-set-accent="rose" title="Rosa"></button>
 </div>
 </div>
 </nav>
@@ -213,8 +213,8 @@
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
 <span class="inline-block px-3 py-1 bg-amber-500/20 text-amber-400 text-xs font-semibold rounded-full mb-4">DêÂA 3</span>
 <h1 class="text-3xl sm:text-4xl font-bold mb-3">ê¢Å¡â¢ê¯Â¸Â El Sistema: de la intenciêÂ³n a un resultado confiable</h1>
-<p class="text-lg text-neutral-400 max-w-3xl ARCKHê-prose">Armar y operar: cêÂ³mo cinco pilares completos se convierten en un sistema que entrega resultados confiables, repetibles y alineados ê¢â¬â y sobrevive al cambio de herramienta.</p>
-<p class="text-base text-neutral-300 max-w-3xl mt-4 ARCKHê-prose">Los dêÂ­as 1 y 2 mapeaste tu posiciêÂ³n en la pirêÂ¡mide y diseêÂ±aste el Canvas de los 5 pilares. Hoy el Canvas deja el papel y se convierte en sistema. Hay una sola diferencia entre un documento bonito y un sistema operativo: el sistema <strong class="text-amber-400">rueda</strong>, êÂ© <strong class="text-amber-400">validado</strong> e <strong class="text-amber-400">mejora</strong> con el uso. Vas a crear, ejecutar por primera vez, validar segêÂºn criterios objetivos e instalar el ciclo de mejora continua. Al final, tendrêÂ¡s tu 1.er sistema de Arquitectura de IntenciêÂ³n funcionando: no un prompt bonito, sino un entorno de informaciêÂ³n que transforma la intenciêÂ³n en resultados.</p>
+<p class="text-lg text-neutral-400 max-w-3xl ARCKHÉ-prose">Armar y operar: cêÂ³mo cinco pilares completos se convierten en un sistema que entrega resultados confiables, repetibles y alineados ê¢â¬â y sobrevive al cambio de herramienta.</p>
+<p class="text-base text-neutral-300 max-w-3xl mt-4 ARCKHÉ-prose">Los dêÂ­as 1 y 2 mapeaste tu posiciêÂ³n en la pirêÂ¡mide y diseêÂ±aste el Canvas de los 5 pilares. Hoy el Canvas deja el papel y se convierte en sistema. Hay una sola diferencia entre un documento bonito y un sistema operativo: el sistema <strong class="text-amber-400">rueda</strong>, êÂ© <strong class="text-amber-400">validado</strong> e <strong class="text-amber-400">mejora</strong> con el uso. Vas a crear, ejecutar por primera vez, validar segêÂºn criterios objetivos e instalar el ciclo de mejora continua. Al final, tendrêÂ¡s tu 1.er sistema de Arquitectura de IntenciêÂ³n funcionando: no un prompt bonito, sino un entorno de informaciêÂ³n que transforma la intenciêÂ³n en resultados.</p>
 <!-- objetivos de aprendizagem -->
 <div class="mt-6 grid sm:grid-cols-2 gap-2 max-w-3xl">
 <div class="flex items-start gap-2 text-sm text-neutral-300"><span class="text-amber-400 mt-0.5">ê¢Åâ</span><span>Convertir los 5 pilares del Canvas en un sistema que funcione de principio a fin, y no en un prompt aislado.</span></div>
@@ -236,45 +236,45 @@
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
 <div class="lg:grid lg:grid-cols-[220px_1fr] lg:gap-10">
 <!-- TOC -->
-<nav aria-label="êÂndice del dêÂ­a" class="hidden lg:block sticky top-24 self-start text-sm" data-ARCKHê-toc="">
-<p class="text-neutral-400 mb-2">SecciêÂ³n <span data-ARCKHê-section-counter=""></span></p>
+<nav aria-label="êÂndice del dêÂ­a" class="hidden lg:block sticky top-24 self-start text-sm" data-ARCKHÉ-toc="">
+<p class="text-neutral-400 mb-2">SecciêÂ³n <span data-ARCKHÉ-section-counter=""></span></p>
 <ol class="space-y-1">
-<li><a class="ARCKHê-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-1">1. De piezas a sistema</a></li>
-<li><a class="ARCKHê-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-2">2. Los engranajes</a></li>
-<li><a class="ARCKHê-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-3">3. El ciclo de operaciêÂ³n</a></li>
-<li><a class="ARCKHê-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-4">4. Por encima de las herramientas</a></li>
-<li><a class="ARCKHê-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-5">5. DêÂ³nde esto se convierte en valor</a></li>
-<li><a class="ARCKHê-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-6">6. Proyecto final</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-1">1. De piezas a sistema</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-2">2. Los engranajes</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-3">3. El ciclo de operaciêÂ³n</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-4">4. Por encima de las herramientas</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-5">5. DêÂ³nde esto se convierte en valor</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-6">6. Proyecto final</a></li>
 </ol>
 </nav>
 <!-- CONTEUDO -->
 <div>
 <!-- medidor do modulo -->
-<div aria-label="Progreso del dêÂ­a" aria-valuemax="100" aria-valuemin="0" class="mb-10" data-ARCKHê-meter="modulo:1-3" role="progressbar">
+<div aria-label="Progreso del dêÂ­a" aria-valuemax="100" aria-valuemin="0" class="mb-10" data-ARCKHÉ-meter="modulo:1-3" role="progressbar">
 <div class="flex justify-between text-sm mb-1.5">
-<span class="ARCKHê-meter-label" data-ARCKHê-meter-frac="">0 de 6</span>
-<span class="text-amber-400 font-semibold" data-ARCKHê-meter-pct="">0%</span>
+<span class="ARCKHÉ-meter-label" data-ARCKHÉ-meter-frac="">0 de 6</span>
+<span class="text-amber-400 font-semibold" data-ARCKHÉ-meter-pct="">0%</span>
 </div>
-<div class="ARCKHê-bar"><div class="ARCKHê-bar__fill" data-ARCKHê-meter-fill=""></div></div>
+<div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
 </div>
-<article data-ARCKHê-module="1-3" data-ARCKHê-track="1">
+<article data-ARCKHÉ-module="1-3" data-ARCKHÉ-track="1">
 <!-- ====================== TOPICO 1 ====================== -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-3#topico-1" id="topico-1">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-3#topico-1" id="topico-1">
 <div class="flex items-start justify-between gap-4 mb-5">
 <div class="flex items-center gap-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">1</span>
 <h2 class="text-2xl font-bold">ê°Å¸Â§Â© De piezas a sistema</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
-<div class="ARCKHê-prose">
-<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHê-block="m1-3-t1-p1">Imagina cinco piezas de un motor esparcidas sobre el banco de trabajo: el pistêÂ³n, la bujêÂ­a, el cigêÂ¼eêÂ±al, el tanque y el velocêÂ­metro. Cada pieza es perfecta, pero el auto no avanza. El Canvas del dêÂ­a 2 te dio las cinco piezas correctas: Contexto, Objetivos, Reglas, Memoria, ValidaciêÂ³n. Hoy las ensamblas de una manera que pone el motor en marcha. Un sistema no es la suma de sus piezas: es la disposiciêÂ³n que hace que la intenciêÂ³n se convierta en resultado de forma repetible.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t1-p2">Uno <strong class="text-amber-400">prompt bonito</strong> es un êÂºnico disparo. Escribes, la IA responde y la calidad depende de tu inspiraciêÂ³n en ese momento. Funciona una vez, falla la siguiente y nadie sabe por quêÂ©. Eso es improvisaciêÂ³n, no un sistema.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t1-p3">Un sistema es un <strong class="text-amber-400">entorno de informaciêÂ³n</strong>. Antes de que pidas cualquier cosa, la IA ya SABE quiêÂ©n es, quêÂ© debe entregar, quêÂ© puede y quêÂ© no puede hacer, quêÂ© aprendiêÂ³ antes y cêÂ³mo se comprobarêÂ¡ el resultado. El pedido se vuelve la parte pequeêÂ±a; el entorno hace el trabajo pesado.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t1-p4">La clave de la <strong class="text-amber-400">repetibilidad</strong> es esta: lo que garantiza la calidad no puede estar solo en tu cabeza. Si la regla de tono, el objetivo y el criterio de aceptaciêÂ³n solo existen cuando te acuerdas de escribirlos, el sistema eres têÂº, y têÂº no puedes escalar ni dormir. Cuando esto se convierte en un entorno persistente, cualquier ejecuciêÂ³n, cualquier dêÂ­a, parte de la misma base.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t1-p5">Los 5 pilares solo se convierten en sistema cuando se conectan en una <strong class="text-amber-400">cadena</strong>: IntenciêÂ³n ê¢â â Contexto ê¢â â Proceso ê¢â â Resultado. El Contexto y la Memoria aportan informaciêÂ³n; los Objetivos y las Reglas orientan y limitan; la ValidaciêÂ³n cierra el ciclo indicando si funcionêÂ³. Quita un eslabêÂ³n y el sistema vuelve a ser un prompt que depende de la suerte.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t1-p6">La prueba para saber si tienes un sistema es brutalmente sencilla: êÂ¿otra persona (o têÂº dentro de un mes) puede ejecutarlo y llegar a un resultado equivalente sin que le expliques nada en vivo? Si la respuesta es sêÂ­, es un sistema. Si depende de que expliques el contexto cada vez, todavêÂ­a son <strong class="text-amber-400">piezas sueltas</strong>.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t1-p7">Repetible, confiable y alineado son las tres pruebas. <strong class="text-amber-400">Repetible</strong>: se ejecuta de nuevo y da un resultado parecido. <strong class="text-amber-400">Confiable</strong>: el resultado cumple los criterios, no solo es agradable a la vista. <strong class="text-amber-400">Alineado</strong>: cumple el objetivo y respeta las reglas del negocio. Un sistema es lo que cumple las tres cosas al mismo tiempo.</p>
+<div class="ARCKHÉ-prose">
+<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHÉ-block="m1-3-t1-p1">Imagina cinco piezas de un motor esparcidas sobre el banco de trabajo: el pistêÂ³n, la bujêÂ­a, el cigêÂ¼eêÂ±al, el tanque y el velocêÂ­metro. Cada pieza es perfecta, pero el auto no avanza. El Canvas del dêÂ­a 2 te dio las cinco piezas correctas: Contexto, Objetivos, Reglas, Memoria, ValidaciêÂ³n. Hoy las ensamblas de una manera que pone el motor en marcha. Un sistema no es la suma de sus piezas: es la disposiciêÂ³n que hace que la intenciêÂ³n se convierta en resultado de forma repetible.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t1-p2">Uno <strong class="text-amber-400">prompt bonito</strong> es un êÂºnico disparo. Escribes, la IA responde y la calidad depende de tu inspiraciêÂ³n en ese momento. Funciona una vez, falla la siguiente y nadie sabe por quêÂ©. Eso es improvisaciêÂ³n, no un sistema.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t1-p3">Un sistema es un <strong class="text-amber-400">entorno de informaciêÂ³n</strong>. Antes de que pidas cualquier cosa, la IA ya SABE quiêÂ©n es, quêÂ© debe entregar, quêÂ© puede y quêÂ© no puede hacer, quêÂ© aprendiêÂ³ antes y cêÂ³mo se comprobarêÂ¡ el resultado. El pedido se vuelve la parte pequeêÂ±a; el entorno hace el trabajo pesado.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t1-p4">La clave de la <strong class="text-amber-400">repetibilidad</strong> es esta: lo que garantiza la calidad no puede estar solo en tu cabeza. Si la regla de tono, el objetivo y el criterio de aceptaciêÂ³n solo existen cuando te acuerdas de escribirlos, el sistema eres têÂº, y têÂº no puedes escalar ni dormir. Cuando esto se convierte en un entorno persistente, cualquier ejecuciêÂ³n, cualquier dêÂ­a, parte de la misma base.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t1-p5">Los 5 pilares solo se convierten en sistema cuando se conectan en una <strong class="text-amber-400">cadena</strong>: IntenciêÂ³n ê¢â â Contexto ê¢â â Proceso ê¢â â Resultado. El Contexto y la Memoria aportan informaciêÂ³n; los Objetivos y las Reglas orientan y limitan; la ValidaciêÂ³n cierra el ciclo indicando si funcionêÂ³. Quita un eslabêÂ³n y el sistema vuelve a ser un prompt que depende de la suerte.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t1-p6">La prueba para saber si tienes un sistema es brutalmente sencilla: êÂ¿otra persona (o têÂº dentro de un mes) puede ejecutarlo y llegar a un resultado equivalente sin que le expliques nada en vivo? Si la respuesta es sêÂ­, es un sistema. Si depende de que expliques el contexto cada vez, todavêÂ­a son <strong class="text-amber-400">piezas sueltas</strong>.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t1-p7">Repetible, confiable y alineado son las tres pruebas. <strong class="text-amber-400">Repetible</strong>: se ejecuta de nuevo y da un resultado parecido. <strong class="text-amber-400">Confiable</strong>: el resultado cumple los criterios, no solo es agradable a la vista. <strong class="text-amber-400">Alineado</strong>: cumple el objetivo y respeta las reglas del negocio. Un sistema es lo que cumple las tres cosas al mismo tiempo.</p>
 </div>
 <!-- SVG A -->
 <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-5 mb-8 overflow-hidden">
@@ -364,29 +364,29 @@
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-4"><h4 class="font-semibold text-amber-400 text-sm mb-1">Prueba del tercero</h4><p class="text-xs text-neutral-400">Si otra persona lo ejecuta y obtiene un resultado equivalente sin que tengas que explicêÂ¡rselo en vivo, es un sistema. Si depende de que têÂº lo narres, todavêÂ­a son piezas sueltas.</p></div>
 </div>
 <div class="flex justify-start mt-7">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done">LeêÂ­do</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span><span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- ====================== TOPICO 2 ====================== -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-3#topico-2" id="topico-2">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-3#topico-2" id="topico-2">
 <div class="flex items-start justify-between gap-4 mb-5">
 <div class="flex items-center gap-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">2</span>
 <h2 class="text-2xl font-bold">ê¢Å¡â¢ê¯Â¸Â Los engranajes</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
-<div class="ARCKHê-prose">
-<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHê-block="m1-3-t2-p1">Si el sistema es un motor, sus engranajes tienen nombre. El framework es el diseêÂ±o del motor. El flujo es el orden en que se mueven las piezas. El agente es la pieza que actêÂºa por su cuenta dentro del flujo. La memoria es lo que el motor recuerda entre una vuelta y otra. No necesitas programar ninguno de ellos para entender cêÂ³mo encajan, y quien entiende ese encaje elige mejor las herramientas.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t2-p2"><strong class="text-amber-400">Framework</strong> es la estructura de pensamiento que organiza el sistema. Los 5 pilares son un framework. La cadena IntenciêÂ³n ê¢â â Contexto ê¢â â Proceso ê¢â â Resultado es otro. Un framework no es una herramienta: es el molde mental que indica quêÂ© debe existir y en quêÂ© orden. Cambia la herramienta y el framework sigue en pie.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t2-p3"><strong class="text-amber-400">Flujo</strong> es la secuencia de etapas que lleva de la intenciêÂ³n al resultado. Ej.: recibe el mensaje del cliente ê¢â â clasifica el tipo de duda ê¢â â busca la respuesta aprobada en la memoria ê¢â â redacta ê¢â â valida segêÂºn las reglas ê¢â â envêÂ­a o deriva a una persona. El flujo transforma una solicitud vaga en una lêÂ­nea de producciêÂ³n con etapas definidas.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t2-p4"><strong class="text-amber-400">Agente</strong> es la parte del sistema que ejecuta ciclos sin que tengas que operar cada paso: escribe, prueba, ve el error, lo corrige y entrega. El dêÂ­a 1 era la capa 3 de la pirêÂ¡mide. Dentro de un sistema, el agente es un engranaje que ejecuta una parte del flujo de forma autêÂ³noma, pero siempre dentro de las reglas y con una validaciêÂ³n al final.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t2-p5"><strong class="text-amber-400">Memoria</strong> es lo que persiste entre ejecuciones: patrones aprobados, decisiones anteriores, tono de la marca, errores que no deben repetirse. Sin memoria, cada dêÂ­a es el primer dêÂ­a y la IA vuelve a aprender desde cero. Con memoria, el sistema mejora con cada vuelta porque conserva lo que ya funcionêÂ³.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t2-p6">O <strong class="text-amber-400">encaje</strong> es este: el framework define quêÂ© existe, el flujo define el orden, el agente ejecuta las partes autêÂ³nomas y la memoria alimenta todo con lo que ya se sabe. DiseêÂ±as el framework y el flujo; decides dêÂ³nde cabe un agente y eliges quêÂ© va a la memoria. Las herramientas solo cumplen esos roles.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t2-p7">No todos los sistemas necesitan un agente. Un sistema de generaciêÂ³n de contenido puede ser un framework + flujo + memoria, sin ninguna autonomêÂ­a en ciclo. Empieza por el <strong class="text-amber-400">mêÂ­nimo</strong>: agrega un agente solo cuando una etapa requiera iterar (intentar, fallar, corregir) sin que têÂº intervengas. La complejidad es un costo, no un trofeo.</p>
+<div class="ARCKHÉ-prose">
+<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHÉ-block="m1-3-t2-p1">Si el sistema es un motor, sus engranajes tienen nombre. El framework es el diseêÂ±o del motor. El flujo es el orden en que se mueven las piezas. El agente es la pieza que actêÂºa por su cuenta dentro del flujo. La memoria es lo que el motor recuerda entre una vuelta y otra. No necesitas programar ninguno de ellos para entender cêÂ³mo encajan, y quien entiende ese encaje elige mejor las herramientas.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t2-p2"><strong class="text-amber-400">Framework</strong> es la estructura de pensamiento que organiza el sistema. Los 5 pilares son un framework. La cadena IntenciêÂ³n ê¢â â Contexto ê¢â â Proceso ê¢â â Resultado es otro. Un framework no es una herramienta: es el molde mental que indica quêÂ© debe existir y en quêÂ© orden. Cambia la herramienta y el framework sigue en pie.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t2-p3"><strong class="text-amber-400">Flujo</strong> es la secuencia de etapas que lleva de la intenciêÂ³n al resultado. Ej.: recibe el mensaje del cliente ê¢â â clasifica el tipo de duda ê¢â â busca la respuesta aprobada en la memoria ê¢â â redacta ê¢â â valida segêÂºn las reglas ê¢â â envêÂ­a o deriva a una persona. El flujo transforma una solicitud vaga en una lêÂ­nea de producciêÂ³n con etapas definidas.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t2-p4"><strong class="text-amber-400">Agente</strong> es la parte del sistema que ejecuta ciclos sin que tengas que operar cada paso: escribe, prueba, ve el error, lo corrige y entrega. El dêÂ­a 1 era la capa 3 de la pirêÂ¡mide. Dentro de un sistema, el agente es un engranaje que ejecuta una parte del flujo de forma autêÂ³noma, pero siempre dentro de las reglas y con una validaciêÂ³n al final.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t2-p5"><strong class="text-amber-400">Memoria</strong> es lo que persiste entre ejecuciones: patrones aprobados, decisiones anteriores, tono de la marca, errores que no deben repetirse. Sin memoria, cada dêÂ­a es el primer dêÂ­a y la IA vuelve a aprender desde cero. Con memoria, el sistema mejora con cada vuelta porque conserva lo que ya funcionêÂ³.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t2-p6">O <strong class="text-amber-400">encaje</strong> es este: el framework define quêÂ© existe, el flujo define el orden, el agente ejecuta las partes autêÂ³nomas y la memoria alimenta todo con lo que ya se sabe. DiseêÂ±as el framework y el flujo; decides dêÂ³nde cabe un agente y eliges quêÂ© va a la memoria. Las herramientas solo cumplen esos roles.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t2-p7">No todos los sistemas necesitan un agente. Un sistema de generaciêÂ³n de contenido puede ser un framework + flujo + memoria, sin ninguna autonomêÂ­a en ciclo. Empieza por el <strong class="text-amber-400">mêÂ­nimo</strong>: agrega un agente solo cuando una etapa requiera iterar (intentar, fallar, corregir) sin que têÂº intervengas. La complejidad es un costo, no un trofeo.</p>
 </div>
 <!-- exemplo pronto -->
 <div class="mb-6">
@@ -437,29 +437,29 @@
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-4"><h4 class="font-semibold text-amber-400 text-sm mb-1">Memoria = lo que persiste</h4><p class="text-xs text-neutral-400">Patrones, decisiones y errores que no pueden repetirse. Sin ella, todos los dêÂ­as son el primer dêÂ­a. Con ella, el sistema mejora con cada vuelta.</p></div>
 </div>
 <div class="flex justify-start mt-7">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done">LeêÂ­do</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span><span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- ====================== TOPICO 3 ====================== -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-3#topico-3" id="topico-3">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-3#topico-3" id="topico-3">
 <div class="flex items-start justify-between gap-4 mb-5">
 <div class="flex items-center gap-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">3</span>
 <h2 class="text-2xl font-bold">ê°Å¸ââ El ciclo de operaciêÂ³n</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
-<div class="ARCKHê-prose">
-<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHê-block="m1-3-t3-p1">Un buen sistema no nace listo: nace para ejecutarse. La primera versiêÂ³n siempre tiene fallas; la diferencia de quien realmente lo opera estêÂ¡ en tener un ciclo que convierte cada falla en una mejora. Ejecutar, validar, ajustar y mejorar no es una serie de pasos que haces una sola vez: es la rutina que mantiene vivo el sistema y lo vuelve cada vez mêÂ¡s confiable.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t3-p2"><strong class="text-amber-400">Ejecutar</strong> es ejecutar el sistema con un caso real, no hipotêÂ©tico. Toma un mensaje real de un cliente, un tema real para una publicaciêÂ³n, una decisiêÂ³n concreta que tengas que tomar. Un caso real deja al descubierto los huecos que el caso ideal oculta.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t3-p3"><strong class="text-amber-400">Validar</strong> es comprobar el resultado segêÂºn los criterios que definiste en el pilar ValidaciêÂ³n, no segêÂºn lo que te guste en ese momento. El criterio es objetivo: êÂ¿mencionêÂ³ el plazo correcto? êÂ¿respetêÂ³ la regla de descuento? êÂ¿cumpliêÂ³ el objetivo? La validaciêÂ³n sin criterios escritos se convierte en una ilusiêÂ³n de productividad: parece estar bien, pero no sabes si lo estêÂ¡.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t3-p4"><strong class="text-amber-400">Ajustar</strong> es corregir la CAUSA, no el sêÂ­ntoma. Si la IA prometiêÂ³ un plazo equivocado, no reescribas la respuesta a mano: corrige la regla o el contexto que permitiêÂ³ que pasara el error. Si ajustas el sêÂ­ntoma, tendrêÂ¡s que hacerlo cada vez; si ajustas la causa, lo corriges para siempre.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t3-p5"><strong class="text-amber-400">Mejorar</strong> es elevar el techo del sistema, no solo tapar un agujero. êÂ¿Notaste que las 3 dudas mêÂ¡s comunes siempre se derivan a una persona? Agrega respuestas aprobadas para ellas a la memoria. La mejora continua hace que el sistema de la semana 10 sea mejor que el de la semana 1, sin tener que empezar de cero.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t3-p6">El ciclo se cierra sobre sêÂ­ mismo: cada ejecuciêÂ³n validada genera un aprendizaje, el aprendizaje se convierte en un ajuste de raêÂ­z o en una mejora de la memoria, y la siguiente ejecuciêÂ³n ya parte de un <strong class="text-amber-400">nivel mêÂ¡s alto</strong>. AsêÂ­ es como el sistema acumula calidad en vez de limitarse a repetir.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t3-p7">Dos trampas matan el ciclo. La primera es <strong class="text-amber-400">no validar</strong>: lo ejecutas, te gusta, sigues adelante ê¢â¬â y nunca descubres los errores silenciosos. La segunda es <strong class="text-amber-400">validar sin registrar</strong>: encuentras el fallo, lo corriges a mano y vuelve a aparecer la semana siguiente porque la causa nunca se convirtiêÂ³ en una regla. Registra lo aprendido o se pierde.</p>
+<div class="ARCKHÉ-prose">
+<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHÉ-block="m1-3-t3-p1">Un buen sistema no nace listo: nace para ejecutarse. La primera versiêÂ³n siempre tiene fallas; la diferencia de quien realmente lo opera estêÂ¡ en tener un ciclo que convierte cada falla en una mejora. Ejecutar, validar, ajustar y mejorar no es una serie de pasos que haces una sola vez: es la rutina que mantiene vivo el sistema y lo vuelve cada vez mêÂ¡s confiable.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t3-p2"><strong class="text-amber-400">Ejecutar</strong> es ejecutar el sistema con un caso real, no hipotêÂ©tico. Toma un mensaje real de un cliente, un tema real para una publicaciêÂ³n, una decisiêÂ³n concreta que tengas que tomar. Un caso real deja al descubierto los huecos que el caso ideal oculta.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t3-p3"><strong class="text-amber-400">Validar</strong> es comprobar el resultado segêÂºn los criterios que definiste en el pilar ValidaciêÂ³n, no segêÂºn lo que te guste en ese momento. El criterio es objetivo: êÂ¿mencionêÂ³ el plazo correcto? êÂ¿respetêÂ³ la regla de descuento? êÂ¿cumpliêÂ³ el objetivo? La validaciêÂ³n sin criterios escritos se convierte en una ilusiêÂ³n de productividad: parece estar bien, pero no sabes si lo estêÂ¡.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t3-p4"><strong class="text-amber-400">Ajustar</strong> es corregir la CAUSA, no el sêÂ­ntoma. Si la IA prometiêÂ³ un plazo equivocado, no reescribas la respuesta a mano: corrige la regla o el contexto que permitiêÂ³ que pasara el error. Si ajustas el sêÂ­ntoma, tendrêÂ¡s que hacerlo cada vez; si ajustas la causa, lo corriges para siempre.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t3-p5"><strong class="text-amber-400">Mejorar</strong> es elevar el techo del sistema, no solo tapar un agujero. êÂ¿Notaste que las 3 dudas mêÂ¡s comunes siempre se derivan a una persona? Agrega respuestas aprobadas para ellas a la memoria. La mejora continua hace que el sistema de la semana 10 sea mejor que el de la semana 1, sin tener que empezar de cero.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t3-p6">El ciclo se cierra sobre sêÂ­ mismo: cada ejecuciêÂ³n validada genera un aprendizaje, el aprendizaje se convierte en un ajuste de raêÂ­z o en una mejora de la memoria, y la siguiente ejecuciêÂ³n ya parte de un <strong class="text-amber-400">nivel mêÂ¡s alto</strong>. AsêÂ­ es como el sistema acumula calidad en vez de limitarse a repetir.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t3-p7">Dos trampas matan el ciclo. La primera es <strong class="text-amber-400">no validar</strong>: lo ejecutas, te gusta, sigues adelante ê¢â¬â y nunca descubres los errores silenciosos. La segunda es <strong class="text-amber-400">validar sin registrar</strong>: encuentras el fallo, lo corriges a mano y vuelve a aparecer la semana siguiente porque la causa nunca se convirtiêÂ³ en una regla. Registra lo aprendido o se pierde.</p>
 </div>
 <!-- SVG B -->
 <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-5 mb-8 overflow-hidden">
@@ -574,29 +574,29 @@
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-4"><h4 class="font-semibold text-amber-400 text-sm mb-1">Mejorar eleva el lêÂ­mite</h4><p class="text-xs text-neutral-400">AdemêÂ¡s de corregir las fallas, agrega a la memoria lo que funciona. Eso hace que el sistema de la semana 10 sea mejor que el de la semana 1 sin tener que rehacerlo desde cero.</p></div>
 </div>
 <div class="flex justify-start mt-7">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done">LeêÂ­do</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span><span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- ====================== TOPICO 4 ====================== -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-3#topico-4" id="topico-4">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-3#topico-4" id="topico-4">
 <div class="flex items-start justify-between gap-4 mb-5">
 <div class="flex items-center gap-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">4</span>
 <h2 class="text-2xl font-bold">ê°Å¸Â§Â­ Por encima de las herramientas</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
-<div class="ARCKHê-prose">
-<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHê-block="m1-3-t4-p1">Las herramientas cambian de nombre cada trimestre. El modelo de hoy es reemplazado por el de maêÂ±ana; la app que te encanta desaparece o cambia de precio. Quien solo aprendiêÂ³ a hacer clic en la herramienta empieza de cero cada vez que cambia. Quien aprendiêÂ³ la lêÂ³gica ê¢â¬âlos 5 pilares, la cadena, el loopê¢â¬â lleva todo a la nueva herramienta y ademêÂ¡s la usa mejor que la mayorêÂ­a.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t4-p2">A <strong class="text-amber-400">lêÂ³gica</strong> es lo que no cambia: siempre necesitarêÂ¡s contexto, objetivo, reglas, memoria y validaciêÂ³n, con cualquier herramienta y cualquier modelo. Esto pertenece a la naturaleza del problema, no del software. Por eso la Arquitectura de IntenciêÂ³n es duradera: estêÂ¡ un nivel por encima de la herramienta.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t4-p3">A <strong class="text-amber-400">herramienta</strong> es solo la implementaciêÂ³n de la lêÂ³gica. DêÂ³nde escribes el contexto, cêÂ³mo guardas la memoria, quêÂ© botêÂ³n activa el flujo: eso varêÂ­a. Pero si sabes QUêâ° debe existir, descubrir DêâNDE colocarlo en una herramienta nueva toma minutos, no meses.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t4-p4">Esto cambia quiêÂ©n lleva las riendas de la relaciêÂ³n. El <strong class="text-amber-400">usuario superficial</strong> depende de la herramienta: espera el tutorial, copia el prompt mêÂ¡gico y se bloquea cuando cambia la interfaz. El arquitecto llega a la nueva herramienta con el sistema en la cabeza y solo pregunta dêÂ³nde encaja cada pilar. La herramienta le sirve a êÂ©l, no al revêÂ©s.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t4-p5">El enfoque del dêÂ­a 1 decêÂ­a: en la Arquitectura de IntenciêÂ³n, el enfoque pasa del agente al sistema que lo guêÂ­a. AquêÂ­ esto se completa: el enfoque tambiêÂ©n pasa de la herramienta a la lêÂ³gica que guêÂ­a cualquier herramienta. Es la misma <strong class="text-amber-400">subida de nivel</strong>.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t4-p6">En la prêÂ¡ctica, documenta tu sistema sin depender de ninguna herramienta: los 5 pilares en texto plano, el flujo en recuadros numerados, los criterios de validaciêÂ³n en una lista de verificaciêÂ³n. Ese <strong class="text-amber-400">el documento es portêÂ¡til</strong>. Migrar de una herramienta a otra se convierte en copiar y adaptar, no en empezar de nuevo.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t4-p7">La prueba de portabilidad es directa: si tu herramienta desapareciera maêÂ±ana, êÂ¿cuêÂ¡nto de tu sistema sobrevivirêÂ­a? Si la respuesta es casi todo, tienes lêÂ³gica. Si es casi nada, solo tenêÂ­as <strong class="text-amber-400">clics memorizados</strong> ê¢â¬â y estêÂ¡ a una actualizaciêÂ³n de distancia de perderlo todo.</p>
+<div class="ARCKHÉ-prose">
+<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHÉ-block="m1-3-t4-p1">Las herramientas cambian de nombre cada trimestre. El modelo de hoy es reemplazado por el de maêÂ±ana; la app que te encanta desaparece o cambia de precio. Quien solo aprendiêÂ³ a hacer clic en la herramienta empieza de cero cada vez que cambia. Quien aprendiêÂ³ la lêÂ³gica ê¢â¬âlos 5 pilares, la cadena, el loopê¢â¬â lleva todo a la nueva herramienta y ademêÂ¡s la usa mejor que la mayorêÂ­a.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t4-p2">A <strong class="text-amber-400">lêÂ³gica</strong> es lo que no cambia: siempre necesitarêÂ¡s contexto, objetivo, reglas, memoria y validaciêÂ³n, con cualquier herramienta y cualquier modelo. Esto pertenece a la naturaleza del problema, no del software. Por eso la Arquitectura de IntenciêÂ³n es duradera: estêÂ¡ un nivel por encima de la herramienta.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t4-p3">A <strong class="text-amber-400">herramienta</strong> es solo la implementaciêÂ³n de la lêÂ³gica. DêÂ³nde escribes el contexto, cêÂ³mo guardas la memoria, quêÂ© botêÂ³n activa el flujo: eso varêÂ­a. Pero si sabes QUêâ° debe existir, descubrir DêâNDE colocarlo en una herramienta nueva toma minutos, no meses.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t4-p4">Esto cambia quiêÂ©n lleva las riendas de la relaciêÂ³n. El <strong class="text-amber-400">usuario superficial</strong> depende de la herramienta: espera el tutorial, copia el prompt mêÂ¡gico y se bloquea cuando cambia la interfaz. El arquitecto llega a la nueva herramienta con el sistema en la cabeza y solo pregunta dêÂ³nde encaja cada pilar. La herramienta le sirve a êÂ©l, no al revêÂ©s.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t4-p5">El enfoque del dêÂ­a 1 decêÂ­a: en la Arquitectura de IntenciêÂ³n, el enfoque pasa del agente al sistema que lo guêÂ­a. AquêÂ­ esto se completa: el enfoque tambiêÂ©n pasa de la herramienta a la lêÂ³gica que guêÂ­a cualquier herramienta. Es la misma <strong class="text-amber-400">subida de nivel</strong>.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t4-p6">En la prêÂ¡ctica, documenta tu sistema sin depender de ninguna herramienta: los 5 pilares en texto plano, el flujo en recuadros numerados, los criterios de validaciêÂ³n en una lista de verificaciêÂ³n. Ese <strong class="text-amber-400">el documento es portêÂ¡til</strong>. Migrar de una herramienta a otra se convierte en copiar y adaptar, no en empezar de nuevo.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t4-p7">La prueba de portabilidad es directa: si tu herramienta desapareciera maêÂ±ana, êÂ¿cuêÂ¡nto de tu sistema sobrevivirêÂ­a? Si la respuesta es casi todo, tienes lêÂ³gica. Si es casi nada, solo tenêÂ­as <strong class="text-amber-400">clics memorizados</strong> ê¢â¬â y estêÂ¡ a una actualizaciêÂ³n de distancia de perderlo todo.</p>
 </div>
 <!-- exemplo pronto -->
 <div class="mb-6">
@@ -647,29 +647,29 @@
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-4"><h4 class="font-semibold text-amber-400 text-sm mb-1">Documento portêÂ¡til</h4><p class="text-xs text-neutral-400">5 pilares en texto, flujo en cuadros, validaciêÂ³n en checklist ê¢â¬â independiente de la herramienta. Migrar pasa a ser copiar y adaptar, no empezar de cero.</p></div>
 </div>
 <div class="flex justify-start mt-7">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done">LeêÂ­do</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span><span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- ====================== TOPICO 5 ====================== -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-3#topico-5" id="topico-5">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-3#topico-5" id="topico-5">
 <div class="flex items-start justify-between gap-4 mb-5">
 <div class="flex items-center gap-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">5</span>
 <h2 class="text-2xl font-bold">ê°Å¸âÅ½ DêÂ³nde esto se convierte en valor</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
-<div class="ARCKHê-prose">
-<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHê-block="m1-3-t5-p1">La Arquitectura de IntenciêÂ³n no es teorêÂ­a de pizarrêÂ³n: se convierte en algo que genera ingresos, ahorra tiempo o reduce riesgos. Hay cuatro formas concretas de convertir un sistema en valor, y la misma lêÂ³gica de los 5 pilares sirve para las cuatro. Saber cuêÂ¡l estêÂ¡s construyendo permite tener claro el foco del proyecto desde el primer dêÂ­a.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t5-p2"><strong class="text-amber-400">Asistente especializado</strong> es un sistema que hace muy bien una cosa en un contexto especêÂ­fico: el asistente de atenciêÂ³n al cliente de tu tienda, el copiloto jurêÂ­dico que revisa contratos segêÂºn tus criterios, el asistente de RR. HH. que filtra currêÂ­culums con tus criterios. Su valor estêÂ¡ en la profundidad: conoce tu negocio, no el mundo.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t5-p3"><strong class="text-amber-400">Proceso automatizado</strong> es un sistema que ejecuta una cadena de tareas de principio a fin con poca intervenciêÂ³n: recibir una solicitud ê¢â â generar una respuesta ê¢â â validar ê¢â â registrar ê¢â â notificar. Su valor estêÂ¡ en el tiempo y la consistencia: lo que tomaba horas de trabajo manual se ejecuta solo, igual cada vez y dentro de las reglas.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t5-p4"><strong class="text-amber-400">Producto digital</strong> es un sistema que empaquetas y entregas a otras personas: una app, una herramienta interna que se vuelve externa, un servicio que usan los clientes. Su valor estêÂ¡ en la escala: el sistema atiende a muchas personas sin que tengas que esforzarte en cada atenciêÂ³n. AquêÂ­ la validaciêÂ³n y las reglas se vuelven aêÂºn mêÂ¡s crêÂ­ticas, porque el error llega al cliente final.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t5-p5"><strong class="text-amber-400">Sistema de decisiêÂ³n</strong> es un sistema que organiza informaciêÂ³n para que têÂº (o tu equipo) puedan decidir mejor: analiza escenarios, compara opciones segêÂºn criterios y seêÂ±ala riesgos. Su valor estêÂ¡ en la calidad de las decisiones y la reducciêÂ³n del riesgo. No decide por ti: estructura la decisiêÂ³n para que sea coherente y fundamentada.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t5-p6">A <strong class="text-amber-400">la misma lêÂ³gica</strong> sirve para las cuatro. En todas, necesitas contexto (lo que sabe la IA), objetivo (quêÂ© es el êÂ©xito), reglas (lêÂ­mites), memoria (lo que persiste) y validaciêÂ³n (cêÂ³mo saber si estêÂ¡ bien). Cambia el empaquetado y quiêÂ©n consume el resultado, no los pilares.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t5-p7">Definir el tipo desde el inicio afina el proyecto. Un asistente especializado prioriza la profundidad del contexto y la memoria; un producto digital prioriza reglas y validaciêÂ³n a prueba de errores; un proceso automatizado prioriza el flujo y la validaciêÂ³n automêÂ¡tica; un sistema de decisiêÂ³n prioriza objetivos y criterios de comparaciêÂ³n. <strong class="text-amber-400">Saber el tipo es saber dêÂ³nde concentrar el esfuerzo.</strong></p>
+<div class="ARCKHÉ-prose">
+<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHÉ-block="m1-3-t5-p1">La Arquitectura de IntenciêÂ³n no es teorêÂ­a de pizarrêÂ³n: se convierte en algo que genera ingresos, ahorra tiempo o reduce riesgos. Hay cuatro formas concretas de convertir un sistema en valor, y la misma lêÂ³gica de los 5 pilares sirve para las cuatro. Saber cuêÂ¡l estêÂ¡s construyendo permite tener claro el foco del proyecto desde el primer dêÂ­a.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t5-p2"><strong class="text-amber-400">Asistente especializado</strong> es un sistema que hace muy bien una cosa en un contexto especêÂ­fico: el asistente de atenciêÂ³n al cliente de tu tienda, el copiloto jurêÂ­dico que revisa contratos segêÂºn tus criterios, el asistente de RR. HH. que filtra currêÂ­culums con tus criterios. Su valor estêÂ¡ en la profundidad: conoce tu negocio, no el mundo.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t5-p3"><strong class="text-amber-400">Proceso automatizado</strong> es un sistema que ejecuta una cadena de tareas de principio a fin con poca intervenciêÂ³n: recibir una solicitud ê¢â â generar una respuesta ê¢â â validar ê¢â â registrar ê¢â â notificar. Su valor estêÂ¡ en el tiempo y la consistencia: lo que tomaba horas de trabajo manual se ejecuta solo, igual cada vez y dentro de las reglas.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t5-p4"><strong class="text-amber-400">Producto digital</strong> es un sistema que empaquetas y entregas a otras personas: una app, una herramienta interna que se vuelve externa, un servicio que usan los clientes. Su valor estêÂ¡ en la escala: el sistema atiende a muchas personas sin que tengas que esforzarte en cada atenciêÂ³n. AquêÂ­ la validaciêÂ³n y las reglas se vuelven aêÂºn mêÂ¡s crêÂ­ticas, porque el error llega al cliente final.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t5-p5"><strong class="text-amber-400">Sistema de decisiêÂ³n</strong> es un sistema que organiza informaciêÂ³n para que têÂº (o tu equipo) puedan decidir mejor: analiza escenarios, compara opciones segêÂºn criterios y seêÂ±ala riesgos. Su valor estêÂ¡ en la calidad de las decisiones y la reducciêÂ³n del riesgo. No decide por ti: estructura la decisiêÂ³n para que sea coherente y fundamentada.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t5-p6">A <strong class="text-amber-400">la misma lêÂ³gica</strong> sirve para las cuatro. En todas, necesitas contexto (lo que sabe la IA), objetivo (quêÂ© es el êÂ©xito), reglas (lêÂ­mites), memoria (lo que persiste) y validaciêÂ³n (cêÂ³mo saber si estêÂ¡ bien). Cambia el empaquetado y quiêÂ©n consume el resultado, no los pilares.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t5-p7">Definir el tipo desde el inicio afina el proyecto. Un asistente especializado prioriza la profundidad del contexto y la memoria; un producto digital prioriza reglas y validaciêÂ³n a prueba de errores; un proceso automatizado prioriza el flujo y la validaciêÂ³n automêÂ¡tica; un sistema de decisiêÂ³n prioriza objetivos y criterios de comparaciêÂ³n. <strong class="text-amber-400">Saber el tipo es saber dêÂ³nde concentrar el esfuerzo.</strong></p>
 </div>
 <!-- exemplo pronto -->
 <div class="mb-6">
@@ -720,29 +720,29 @@
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-4"><h4 class="font-semibold text-amber-400 text-sm mb-1">Sistema de decisiêÂ³n</h4><p class="text-xs text-neutral-400">Organiza informaciêÂ³n para decidir mejor: compara opciones y seêÂ±ala riesgos. El valor estêÂ¡ en mejorar la calidad de las decisiones y reducir riesgos. Prioriza objetivos y criterios.</p></div>
 </div>
 <div class="flex justify-start mt-7">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done">LeêÂ­do</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span><span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- ====================== TOPICO 6 ====================== -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-3#topico-6" id="topico-6">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-3#topico-6" id="topico-6">
 <div class="flex items-start justify-between gap-4 mb-5">
 <div class="flex items-center gap-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">6</span>
 <h2 class="text-2xl font-bold">ê°Å¸ÂÂ Proyecto final</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
-<div class="ARCKHê-prose">
-<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHê-block="m1-3-t6-p1">LlegêÂ³ la hora de poner en marcha el motor. Vas a tomar el Canvas de los 5 pilares del dêÂ­a 2 y convertirlo en un sistema que funcione de verdad: definir los componentes, armar el flujo, probarlo con un caso real, validarlo con la lista de verificaciêÂ³n y escribir tu plan de mejora continua. Al final de este tema no habrêÂ¡s aprendido sobre Arquitectura de IntenciêÂ³n: tendrêÂ¡s un sistema propio en funcionamiento.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t6-p2"><strong class="text-amber-400">Paso 1 ê¢â¬â Traduce el Canvas a la Ficha del Sistema.</strong> Toma los 5 pilares del dêÂ­a 2 y completa la Ficha del Sistema (la plantilla de hoy): componentes, flujo, criterios de validaciêÂ³n y plan de mejora. El Canvas era el diseêÂ±o; la Ficha es el sistema operativo.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t6-p3"><strong class="text-amber-400">Paso 2 ê¢â¬â Define los componentes.</strong> Enumera lo que compone el sistema: dêÂ³nde estêÂ¡ el contexto, quêÂ© hay en la memoria, cuêÂ¡les son las reglas activas, cuêÂ¡l es el objetivo y quiêÂ©n consume el resultado. Cada componente debe tener un lugar concreto, no una intenciêÂ³n vaga.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t6-p4"><strong class="text-amber-400">Paso 3 ê¢â¬â Arma el flujo.</strong> Escribe la secuencia de pasos en cuadros numerados: desde la entrada (el pedido o caso) hasta la salida validada. Marca dêÂ³nde se consulta la memoria, dêÂ³nde hay autonomêÂ­a (agente) y dêÂ³nde se valida.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t6-p5"><strong class="text-amber-400">Paso 4 ê¢â¬â EjecêÂºtalo con un caso real.</strong> Elige un caso real de tu dêÂ­a y ejecuta el sistema de principio a fin. Anota lo que saliêÂ³. Un caso real, no ideal: esa es la prueba honesta.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t6-p6"><strong class="text-amber-400">Paso 5 ê¢â¬â Valida con la checklist.</strong> Compara el resultado punto por punto con los criterios de validaciêÂ³n. Marca si cumple o no cada uno. No cuenta el gusto: cuentan los criterios.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t6-p7"><strong class="text-amber-400">Paso 6 ê¢â¬â Escribe el plan de mejora continua.</strong> Registra las fallas encontradas, la causa de cada una, el ajuste y la frecuencia de revisiêÂ³n (por ejemplo: revisar el registro todos los viernes). Ese plan es lo que mantiene vivo el sistema. Con la Ficha completa, el caso ejecutado, la validaciêÂ³n hecha y el plan escrito, terminaste de armarlo: tienes un sistema de Arquitectura de IntenciêÂ³n armado, ejecutado y con un ciclo de mejora en marcha.</p>
+<div class="ARCKHÉ-prose">
+<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHÉ-block="m1-3-t6-p1">LlegêÂ³ la hora de poner en marcha el motor. Vas a tomar el Canvas de los 5 pilares del dêÂ­a 2 y convertirlo en un sistema que funcione de verdad: definir los componentes, armar el flujo, probarlo con un caso real, validarlo con la lista de verificaciêÂ³n y escribir tu plan de mejora continua. Al final de este tema no habrêÂ¡s aprendido sobre Arquitectura de IntenciêÂ³n: tendrêÂ¡s un sistema propio en funcionamiento.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t6-p2"><strong class="text-amber-400">Paso 1 ê¢â¬â Traduce el Canvas a la Ficha del Sistema.</strong> Toma los 5 pilares del dêÂ­a 2 y completa la Ficha del Sistema (la plantilla de hoy): componentes, flujo, criterios de validaciêÂ³n y plan de mejora. El Canvas era el diseêÂ±o; la Ficha es el sistema operativo.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t6-p3"><strong class="text-amber-400">Paso 2 ê¢â¬â Define los componentes.</strong> Enumera lo que compone el sistema: dêÂ³nde estêÂ¡ el contexto, quêÂ© hay en la memoria, cuêÂ¡les son las reglas activas, cuêÂ¡l es el objetivo y quiêÂ©n consume el resultado. Cada componente debe tener un lugar concreto, no una intenciêÂ³n vaga.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t6-p4"><strong class="text-amber-400">Paso 3 ê¢â¬â Arma el flujo.</strong> Escribe la secuencia de pasos en cuadros numerados: desde la entrada (el pedido o caso) hasta la salida validada. Marca dêÂ³nde se consulta la memoria, dêÂ³nde hay autonomêÂ­a (agente) y dêÂ³nde se valida.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t6-p5"><strong class="text-amber-400">Paso 4 ê¢â¬â EjecêÂºtalo con un caso real.</strong> Elige un caso real de tu dêÂ­a y ejecuta el sistema de principio a fin. Anota lo que saliêÂ³. Un caso real, no ideal: esa es la prueba honesta.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t6-p6"><strong class="text-amber-400">Paso 5 ê¢â¬â Valida con la checklist.</strong> Compara el resultado punto por punto con los criterios de validaciêÂ³n. Marca si cumple o no cada uno. No cuenta el gusto: cuentan los criterios.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t6-p7"><strong class="text-amber-400">Paso 6 ê¢â¬â Escribe el plan de mejora continua.</strong> Registra las fallas encontradas, la causa de cada una, el ajuste y la frecuencia de revisiêÂ³n (por ejemplo: revisar el registro todos los viernes). Ese plan es lo que mantiene vivo el sistema. Con la Ficha completa, el caso ejecutado, la validaciêÂ³n hecha y el plan escrito, terminaste de armarlo: tienes un sistema de Arquitectura de IntenciêÂ³n armado, ejecutado y con un ciclo de mejora en marcha.</p>
 </div>
 <!-- TIMELINE dos 6 passos -->
 <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wide mb-4">Los 6 pasos para poner el motor en marcha</h3>
@@ -840,9 +840,9 @@
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-4"><h4 class="font-semibold text-amber-400 text-sm mb-1">El plan de mejora lo mantiene vivo</h4><p class="text-xs text-neutral-400">Fallas, causas, ajustes y frecuencia de revisiêÂ³n por escrito. Sin el plan, el sistema se congela en la v1; con êÂ©l, mejora cada semana.</p></div>
 </div>
 <div class="flex justify-start mt-7">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done">LeêÂ­do</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span><span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </div>
 </section>
@@ -850,7 +850,7 @@
 <!-- ====================== EXERCICIOS ====================== -->
 <section class="mb-14">
 <h2 class="text-2xl font-bold mb-2">ê°Å¸âºÂ ê¯Â¸Â Ejercicios prêÂ¡cticos</h2>
-<p class="text-neutral-400 mb-6 ARCKHê-prose">Hazlo con tu caso real. La respuesta modelo es un ejemplo, no la êÂºnica respuesta correcta.</p>
+<p class="text-neutral-400 mb-6 ARCKHÉ-prose">Hazlo con tu caso real. La respuesta modelo es un ejemplo, no la êÂºnica respuesta correcta.</p>
 <div class="bg-dark-800 border border-dark-600 rounded-xl p-6 mb-5">
 <h3 class="text-lg font-semibold mb-2">Ejercicio 1 ê¢â¬â Un prompt suelto se convierte en sistema</h3>
 <p class="text-sm text-neutral-400 mb-3"><strong class="text-amber-400">Objetivo:</strong> Convertir un pedido improvisado en un sistema con los 5 pilares conectados.</p>
@@ -1000,7 +1000,7 @@ ESTADO: armado, ejecutado, validado, con ciclo instalado. Montaje terminado ê¢
 <section class="mb-14">
 <div class="bg-gradient-to-br from-amber-900/20 to-dark-800 rounded-xl border border-amber-500/30 p-6 sm:p-8">
 <h2 class="text-2xl font-bold mb-2 flex items-center"><span class="mr-2">ê°Å¸Â§Â©</span>Ficha del Sistema + Lista de verificaciêÂ³n de validaciêÂ³n</h2>
-<p class="text-neutral-300 mb-6 ARCKHê-prose">Del Canvas al sistema operativo. Convierte los 5 pilares del dêÂ­a 2 en componentes con un lugar concreto, arma el flujo ejecutar-validar-ajustar-mejorar y fija los criterios de validaciêÂ³n como lista de verificaciêÂ³n. Completa uno por cada caso real; la Ficha ejecutada y validada es tu entrega final del curso.</p>
+<p class="text-neutral-300 mb-6 ARCKHÉ-prose">Del Canvas al sistema operativo. Convierte los 5 pilares del dêÂ­a 2 en componentes con un lugar concreto, arma el flujo ejecutar-validar-ajustar-mejorar y fija los criterios de validaciêÂ³n como lista de verificaciêÂ³n. Completa uno por cada caso real; la Ficha ejecutada y validada es tu entrega final del curso.</p>
 <div class="space-y-3">
 <div class="bg-dark-800/60 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">Nombre del sistema</div><div class="text-neutral-300 text-sm">Ejemplo: Asistente de atenciêÂ³n al cliente de Marcenaria Cedro</div></div>
 <div class="bg-dark-800/60 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">Tipo (asistente especializado / proceso automatizado / producto digital / sistema de decisiêÂ³n)</div><div class="text-neutral-300 text-sm">Ejemplo: Asistente especializado</div></div>
@@ -1019,15 +1019,15 @@ ESTADO: armado, ejecutado, validado, con ciclo instalado. Montaje terminado ê¢
 </section>
 <!-- ====================== CHECAGEM ====================== -->
 <section class="mb-14">
-<div class="ARCKHê-check bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHê-check="modulo-1-3#q1">
+<div class="ARCKHÉ-check bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-1-3#q1">
 <p class="font-medium mb-4">En el ciclo de operaciêÂ³n, êÂ¿quêÂ© diferencia hay entre ajustar la causa y corregir el sêÂ­ntoma?</p>
-<div class="ARCKHê-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2.5 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="0" type="button">Ajustar la causa es reescribir manualmente la salida cada vez que aparece el error</button>
-<button class="block w-full text-left px-4 py-2.5 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="1" type="button">Ajustar la causa es cambiar el pilar (regla, contexto, memoria) que permitiêÂ³ que pasara el error, para que no vuelva a ocurrir</button>
-<button class="block w-full text-left px-4 py-2.5 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="2" type="button">Corregir el sêÂ­ntoma siempre es mêÂ¡s eficiente porque lo resuelve en el momento</button>
-<button class="block w-full text-left px-4 py-2.5 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="3" type="button">Ajustar la causa solo sirve para sistemas con agentes autêÂ³nomos</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2.5 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">Ajustar la causa es reescribir manualmente la salida cada vez que aparece el error</button>
+<button class="block w-full text-left px-4 py-2.5 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">Ajustar la causa es cambiar el pilar (regla, contexto, memoria) que permitiêÂ³ que pasara el error, para que no vuelva a ocurrir</button>
+<button class="block w-full text-left px-4 py-2.5 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">Corregir el sêÂ­ntoma siempre es mêÂ¡s eficiente porque lo resuelve en el momento</button>
+<button class="block w-full text-left px-4 py-2.5 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="3" type="button">Ajustar la causa solo sirve para sistemas con agentes autêÂ³nomos</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-ARCKHê-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 </section>
 <!-- ====================== FACILITADOR ====================== -->
@@ -1079,7 +1079,7 @@ ESTADO: armado, ejecutado, validado, con ciclo instalado. Montaje terminado ê¢
 </main>
 <footer class="border-t border-dark-600 py-8 mt-8">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>Arquitectura de IntenciêÂ³n ê¢â¬â una inmersiêÂ³n <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHê AI" rel="noopener" target="_blank">ARCKHê AI</a> êÂ· 2026</p>
+<p>Arquitectura de IntenciêÂ³n ê¢â¬â una inmersiêÂ³n <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a> êÂ· 2026</p>
 </div>
 </footer>
 <!-- SCRIPTS: nucleo v1 -->
@@ -1098,15 +1098,15 @@ ESTADO: armado, ejecutado, validado, con ciclo instalado. Montaje terminado ê¢
     function closeModal(){ document.querySelectorAll('.modal').forEach(m=>m.classList.add('hidden')); document.body.style.overflow='auto'; }
     document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
 
-    // Toggle sol/lua ê¢â â integra com ARCKHê.prefs (consistente entre paginas), com fallback v1.
+    // Toggle sol/lua ê¢â â integra com ARCKHÉ.prefs (consistente entre paginas), com fallback v1.
     (function () {
       var btn = document.getElementById('theme-toggle');
       if (!btn) return;
       btn.addEventListener('click', function () {
-        if (window.ARCKHê && ARCKHê.setPref && ARCKHê.getPrefs) {
-          var cur = ARCKHê.getPrefs().theme;
-          var next = (cur === 'claro' || cur === 'sepia') ? 'ARCKHê-dark' : 'claro';
-          ARCKHê.setPref('theme', next);
+        if (window.ARCKHÉ && ARCKHÉ.setPref && ARCKHÉ.getPrefs) {
+          var cur = ARCKHÉ.getPrefs().theme;
+          var next = (cur === 'claro' || cur === 'sepia') ? 'ARCKHÉ-dark' : 'claro';
+          ARCKHÉ.setPref('theme', next);
         } else {
           var html = document.documentElement;
           html.classList.toggle('dark');
@@ -1120,8 +1120,8 @@ ESTADO: armado, ejecutado, validado, con ciclo instalado. Montaje terminado ê¢
 <!-- Camada de aprendizagem v2 -->
 <script src="../assets/learn.js"></script>
 <script>
-    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') { window.ARCKHê.init(); }
-    if (window.ARCKHê && ARCKHê.registerCheck) ARCKHê.registerCheck('modulo-1-3#q1', {
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
+    if (window.ARCKHÉ && ARCKHÉ.registerCheck) ARCKHÉ.registerCheck('modulo-1-3#q1', {
       answer: 1,
       explain: {
         0: 'Errado ê¢â¬â reescrever a saêÂ­da na mêÂ£o êÂ© justamente corrigir o sintoma; o erro estrutural permanece e volta na prêÂ³xima execuêÂ§êÂ£o.',

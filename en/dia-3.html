@@ -5,29 +5,29 @@
 <link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="arquitetura-intencao" name="ARCKHê-course"/>
-<title>Day 3 ê¢â¬â The System: from intent to outcome | Architecture of Intent êÂ· ARCKHê AI</title>
+<meta content="arquitetura-intencao" name="ARCKHÉ-course"/>
+<title>Day 3 ê¢â¬â The System: from intent to outcome | Architecture of Intent êÂ· ARCKHÉ AI</title>
 <!-- 1) ANTI-FOUC: bloqueante, ANTES do Tailwind. Aplica .dark + data-theme + prefs de leitura antes do 1o paint. Default dark/amber no erro. -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'amber' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'amber' };
       function clone(o){var r={};for(var x in o)r[x]=o[x];return r;}
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHê.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHê-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark'; }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'ARCKHê-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
@@ -35,7 +35,7 @@
       html.setAttribute('data-accent', p.accent || 'amber');
       html.setAttribute('data-line-width', String(p.lineWidth || 68));
       var s = html.style; var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -59,7 +59,7 @@
 <link href="../assets/learn.css" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <!-- Manifesto do curso (OBRIGATORIO, identico em TODA pagina) -->
-<script data-ARCKHê-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
   {
     "course": "arquitetura-intencao",
     "tracks": [
@@ -78,7 +78,7 @@
     .topic-explanation { display: none; }
     .topic-explanation.active { display: block; }
     html { scroll-behavior: smooth; }
-    [id^="topico-"], [data-ARCKHê-topic], main [id] { scroll-margin-top: 84px; }
+    [id^="topico-"], [data-ARCKHÉ-topic], main [id] { scroll-margin-top: 84px; }
 
     /* Light mode ê¢â¬â Parte 1: base */
     html:not(.dark) body { background-color: #f8fafc; }
@@ -131,9 +131,9 @@
       .wf-a:nth-child(4){animation-delay:.75s}
     }
   </style>
-<link href="https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao/ hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao/" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../dia-3.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">PT</a><a href="./dia-3.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">EN</a><a href="../es/dia-3.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">ES</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../dia-3.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">PT</a><a href="./dia-3.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">EN</a><a href="../es/dia-3.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">ES</a></div>
 <a class="skip" href="#conteudo">Skip to the content</a>
 <!-- NAVIGATION (identico em todas as paginas) -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
@@ -145,7 +145,7 @@
 <span class="font-bold text-lg hidden sm:inline">Intent Architecture</span>
 </a>
 <span class="text-neutral-600 hidden sm:inline">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHê AI" rel="noopener" target="_blank">ARCKHê AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-2.5 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="index.html">Start</a>
@@ -153,11 +153,11 @@
 <a class="px-2.5 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="dia-2.html"><span class="sm:hidden">D2</span><span class="hidden sm:inline">Day 2</span></a>
 <a class="px-2.5 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-amber-400 bg-amber-500/10" href="dia-3.html"><span class="sm:hidden">D3</span><span class="hidden sm:inline">Day 3</span></a>
 <a class="px-2.5 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="dia-4.html"><span class="sm:hidden">D4</span><span class="hidden sm:inline">Day 4</span></a>
-<button class="ml-1 inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHê-journey-open="" title="My journey" type="button">
+<button class="ml-1 inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHÉ-journey-open="" title="My journey" type="button">
 <span aria-hidden="true">ê¢âÂ·</span><span class="hidden sm:inline">Journey</span>
-<span aria-hidden="true" class="ARCKHê-journey-badge hidden" data-count="0" data-ARCKHê-journey-badge=""></span>
+<span aria-hidden="true" class="ARCKHÉ-journey-badge hidden" data-count="0" data-ARCKHÉ-journey-badge=""></span>
 </button>
-<button aria-expanded="false" class="ARCKHê-appearance-trigger inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHê-appearance-toggle="[data-ARCKHê-appearance]" title="Appearance and reading" type="button">
+<button aria-expanded="false" class="ARCKHÉ-appearance-trigger inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHÉ-appearance-toggle="[data-ARCKHÉ-appearance]" title="Appearance and reading" type="button">
 <span aria-hidden="true">ê¢ââ</span><span class="hidden sm:inline">Appearance</span>
 </button>
 <button aria-label="Toggle light/dark" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors" id="theme-toggle" title="Toggle light/dark">
@@ -168,40 +168,40 @@
 </div>
 </div>
 <!-- Painel de aparencia (escondido por padrao; data-open via JS) -->
-<div aria-label="Appearance and reading" class="ARCKHê-appearance-pop" data-ARCKHê-appearance="" role="dialog">
-<div class="ARCKHê-segment"><span class="ARCKHê-segment-label">Theme</span>
-<button data-ARCKHê-set-theme="ARCKHê-dark">Dark</button>
-<button data-ARCKHê-set-theme="claro">Clear</button>
-<button data-ARCKHê-set-theme="sepia">Sepia</button>
-<button data-ARCKHê-set-theme="foco">Focus</button>
-<button data-ARCKHê-set-theme="contraste">High contrast</button>
+<div aria-label="Appearance and reading" class="ARCKHÉ-appearance-pop" data-ARCKHÉ-appearance="" role="dialog">
+<div class="ARCKHÉ-segment"><span class="ARCKHÉ-segment-label">Theme</span>
+<button data-ARCKHÉ-set-theme="ARCKHÉ-dark">Dark</button>
+<button data-ARCKHÉ-set-theme="claro">Clear</button>
+<button data-ARCKHÉ-set-theme="sepia">Sepia</button>
+<button data-ARCKHÉ-set-theme="foco">Focus</button>
+<button data-ARCKHÉ-set-theme="contraste">High contrast</button>
 </div>
-<div class="ARCKHê-segment"><span class="ARCKHê-segment-label">Source</span>
-<button data-ARCKHê-set-font="inter">Inter</button>
-<button data-ARCKHê-set-font="system">System</button>
-<button data-ARCKHê-set-font="leitura">Reading</button>
+<div class="ARCKHÉ-segment"><span class="ARCKHÉ-segment-label">Source</span>
+<button data-ARCKHÉ-set-font="inter">Inter</button>
+<button data-ARCKHÉ-set-font="system">System</button>
+<button data-ARCKHÉ-set-font="leitura">Reading</button>
 </div>
-<div class="ARCKHê-segment"><span class="ARCKHê-segment-label">Size</span>
-<button data-ARCKHê-set-fontscale="100">A</button>
-<button data-ARCKHê-set-fontscale="112">A+</button>
-<button data-ARCKHê-set-fontscale="125">A++</button>
+<div class="ARCKHÉ-segment"><span class="ARCKHÉ-segment-label">Size</span>
+<button data-ARCKHÉ-set-fontscale="100">A</button>
+<button data-ARCKHÉ-set-fontscale="112">A+</button>
+<button data-ARCKHÉ-set-fontscale="125">A++</button>
 </div>
-<div class="ARCKHê-segment"><span class="ARCKHê-segment-label">Width</span>
-<button data-ARCKHê-set-linewidth="60">Narrow</button>
-<button data-ARCKHê-set-linewidth="68">Medium</button>
-<button data-ARCKHê-set-linewidth="75">Long</button>
+<div class="ARCKHÉ-segment"><span class="ARCKHÉ-segment-label">Width</span>
+<button data-ARCKHÉ-set-linewidth="60">Narrow</button>
+<button data-ARCKHÉ-set-linewidth="68">Medium</button>
+<button data-ARCKHÉ-set-linewidth="75">Long</button>
 </div>
-<div class="ARCKHê-segment"><span class="ARCKHê-segment-label">Between the lines</span>
-<button data-ARCKHê-set-leading="1.45">Compact</button>
-<button data-ARCKHê-set-leading="1.7">Comfortable</button>
+<div class="ARCKHÉ-segment"><span class="ARCKHÉ-segment-label">Between the lines</span>
+<button data-ARCKHÉ-set-leading="1.45">Compact</button>
+<button data-ARCKHÉ-set-leading="1.7">Comfortable</button>
 </div>
-<div aria-label="Accent color" class="ARCKHê-accent-grid">
-<button data-ARCKHê-set-accent="emerald" title="Emerald"></button>
-<button data-ARCKHê-set-accent="blue" title="Blue"></button>
-<button data-ARCKHê-set-accent="purple" title="Purple"></button>
-<button data-ARCKHê-set-accent="amber" title="Amber"></button>
-<button data-ARCKHê-set-accent="teal" title="Teal"></button>
-<button data-ARCKHê-set-accent="rose" title="Pink"></button>
+<div aria-label="Accent color" class="ARCKHÉ-accent-grid">
+<button data-ARCKHÉ-set-accent="emerald" title="Emerald"></button>
+<button data-ARCKHÉ-set-accent="blue" title="Blue"></button>
+<button data-ARCKHÉ-set-accent="purple" title="Purple"></button>
+<button data-ARCKHÉ-set-accent="amber" title="Amber"></button>
+<button data-ARCKHÉ-set-accent="teal" title="Teal"></button>
+<button data-ARCKHÉ-set-accent="rose" title="Pink"></button>
 </div>
 </div>
 </nav>
@@ -213,8 +213,8 @@
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
 <span class="inline-block px-3 py-1 bg-amber-500/20 text-amber-400 text-xs font-semibold rounded-full mb-4">DAY 3</span>
 <h1 class="text-3xl sm:text-4xl font-bold mb-3">ê¢Å¡â¢ê¯Â¸Â The System: from intention to reliable results</h1>
-<p class="text-lg text-neutral-400 max-w-3xl ARCKHê-prose">Build and operate: how five completed pillars become a system that delivers reliable, repeatable, aligned results ê¢â¬â and survives a tool change.</p>
-<p class="text-base text-neutral-300 max-w-3xl mt-4 ARCKHê-prose">On days 1 and 2, you mapped your position on the pyramid and designed the 5-pillar Canvas. Today, the Canvas leaves the page and becomes a system. There's only one difference between a polished document and an operating system: the system <strong class="text-amber-400">wheel</strong>, êÂ© <strong class="text-amber-400">validated</strong> e <strong class="text-amber-400">improvement</strong> with use. Youê¢â¬â¢ll build it, run it for the first time, validate it against objective criteria, and install the continuous improvement loop. By the end, youê¢â¬â¢ll have your 1st working Intent Architecture system ê¢â¬â not a polished prompt, but an information environment that turns intent into results.</p>
+<p class="text-lg text-neutral-400 max-w-3xl ARCKHÉ-prose">Build and operate: how five completed pillars become a system that delivers reliable, repeatable, aligned results ê¢â¬â and survives a tool change.</p>
+<p class="text-base text-neutral-300 max-w-3xl mt-4 ARCKHÉ-prose">On days 1 and 2, you mapped your position on the pyramid and designed the 5-pillar Canvas. Today, the Canvas leaves the page and becomes a system. There's only one difference between a polished document and an operating system: the system <strong class="text-amber-400">wheel</strong>, êÂ© <strong class="text-amber-400">validated</strong> e <strong class="text-amber-400">improvement</strong> with use. Youê¢â¬â¢ll build it, run it for the first time, validate it against objective criteria, and install the continuous improvement loop. By the end, youê¢â¬â¢ll have your 1st working Intent Architecture system ê¢â¬â not a polished prompt, but an information environment that turns intent into results.</p>
 <!-- objetivos de aprendizagem -->
 <div class="mt-6 grid sm:grid-cols-2 gap-2 max-w-3xl">
 <div class="flex items-start gap-2 text-sm text-neutral-300"><span class="text-amber-400 mt-0.5">ê¢Åâ</span><span>Turn the Canvasê¢â¬â¢s 5 pillars into an end-to-end system, not an isolated prompt.</span></div>
@@ -236,45 +236,45 @@
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
 <div class="lg:grid lg:grid-cols-[220px_1fr] lg:gap-10">
 <!-- TOC -->
-<nav aria-label="Todayê¢â¬â¢s index" class="hidden lg:block sticky top-24 self-start text-sm" data-ARCKHê-toc="">
-<p class="text-neutral-400 mb-2">Section <span data-ARCKHê-section-counter=""></span></p>
+<nav aria-label="Todayê¢â¬â¢s index" class="hidden lg:block sticky top-24 self-start text-sm" data-ARCKHÉ-toc="">
+<p class="text-neutral-400 mb-2">Section <span data-ARCKHÉ-section-counter=""></span></p>
 <ol class="space-y-1">
-<li><a class="ARCKHê-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-1">1. From pieces to a system</a></li>
-<li><a class="ARCKHê-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-2">2. The mechanisms</a></li>
-<li><a class="ARCKHê-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-3">3. The operating cycle</a></li>
-<li><a class="ARCKHê-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-4">4. Above the tools</a></li>
-<li><a class="ARCKHê-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-5">5. Where this creates value</a></li>
-<li><a class="ARCKHê-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-6">6. Final project</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-1">1. From pieces to a system</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-2">2. The mechanisms</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-3">3. The operating cycle</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-4">4. Above the tools</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-5">5. Where this creates value</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-6">6. Final project</a></li>
 </ol>
 </nav>
 <!-- CONTEUDO -->
 <div>
 <!-- medidor do modulo -->
-<div aria-label="Day progress" aria-valuemax="100" aria-valuemin="0" class="mb-10" data-ARCKHê-meter="modulo:1-3" role="progressbar">
+<div aria-label="Day progress" aria-valuemax="100" aria-valuemin="0" class="mb-10" data-ARCKHÉ-meter="modulo:1-3" role="progressbar">
 <div class="flex justify-between text-sm mb-1.5">
-<span class="ARCKHê-meter-label" data-ARCKHê-meter-frac="">0 of 6</span>
-<span class="text-amber-400 font-semibold" data-ARCKHê-meter-pct="">0%</span>
+<span class="ARCKHÉ-meter-label" data-ARCKHÉ-meter-frac="">0 of 6</span>
+<span class="text-amber-400 font-semibold" data-ARCKHÉ-meter-pct="">0%</span>
 </div>
-<div class="ARCKHê-bar"><div class="ARCKHê-bar__fill" data-ARCKHê-meter-fill=""></div></div>
+<div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
 </div>
-<article data-ARCKHê-module="1-3" data-ARCKHê-track="1">
+<article data-ARCKHÉ-module="1-3" data-ARCKHÉ-track="1">
 <!-- ====================== TOPICO 1 ====================== -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-3#topico-1" id="topico-1">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-3#topico-1" id="topico-1">
 <div class="flex items-start justify-between gap-4 mb-5">
 <div class="flex items-center gap-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">1</span>
 <h2 class="text-2xl font-bold">ê°Å¸Â§Â© From Pieces to a System</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Flag a question about this topic" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Flag a question about this topic" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
-<div class="ARCKHê-prose">
-<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHê-block="m1-3-t1-p1">Imagine five engine parts scattered across a workbench: the piston, the spark plug, the crankshaft, the fuel tank, and the speedometer. Each part is perfect, but the car wonê¢â¬â¢t move. The Canvas from day 2 gave you the five right partsê¢â¬âContext, Objectives, Rules, Memory, Validation. Today you assemble them in a way that starts the engine. A system isnê¢â¬â¢t the sum of its parts: itê¢â¬â¢s the arrangement that turns intention into results reliably.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t1-p2">One <strong class="text-amber-400">polished prompt</strong> is a one-off prompt. You write, the AI responds, and quality depends on your inspiration in that moment. It works once, fails the next time, and no one knows why. Thatê¢â¬â¢s improvisationê¢â¬ânot a system.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t1-p3">A system is a <strong class="text-amber-400">information environment</strong>. Before you ask for anything, the AI already KNOWS who it is, what it needs to deliver, what it can and canê¢â¬â¢t do, what it learned before, and how the result will be checked. The request becomes the small part; the environment does the heavy lifting.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t1-p4">The key to <strong class="text-amber-400">repeatability</strong> is this: what guarantees quality canê¢â¬â¢t live in your head. If the tone rule, objective, and acceptance criteria only exist when you remember to type them, you are the systemê¢â¬âand you canê¢â¬â¢t scale or sleep. When this becomes a persistent environment, every run, on any day, starts from the same foundation.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t1-p5">The 5 pillars only become a system when they connect into a <strong class="text-amber-400">chain</strong>: Intention ê¢â â Context ê¢â â Process ê¢â â Outcome. Context and Memory provide input; Objectives and Rules guide and constrain; Validation closes the loop by telling you whether it worked. Remove one link and the system becomes a prompt that relies on luck again.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t1-p6">The test for whether you have a system is brutally simple: can someone else (or you a month from now) run it and get an equivalent result without you explaining anything live? If so, itê¢â¬â¢s a system. If it depends on you narrating the context every time, you still have <strong class="text-amber-400">loose pieces</strong>.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t1-p7">Repeatable, reliable, and aligned are the three proofs. <strong class="text-amber-400">Repeatable</strong>: run it again and get a similar result. <strong class="text-amber-400">Reliable</strong>: the result meets the criteria; it doesnê¢â¬â¢t just look good. <strong class="text-amber-400">Aligned</strong>: meets the objective and follows the business rules. A system is what delivers all three at once.</p>
+<div class="ARCKHÉ-prose">
+<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHÉ-block="m1-3-t1-p1">Imagine five engine parts scattered across a workbench: the piston, the spark plug, the crankshaft, the fuel tank, and the speedometer. Each part is perfect, but the car wonê¢â¬â¢t move. The Canvas from day 2 gave you the five right partsê¢â¬âContext, Objectives, Rules, Memory, Validation. Today you assemble them in a way that starts the engine. A system isnê¢â¬â¢t the sum of its parts: itê¢â¬â¢s the arrangement that turns intention into results reliably.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t1-p2">One <strong class="text-amber-400">polished prompt</strong> is a one-off prompt. You write, the AI responds, and quality depends on your inspiration in that moment. It works once, fails the next time, and no one knows why. Thatê¢â¬â¢s improvisationê¢â¬ânot a system.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t1-p3">A system is a <strong class="text-amber-400">information environment</strong>. Before you ask for anything, the AI already KNOWS who it is, what it needs to deliver, what it can and canê¢â¬â¢t do, what it learned before, and how the result will be checked. The request becomes the small part; the environment does the heavy lifting.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t1-p4">The key to <strong class="text-amber-400">repeatability</strong> is this: what guarantees quality canê¢â¬â¢t live in your head. If the tone rule, objective, and acceptance criteria only exist when you remember to type them, you are the systemê¢â¬âand you canê¢â¬â¢t scale or sleep. When this becomes a persistent environment, every run, on any day, starts from the same foundation.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t1-p5">The 5 pillars only become a system when they connect into a <strong class="text-amber-400">chain</strong>: Intention ê¢â â Context ê¢â â Process ê¢â â Outcome. Context and Memory provide input; Objectives and Rules guide and constrain; Validation closes the loop by telling you whether it worked. Remove one link and the system becomes a prompt that relies on luck again.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t1-p6">The test for whether you have a system is brutally simple: can someone else (or you a month from now) run it and get an equivalent result without you explaining anything live? If so, itê¢â¬â¢s a system. If it depends on you narrating the context every time, you still have <strong class="text-amber-400">loose pieces</strong>.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t1-p7">Repeatable, reliable, and aligned are the three proofs. <strong class="text-amber-400">Repeatable</strong>: run it again and get a similar result. <strong class="text-amber-400">Reliable</strong>: the result meets the criteria; it doesnê¢â¬â¢t just look good. <strong class="text-amber-400">Aligned</strong>: meets the objective and follows the business rules. A system is what delivers all three at once.</p>
 </div>
 <!-- SVG A -->
 <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-5 mb-8 overflow-hidden">
@@ -364,29 +364,29 @@
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-4"><h4 class="font-semibold text-amber-400 text-sm mb-1">Third-party test</h4><p class="text-xs text-neutral-400">If someone else can run it and get an equivalent result without you explaining it live, it's a system. If it depends on you narrating, the pieces are still loose.</p></div>
 </div>
 <div class="flex justify-start mt-7">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done">Read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read</span>
 </button>
 </div>
 </section>
 <!-- ====================== TOPICO 2 ====================== -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-3#topico-2" id="topico-2">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-3#topico-2" id="topico-2">
 <div class="flex items-start justify-between gap-4 mb-5">
 <div class="flex items-center gap-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">2</span>
 <h2 class="text-2xl font-bold">ê¢Å¡â¢ê¯Â¸Â The cogs</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Flag a question about this topic" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Flag a question about this topic" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
-<div class="ARCKHê-prose">
-<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHê-block="m1-3-t2-p1">If the system is an engine, its gears have names. A framework is the engine's design. A workflow is the order in which the parts move. An agent is the part that acts on its own within the workflow. Memory is what the engine remembers from one cycle to the next. You don't need to program any of them to understand how they fit together ê¢â¬â and understanding the fit helps you choose better tools.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t2-p2"><strong class="text-amber-400">Framework</strong> is the thought structure that organizes the system. The 5 pillars are one framework. The Intention ê¢â â Context ê¢â â Process ê¢â â Result chain is another. A framework isnê¢â¬â¢t a tool: itê¢â¬â¢s the mental blueprint that says what needs to exist and in what order. Change the tool, and the framework still holds.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t2-p3"><strong class="text-amber-400">Workflow</strong> is the sequence of steps that takes you from intention to result. Example: receive the customerê¢â¬â¢s message ê¢â â classify the type of question ê¢â â find the approved answer in memory ê¢â â draft a response ê¢â â validate it against the rules ê¢â â send it or escalate to a human. The workflow turns a vague request into a production line with named steps.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t2-p4"><strong class="text-amber-400">Agent</strong> is the part of the system that runs in cycles without you operating every step: it writes, tests, sees the error, fixes it, and delivers. On day 1, this was layer 3 of the pyramid. Within a system, the agent is a cog that runs part of the workflow autonomouslyê¢â¬âbut always within the rules and validated at the end.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t2-p5"><strong class="text-amber-400">Memory</strong> is what persists between runs: approved patterns, previous decisions, brand voice, and errors that must not happen again. Without memory, every day is day one and the AI relearns from scratch. With memory, the system gets better with each cycle because it carries forward what has worked.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t2-p6">O <strong class="text-amber-400">fit</strong> is this: the framework defines what exists, the workflow defines the order, the agent runs the autonomous parts, and memory supplies everything with whatê¢â¬â¢s already known. You design the framework and the workflow, decide where an agent fits, and choose what goes into memory. The tools simply fill those roles.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t2-p7">Not every system needs an agent. A content generation system can be a framework + workflow + memory, without any autonomous cycle. Start with the <strong class="text-amber-400">minimum</strong>: only add an agent when a step needs to iterate (try, fail, correct) without you in the loop. Complexity is a cost, not a trophy.</p>
+<div class="ARCKHÉ-prose">
+<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHÉ-block="m1-3-t2-p1">If the system is an engine, its gears have names. A framework is the engine's design. A workflow is the order in which the parts move. An agent is the part that acts on its own within the workflow. Memory is what the engine remembers from one cycle to the next. You don't need to program any of them to understand how they fit together ê¢â¬â and understanding the fit helps you choose better tools.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t2-p2"><strong class="text-amber-400">Framework</strong> is the thought structure that organizes the system. The 5 pillars are one framework. The Intention ê¢â â Context ê¢â â Process ê¢â â Result chain is another. A framework isnê¢â¬â¢t a tool: itê¢â¬â¢s the mental blueprint that says what needs to exist and in what order. Change the tool, and the framework still holds.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t2-p3"><strong class="text-amber-400">Workflow</strong> is the sequence of steps that takes you from intention to result. Example: receive the customerê¢â¬â¢s message ê¢â â classify the type of question ê¢â â find the approved answer in memory ê¢â â draft a response ê¢â â validate it against the rules ê¢â â send it or escalate to a human. The workflow turns a vague request into a production line with named steps.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t2-p4"><strong class="text-amber-400">Agent</strong> is the part of the system that runs in cycles without you operating every step: it writes, tests, sees the error, fixes it, and delivers. On day 1, this was layer 3 of the pyramid. Within a system, the agent is a cog that runs part of the workflow autonomouslyê¢â¬âbut always within the rules and validated at the end.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t2-p5"><strong class="text-amber-400">Memory</strong> is what persists between runs: approved patterns, previous decisions, brand voice, and errors that must not happen again. Without memory, every day is day one and the AI relearns from scratch. With memory, the system gets better with each cycle because it carries forward what has worked.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t2-p6">O <strong class="text-amber-400">fit</strong> is this: the framework defines what exists, the workflow defines the order, the agent runs the autonomous parts, and memory supplies everything with whatê¢â¬â¢s already known. You design the framework and the workflow, decide where an agent fits, and choose what goes into memory. The tools simply fill those roles.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t2-p7">Not every system needs an agent. A content generation system can be a framework + workflow + memory, without any autonomous cycle. Start with the <strong class="text-amber-400">minimum</strong>: only add an agent when a step needs to iterate (try, fail, correct) without you in the loop. Complexity is a cost, not a trophy.</p>
 </div>
 <!-- exemplo pronto -->
 <div class="mb-6">
@@ -437,29 +437,29 @@
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-4"><h4 class="font-semibold text-amber-400 text-sm mb-1">Memory = what persists</h4><p class="text-xs text-neutral-400">Patterns, decisions, and mistakes that must not be repeated. Without it, every day is day one. With it, the system improves with every cycle.</p></div>
 </div>
 <div class="flex justify-start mt-7">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done">Read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read</span>
 </button>
 </div>
 </section>
 <!-- ====================== TOPICO 3 ====================== -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-3#topico-3" id="topico-3">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-3#topico-3" id="topico-3">
 <div class="flex items-start justify-between gap-4 mb-5">
 <div class="flex items-center gap-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">3</span>
 <h2 class="text-2xl font-bold">ê°Å¸ââ The Operating Cycle</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Flag a question about this topic" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Flag a question about this topic" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
-<div class="ARCKHê-prose">
-<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHê-block="m1-3-t3-p1">A good system isn't born ready ê¢â¬â it's born ready to run. The first version always has gaps; what sets real operators apart is having a loop that turns every gap into an improvement. Running, validating, adjusting, and improving isn't a set of steps you do once: it's the routine that keeps the system alive and makes it more reliable over time.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t3-p2"><strong class="text-amber-400">Run</strong> is running the system on a real case, not a hypothetical one. Use a real customer message, an actual post topic, or a concrete decision you need to make. A real case exposes gaps that the ideal case hides.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t3-p3"><strong class="text-amber-400">Validate</strong> is checking the result against the criteria you defined in the Validation pillarê¢â¬ânot against your taste in the moment. Criteria are objective: did it state the correct deadline? follow the discount rule? meet the objective? Validation without written criteria becomes an illusion of productivity: it looks good, but you donê¢â¬â¢t know if it is.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t3-p4"><strong class="text-amber-400">Adjust</strong> is fixing the CAUSE, not the symptom. If the AI promised the wrong deadline, donê¢â¬â¢t rewrite the response by handê¢â¬âfix the rule or context that let the error through. A symptom fix has to be redone every time; a cause fix solves it for good.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t3-p5"><strong class="text-amber-400">Improve</strong> is raising the systemê¢â¬â¢s ceiling, not just patching holes. Did you notice that the 3 most common questions always get escalated to a human? Add approved answers for them to memory. Continuous improvement is what makes the system in week 10 better than the one in week 1, without starting over.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t3-p6">The loop closes back on itself: each validated run generates a lesson, the lesson becomes a root-cause adjustment or memory improvement, and the next run starts with a <strong class="text-amber-400">higher bar</strong>. This is how the system builds quality instead of just repeating.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t3-p7">Two traps kill the loop. The first is <strong class="text-amber-400">don't validate</strong>: you run it, like it, move onê¢â¬âand never discover the silent errors. The second is <strong class="text-amber-400">validate without recording</strong>: you find the gap, fix it manually, and it comes back the following week because the cause never became a rule. Record what you learned or it will be lost.</p>
+<div class="ARCKHÉ-prose">
+<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHÉ-block="m1-3-t3-p1">A good system isn't born ready ê¢â¬â it's born ready to run. The first version always has gaps; what sets real operators apart is having a loop that turns every gap into an improvement. Running, validating, adjusting, and improving isn't a set of steps you do once: it's the routine that keeps the system alive and makes it more reliable over time.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t3-p2"><strong class="text-amber-400">Run</strong> is running the system on a real case, not a hypothetical one. Use a real customer message, an actual post topic, or a concrete decision you need to make. A real case exposes gaps that the ideal case hides.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t3-p3"><strong class="text-amber-400">Validate</strong> is checking the result against the criteria you defined in the Validation pillarê¢â¬ânot against your taste in the moment. Criteria are objective: did it state the correct deadline? follow the discount rule? meet the objective? Validation without written criteria becomes an illusion of productivity: it looks good, but you donê¢â¬â¢t know if it is.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t3-p4"><strong class="text-amber-400">Adjust</strong> is fixing the CAUSE, not the symptom. If the AI promised the wrong deadline, donê¢â¬â¢t rewrite the response by handê¢â¬âfix the rule or context that let the error through. A symptom fix has to be redone every time; a cause fix solves it for good.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t3-p5"><strong class="text-amber-400">Improve</strong> is raising the systemê¢â¬â¢s ceiling, not just patching holes. Did you notice that the 3 most common questions always get escalated to a human? Add approved answers for them to memory. Continuous improvement is what makes the system in week 10 better than the one in week 1, without starting over.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t3-p6">The loop closes back on itself: each validated run generates a lesson, the lesson becomes a root-cause adjustment or memory improvement, and the next run starts with a <strong class="text-amber-400">higher bar</strong>. This is how the system builds quality instead of just repeating.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t3-p7">Two traps kill the loop. The first is <strong class="text-amber-400">don't validate</strong>: you run it, like it, move onê¢â¬âand never discover the silent errors. The second is <strong class="text-amber-400">validate without recording</strong>: you find the gap, fix it manually, and it comes back the following week because the cause never became a rule. Record what you learned or it will be lost.</p>
 </div>
 <!-- SVG B -->
 <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-5 mb-8 overflow-hidden">
@@ -574,29 +574,29 @@
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-4"><h4 class="font-semibold text-amber-400 text-sm mb-1">Improving raises the ceiling</h4><p class="text-xs text-neutral-400">Along with plugging gaps, add what works to memory. Thatê¢â¬â¢s what makes the system in week 10 better than the one in week 1 without starting over.</p></div>
 </div>
 <div class="flex justify-start mt-7">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done">Read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read</span>
 </button>
 </div>
 </section>
 <!-- ====================== TOPICO 4 ====================== -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-3#topico-4" id="topico-4">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-3#topico-4" id="topico-4">
 <div class="flex items-start justify-between gap-4 mb-5">
 <div class="flex items-center gap-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">4</span>
 <h2 class="text-2xl font-bold">ê°Å¸Â§Â­ Beyond the Tools</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Flag a question about this topic" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Flag a question about this topic" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
-<div class="ARCKHê-prose">
-<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHê-block="m1-3-t4-p1">Tools change names every quarter. Today's model is replaced by tomorrow's; the app you love disappears or changes its price. People who learned only to click around the tool start over from scratch with every change. People who learned the logic ê¢â¬â the 5 pillars, the chain, the loop ê¢â¬â carry everything over to the new tool and still use it better than most.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t4-p2">A <strong class="text-amber-400">logic</strong> is what doesnê¢â¬â¢t change: youê¢â¬â¢ll always need context, an objective, rules, memory, and validation, with any tool and any model. Thatê¢â¬â¢s inherent to the problem, not the software. Thatê¢â¬â¢s why the Intention Architecture lastsê¢â¬âit operates one layer above the tool.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t4-p3">A <strong class="text-amber-400">tool</strong> is just the implementation of the logic. Where you write the context, how you store memory, which button triggers the workflowê¢â¬âthat varies. But if you know WHAT needs to exist, figuring out WHERE to put it in a new tool takes minutes, not months.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t4-p4">This changes whoê¢â¬â¢s in control of the relationship. The <strong class="text-amber-400">shallow user</strong> is at the mercy of the tool: waits for the tutorial, copies the magic prompt, and gets stuck when the interface changes. The architect approaches a new tool with the system in mind and asks only where to fit each pillar. The tool serves them, not the other way around.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t4-p5">Day 1's focus was this: in Intent Architecture, the focus shifts from the agent to the system that guides the agent. Here, that idea is complete ê¢â¬â the focus also shifts from the tool to the logic that guides any tool. It's the same <strong class="text-amber-400">altitude increase</strong>.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t4-p6">In practice, document your system independently of any tool: the 5 pillars in plain text, the workflow in numbered boxes, and the validation criteria in a checklist. This <strong class="text-amber-400">document is portable</strong>. Migrating from one tool to another becomes a matter of copying and adapting, not starting over.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t4-p7">The portability test is straightforward: if your tool disappeared tomorrow, how much of your system would survive? If the answer is almost everything, you have logic. If itê¢â¬â¢s almost nothing, all you had was <strong class="text-amber-400">memorized clicks</strong> ê¢â¬â and is one update away from losing everything.</p>
+<div class="ARCKHÉ-prose">
+<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHÉ-block="m1-3-t4-p1">Tools change names every quarter. Today's model is replaced by tomorrow's; the app you love disappears or changes its price. People who learned only to click around the tool start over from scratch with every change. People who learned the logic ê¢â¬â the 5 pillars, the chain, the loop ê¢â¬â carry everything over to the new tool and still use it better than most.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t4-p2">A <strong class="text-amber-400">logic</strong> is what doesnê¢â¬â¢t change: youê¢â¬â¢ll always need context, an objective, rules, memory, and validation, with any tool and any model. Thatê¢â¬â¢s inherent to the problem, not the software. Thatê¢â¬â¢s why the Intention Architecture lastsê¢â¬âit operates one layer above the tool.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t4-p3">A <strong class="text-amber-400">tool</strong> is just the implementation of the logic. Where you write the context, how you store memory, which button triggers the workflowê¢â¬âthat varies. But if you know WHAT needs to exist, figuring out WHERE to put it in a new tool takes minutes, not months.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t4-p4">This changes whoê¢â¬â¢s in control of the relationship. The <strong class="text-amber-400">shallow user</strong> is at the mercy of the tool: waits for the tutorial, copies the magic prompt, and gets stuck when the interface changes. The architect approaches a new tool with the system in mind and asks only where to fit each pillar. The tool serves them, not the other way around.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t4-p5">Day 1's focus was this: in Intent Architecture, the focus shifts from the agent to the system that guides the agent. Here, that idea is complete ê¢â¬â the focus also shifts from the tool to the logic that guides any tool. It's the same <strong class="text-amber-400">altitude increase</strong>.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t4-p6">In practice, document your system independently of any tool: the 5 pillars in plain text, the workflow in numbered boxes, and the validation criteria in a checklist. This <strong class="text-amber-400">document is portable</strong>. Migrating from one tool to another becomes a matter of copying and adapting, not starting over.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t4-p7">The portability test is straightforward: if your tool disappeared tomorrow, how much of your system would survive? If the answer is almost everything, you have logic. If itê¢â¬â¢s almost nothing, all you had was <strong class="text-amber-400">memorized clicks</strong> ê¢â¬â and is one update away from losing everything.</p>
 </div>
 <!-- exemplo pronto -->
 <div class="mb-6">
@@ -647,29 +647,29 @@
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-4"><h4 class="font-semibold text-amber-400 text-sm mb-1">Portable document</h4><p class="text-xs text-neutral-400">5 pillars in text, a flow in boxes, validation in a checklistê¢â¬âindependent of the tool. Migrating means copying and adapting, not starting from scratch.</p></div>
 </div>
 <div class="flex justify-start mt-7">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done">Read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read</span>
 </button>
 </div>
 </section>
 <!-- ====================== TOPICO 5 ====================== -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-3#topico-5" id="topico-5">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-3#topico-5" id="topico-5">
 <div class="flex items-start justify-between gap-4 mb-5">
 <div class="flex items-center gap-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">5</span>
 <h2 class="text-2xl font-bold">ê°Å¸âÅ½ Where this creates value</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Flag a question about this topic" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Flag a question about this topic" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
-<div class="ARCKHê-prose">
-<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHê-block="m1-3-t5-p1">Intent Architecture isnê¢â¬â¢t whiteboard theory ê¢â¬â it becomes something that generates revenue, saves time, or reduces risk. There are four concrete ways a system can create value, and the same 5-pillar logic applies to all four. Knowing which one youê¢â¬â¢re building keeps the project focused from day one.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t5-p2"><strong class="text-amber-400">Specialized assistant</strong> is a system that does one thing very well for a specific context: your storeê¢â¬â¢s customer service assistant, the legal copilot that reviews contracts according to your standards, the HR assistant that screens resumes based on your criteria. Its value is depthê¢â¬âit knows your business, not the whole world.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t5-p3"><strong class="text-amber-400">Automated process</strong> is a system that runs a chain of tasks from end to end with little intervention: receive a request ê¢â â generate a response ê¢â â validate ê¢â â record ê¢â â notify. Its value is time and consistencyê¢â¬âwhat used to take hours of manual work runs on its own, the same way every time, within the rules.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t5-p4"><strong class="text-amber-400">Digital product</strong> is a system you package and deliver to other people: an app, an internal tool that becomes external, or a service customers use. Its value is scaleê¢â¬âthe system serves many people without effort from you for each interaction. Here, validation and rules become even more critical because errors reach the end customer.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t5-p5"><strong class="text-amber-400">Decision system</strong> is a system that organizes information so you (or your team) can make better decisions: it analyzes scenarios, compares options against criteria, and flags risks. Its value is better decisions and reduced risk. It doesnê¢â¬â¢t decide for youê¢â¬âit structures the decision so itê¢â¬â¢s consistent and well-founded.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t5-p6">A <strong class="text-amber-400">same logic</strong> works for all four. In every case, you need context (what the AI knows), an objective (what success looks like), rules (constraints), memory (what persists), and validation (how to tell if it's correct). What changes is the packaging and who consumes the resultê¢â¬ânot the pillars.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t5-p7">Naming the type from the start sharpens the project. A specialized assistant prioritizes depth of context and memory; a digital product prioritizes error-proof rules and validation; an automated process prioritizes workflow and automatic validation; a decision system prioritizes objectives and comparison criteria. <strong class="text-amber-400">Knowing the type tells you where to focus your effort.</strong></p>
+<div class="ARCKHÉ-prose">
+<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHÉ-block="m1-3-t5-p1">Intent Architecture isnê¢â¬â¢t whiteboard theory ê¢â¬â it becomes something that generates revenue, saves time, or reduces risk. There are four concrete ways a system can create value, and the same 5-pillar logic applies to all four. Knowing which one youê¢â¬â¢re building keeps the project focused from day one.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t5-p2"><strong class="text-amber-400">Specialized assistant</strong> is a system that does one thing very well for a specific context: your storeê¢â¬â¢s customer service assistant, the legal copilot that reviews contracts according to your standards, the HR assistant that screens resumes based on your criteria. Its value is depthê¢â¬âit knows your business, not the whole world.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t5-p3"><strong class="text-amber-400">Automated process</strong> is a system that runs a chain of tasks from end to end with little intervention: receive a request ê¢â â generate a response ê¢â â validate ê¢â â record ê¢â â notify. Its value is time and consistencyê¢â¬âwhat used to take hours of manual work runs on its own, the same way every time, within the rules.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t5-p4"><strong class="text-amber-400">Digital product</strong> is a system you package and deliver to other people: an app, an internal tool that becomes external, or a service customers use. Its value is scaleê¢â¬âthe system serves many people without effort from you for each interaction. Here, validation and rules become even more critical because errors reach the end customer.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t5-p5"><strong class="text-amber-400">Decision system</strong> is a system that organizes information so you (or your team) can make better decisions: it analyzes scenarios, compares options against criteria, and flags risks. Its value is better decisions and reduced risk. It doesnê¢â¬â¢t decide for youê¢â¬âit structures the decision so itê¢â¬â¢s consistent and well-founded.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t5-p6">A <strong class="text-amber-400">same logic</strong> works for all four. In every case, you need context (what the AI knows), an objective (what success looks like), rules (constraints), memory (what persists), and validation (how to tell if it's correct). What changes is the packaging and who consumes the resultê¢â¬ânot the pillars.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t5-p7">Naming the type from the start sharpens the project. A specialized assistant prioritizes depth of context and memory; a digital product prioritizes error-proof rules and validation; an automated process prioritizes workflow and automatic validation; a decision system prioritizes objectives and comparison criteria. <strong class="text-amber-400">Knowing the type tells you where to focus your effort.</strong></p>
 </div>
 <!-- exemplo pronto -->
 <div class="mb-6">
@@ -720,29 +720,29 @@
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-4"><h4 class="font-semibold text-amber-400 text-sm mb-1">Decision system</h4><p class="text-xs text-neutral-400">Organizes information to support better decisionsê¢â¬âcompares options and flags risks. Value = better decisions and less risk. Prioritizes goals and criteria.</p></div>
 </div>
 <div class="flex justify-start mt-7">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done">Read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read</span>
 </button>
 </div>
 </section>
 <!-- ====================== TOPICO 6 ====================== -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-3#topico-6" id="topico-6">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-3#topico-6" id="topico-6">
 <div class="flex items-start justify-between gap-4 mb-5">
 <div class="flex items-center gap-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">6</span>
 <h2 class="text-2xl font-bold">ê°Å¸ÂÂ Final project</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Flag a question about this topic" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Flag a question about this topic" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
-<div class="ARCKHê-prose">
-<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHê-block="m1-3-t6-p1">It's time to start the engine. You'll take the 5 Pillars Canvas from day 2 and turn it into a system that actually runs: define the components, build the workflow, run it with a real case, validate it against the checklist, and write your continuous improvement plan. By the end of this topic, you won't have learned about Intent Architecture ê¢â¬â you'll have your own working system.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t6-p2"><strong class="text-amber-400">Step 1 ê¢â¬â Turn the Canvas into a System Sheet.</strong> Take the 5 pillars from day 2 and fill out the System Sheet (todayê¢â¬â¢s template): components, flow, validation criteria, and improvement plan. The Canvas was the blueprint; the Sheet is the operating system.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t6-p3"><strong class="text-amber-400">Step 2 ê¢â¬â Define the components.</strong> List what makes up the system: where the context lives, whatê¢â¬â¢s in memory, which rules are active, what the goal is, and who uses the result. Each component needs a concrete place, not a vague intention.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t6-p4"><strong class="text-amber-400">Step 3 ê¢â¬â Build the flow.</strong> Write the sequence of steps in numbered boxes: from input (the request/case) to validated output. Mark where memory is consulted, where there is autonomy (agent), and where validation happens.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t6-p5"><strong class="text-amber-400">Step 4 ê¢â¬â Run it with a real case.</strong> Choose a real case from your day and run the system end to end. Write down what came out. A real case, not an ideal one ê¢â¬â thatê¢â¬â¢s the honest test.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t6-p6"><strong class="text-amber-400">Step 5 ê¢â¬â Validate against the checklist.</strong> Check the result against the validation criteria item by item. Mark each one as passed or failed. Taste doesnê¢â¬â¢t count; criteria do.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-3-t6-p7"><strong class="text-amber-400">Step 6 ê¢â¬â Write the continuous improvement plan.</strong> Record the gaps you found, the cause of each, the adjustment, and the review cadence (e.g., review the log every Friday). This plan is what keeps the system alive. With the Worksheet filled out, the case run, validation done, and the plan written down, youê¢â¬â¢ve completed the setup: you have an Intention Architecture system thatê¢â¬â¢s built, run, and equipped with an improvement loop.</p>
+<div class="ARCKHÉ-prose">
+<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHÉ-block="m1-3-t6-p1">It's time to start the engine. You'll take the 5 Pillars Canvas from day 2 and turn it into a system that actually runs: define the components, build the workflow, run it with a real case, validate it against the checklist, and write your continuous improvement plan. By the end of this topic, you won't have learned about Intent Architecture ê¢â¬â you'll have your own working system.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t6-p2"><strong class="text-amber-400">Step 1 ê¢â¬â Turn the Canvas into a System Sheet.</strong> Take the 5 pillars from day 2 and fill out the System Sheet (todayê¢â¬â¢s template): components, flow, validation criteria, and improvement plan. The Canvas was the blueprint; the Sheet is the operating system.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t6-p3"><strong class="text-amber-400">Step 2 ê¢â¬â Define the components.</strong> List what makes up the system: where the context lives, whatê¢â¬â¢s in memory, which rules are active, what the goal is, and who uses the result. Each component needs a concrete place, not a vague intention.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t6-p4"><strong class="text-amber-400">Step 3 ê¢â¬â Build the flow.</strong> Write the sequence of steps in numbered boxes: from input (the request/case) to validated output. Mark where memory is consulted, where there is autonomy (agent), and where validation happens.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t6-p5"><strong class="text-amber-400">Step 4 ê¢â¬â Run it with a real case.</strong> Choose a real case from your day and run the system end to end. Write down what came out. A real case, not an ideal one ê¢â¬â thatê¢â¬â¢s the honest test.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t6-p6"><strong class="text-amber-400">Step 5 ê¢â¬â Validate against the checklist.</strong> Check the result against the validation criteria item by item. Mark each one as passed or failed. Taste doesnê¢â¬â¢t count; criteria do.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t6-p7"><strong class="text-amber-400">Step 6 ê¢â¬â Write the continuous improvement plan.</strong> Record the gaps you found, the cause of each, the adjustment, and the review cadence (e.g., review the log every Friday). This plan is what keeps the system alive. With the Worksheet filled out, the case run, validation done, and the plan written down, youê¢â¬â¢ve completed the setup: you have an Intention Architecture system thatê¢â¬â¢s built, run, and equipped with an improvement loop.</p>
 </div>
 <!-- TIMELINE dos 6 passos -->
 <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wide mb-4">The 6 steps to start the engine</h3>
@@ -840,9 +840,9 @@
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-4"><h4 class="font-semibold text-amber-400 text-sm mb-1">An improvement plan keeps it alive</h4><p class="text-xs text-neutral-400">Gaps, causes, adjustments, and review cadence in writing. Without the plan, the system freezes at v1; with it, it improves every week.</p></div>
 </div>
 <div class="flex justify-start mt-7">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done">Read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read</span>
 </button>
 </div>
 </section>
@@ -850,7 +850,7 @@
 <!-- ====================== EXERCICIOS ====================== -->
 <section class="mb-14">
 <h2 class="text-2xl font-bold mb-2">ê°Å¸âºÂ ê¯Â¸Â Practical Exercises</h2>
-<p class="text-neutral-400 mb-6 ARCKHê-prose">Use your real case. The answer key is an example, not the only correct answer.</p>
+<p class="text-neutral-400 mb-6 ARCKHÉ-prose">Use your real case. The answer key is an example, not the only correct answer.</p>
 <div class="bg-dark-800 border border-dark-600 rounded-xl p-6 mb-5">
 <h3 class="text-lg font-semibold mb-2">Exercise 1 ê¢â¬â Loose prompt becomes a system</h3>
 <p class="text-sm text-neutral-400 mb-3"><strong class="text-amber-400">Objective:</strong> Turn an improvised request into a system with all 5 pillars connected.</p>
@@ -1000,7 +1000,7 @@ STATUS: assembled, run, validated, with a loop in place. Assembly complete ê¢�
 <section class="mb-14">
 <div class="bg-gradient-to-br from-amber-900/20 to-dark-800 rounded-xl border border-amber-500/30 p-6 sm:p-8">
 <h2 class="text-2xl font-bold mb-2 flex items-center"><span class="mr-2">ê°Å¸Â§Â©</span>System Brief + Validation Checklist</h2>
-<p class="text-neutral-300 mb-6 ARCKHê-prose">From Canvas to operating system. Translate the 5 pillars from day 2 into components with a concrete place, build the run-validate-adjust-improve workflow, and set the validation criteria as a checklist. Fill one out for each real case; the completed and validated Worksheet is your course completion deliverable.</p>
+<p class="text-neutral-300 mb-6 ARCKHÉ-prose">From Canvas to operating system. Translate the 5 pillars from day 2 into components with a concrete place, build the run-validate-adjust-improve workflow, and set the validation criteria as a checklist. Fill one out for each real case; the completed and validated Worksheet is your course completion deliverable.</p>
 <div class="space-y-3">
 <div class="bg-dark-800/60 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">System name</div><div class="text-neutral-300 text-sm">Example: Marcenaria Cedro customer service assistant</div></div>
 <div class="bg-dark-800/60 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">Type (specialized assistant / automated process / digital product / decision system)</div><div class="text-neutral-300 text-sm">Example: Specialized assistant</div></div>
@@ -1019,15 +1019,15 @@ STATUS: assembled, run, validated, with a loop in place. Assembly complete ê¢�
 </section>
 <!-- ====================== CHECAGEM ====================== -->
 <section class="mb-14">
-<div class="ARCKHê-check bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHê-check="modulo-1-3#q1">
+<div class="ARCKHÉ-check bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-1-3#q1">
 <p class="font-medium mb-4">In the operating cycle, what distinguishes fixing the cause from correcting the symptom?</p>
-<div class="ARCKHê-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2.5 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="0" type="button">Fixing the cause means manually rewriting the output every time the error appears</button>
-<button class="block w-full text-left px-4 py-2.5 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="1" type="button">Fixing the cause means changing the pillar (rule, context, memory) that let the error through, so it doesnê¢â¬â¢t happen again</button>
-<button class="block w-full text-left px-4 py-2.5 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="2" type="button">Fixing the symptom is always more efficient because it solves the problem right away</button>
-<button class="block w-full text-left px-4 py-2.5 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="3" type="button">Fixing the cause only applies to systems with autonomous agents</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2.5 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">Fixing the cause means manually rewriting the output every time the error appears</button>
+<button class="block w-full text-left px-4 py-2.5 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">Fixing the cause means changing the pillar (rule, context, memory) that let the error through, so it doesnê¢â¬â¢t happen again</button>
+<button class="block w-full text-left px-4 py-2.5 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">Fixing the symptom is always more efficient because it solves the problem right away</button>
+<button class="block w-full text-left px-4 py-2.5 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="3" type="button">Fixing the cause only applies to systems with autonomous agents</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-ARCKHê-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 </section>
 <!-- ====================== FACILITADOR ====================== -->
@@ -1079,7 +1079,7 @@ STATUS: assembled, run, validated, with a loop in place. Assembly complete ê¢�
 </main>
 <footer class="border-t border-dark-600 py-8 mt-8">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>Intent Architecture ê¢â¬â an immersion <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHê AI" rel="noopener" target="_blank">ARCKHê AI</a> êÂ· 2026</p>
+<p>Intent Architecture ê¢â¬â an immersion <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a> êÂ· 2026</p>
 </div>
 </footer>
 <!-- SCRIPTS: nucleo v1 -->
@@ -1098,15 +1098,15 @@ STATUS: assembled, run, validated, with a loop in place. Assembly complete ê¢�
     function closeModal(){ document.querySelectorAll('.modal').forEach(m=>m.classList.add('hidden')); document.body.style.overflow='auto'; }
     document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
 
-    // Toggle sol/lua ê¢â â integra com ARCKHê.prefs (consistente entre paginas), com fallback v1.
+    // Toggle sol/lua ê¢â â integra com ARCKHÉ.prefs (consistente entre paginas), com fallback v1.
     (function () {
       var btn = document.getElementById('theme-toggle');
       if (!btn) return;
       btn.addEventListener('click', function () {
-        if (window.ARCKHê && ARCKHê.setPref && ARCKHê.getPrefs) {
-          var cur = ARCKHê.getPrefs().theme;
-          var next = (cur === 'claro' || cur === 'sepia') ? 'ARCKHê-dark' : 'claro';
-          ARCKHê.setPref('theme', next);
+        if (window.ARCKHÉ && ARCKHÉ.setPref && ARCKHÉ.getPrefs) {
+          var cur = ARCKHÉ.getPrefs().theme;
+          var next = (cur === 'claro' || cur === 'sepia') ? 'ARCKHÉ-dark' : 'claro';
+          ARCKHÉ.setPref('theme', next);
         } else {
           var html = document.documentElement;
           html.classList.toggle('dark');
@@ -1120,8 +1120,8 @@ STATUS: assembled, run, validated, with a loop in place. Assembly complete ê¢�
 <!-- Camada de aprendizagem v2 -->
 <script src="../assets/learn.js"></script>
 <script>
-    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') { window.ARCKHê.init(); }
-    if (window.ARCKHê && ARCKHê.registerCheck) ARCKHê.registerCheck('modulo-1-3#q1', {
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
+    if (window.ARCKHÉ && ARCKHÉ.registerCheck) ARCKHÉ.registerCheck('modulo-1-3#q1', {
       answer: 1,
       explain: {
         0: 'Errado ê¢â¬â reescrever a saêÂ­da na mêÂ£o êÂ© justamente corrigir o sintoma; o erro estrutural permanece e volta na prêÂ³xima execuêÂ§êÂ£o.',

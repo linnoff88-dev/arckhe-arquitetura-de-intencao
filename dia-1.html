@@ -5,29 +5,29 @@
 <link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="arquitetura-intencao" name="ARCKHê-course"/>
-<title>Dia 1 ê¢â¬â A PirêÂ¢mide: por que o prompt nêÂ£o basta | Arquitetura de IntenêÂ§êÂ£o êÂ· ARCKHê AI</title>
+<meta content="arquitetura-intencao" name="ARCKHÉ-course"/>
+<title>Dia 1 ê¢â¬â A PirêÂ¢mide: por que o prompt nêÂ£o basta | Arquitetura de IntenêÂ§êÂ£o êÂ· ARCKHÉ AI</title>
 <!-- 1) ANTI-FOUC: bloqueante, ANTES do Tailwind. Aplica .dark + data-theme + prefs de leitura antes do 1o paint. Default dark/amber no erro. -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'amber' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'amber' };
       function clone(o){var r={};for(var x in o)r[x]=o[x];return r;}
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHê.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHê-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark'; }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'ARCKHê-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
@@ -35,7 +35,7 @@
       html.setAttribute('data-accent', p.accent || 'amber');
       html.setAttribute('data-line-width', String(p.lineWidth || 68));
       var s = html.style; var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -59,7 +59,7 @@
 <link href="assets/learn.css" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <!-- Manifesto do curso (OBRIGATORIO, identico em TODA pagina) -->
-<script data-ARCKHê-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
   {
     "course": "arquitetura-intencao",
     "tracks": [
@@ -78,7 +78,7 @@
     .topic-explanation { display: none; }
     .topic-explanation.active { display: block; }
     html { scroll-behavior: smooth; }
-    [id^="topico-"], [data-ARCKHê-topic], main [id] { scroll-margin-top: 84px; }
+    [id^="topico-"], [data-ARCKHÉ-topic], main [id] { scroll-margin-top: 84px; }
 
     /* Light mode ê¢â¬â Parte 1: base */
     html:not(.dark) body { background-color: #f8fafc; }
@@ -131,9 +131,9 @@
       .wf-a:nth-child(4){animation-delay:.75s}
     }
   </style>
-<link href="https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao/ hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao/" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="./dia-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">PT</a><a href="en/dia-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">EN</a><a href="es/dia-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">ES</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="./dia-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">PT</a><a href="en/dia-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">EN</a><a href="es/dia-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">ES</a></div>
 <a class="skip" href="#conteudo">Pular para o conteêÂºdo</a>
 <!-- NAVIGATION (identico em todas as paginas) -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
@@ -145,7 +145,7 @@
 <span class="font-bold text-lg hidden sm:inline">Arquitetura de IntenêÂ§êÂ£o</span>
 </a>
 <span class="text-neutral-600 hidden sm:inline">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHê AI" rel="noopener" target="_blank">ARCKHê AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-2.5 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="index.html">InêÂ­cio</a>
@@ -153,11 +153,11 @@
 <a class="px-2.5 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="dia-2.html"><span class="sm:hidden">D2</span><span class="hidden sm:inline">Dia 2</span></a>
 <a class="px-2.5 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="dia-3.html"><span class="sm:hidden">D3</span><span class="hidden sm:inline">Dia 3</span></a>
 <a class="px-2.5 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="dia-4.html"><span class="sm:hidden">D4</span><span class="hidden sm:inline">Dia 4</span></a>
-<button class="ml-1 inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHê-journey-open="" title="Minha jornada" type="button">
+<button class="ml-1 inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHÉ-journey-open="" title="Minha jornada" type="button">
 <span aria-hidden="true">ê¢âÂ·</span><span class="hidden sm:inline">Jornada</span>
-<span aria-hidden="true" class="ARCKHê-journey-badge hidden" data-count="0" data-ARCKHê-journey-badge=""></span>
+<span aria-hidden="true" class="ARCKHÉ-journey-badge hidden" data-count="0" data-ARCKHÉ-journey-badge=""></span>
 </button>
-<button aria-expanded="false" class="ARCKHê-appearance-trigger inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHê-appearance-toggle="[data-ARCKHê-appearance]" title="AparêÂªncia e leitura" type="button">
+<button aria-expanded="false" class="ARCKHÉ-appearance-trigger inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHÉ-appearance-toggle="[data-ARCKHÉ-appearance]" title="AparêÂªncia e leitura" type="button">
 <span aria-hidden="true">ê¢ââ</span><span class="hidden sm:inline">AparêÂªncia</span>
 </button>
 <button aria-label="Alternar claro/escuro" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors" id="theme-toggle" title="Alternar claro/escuro">
@@ -168,40 +168,40 @@
 </div>
 </div>
 <!-- Painel de aparencia (escondido por padrao; data-open via JS) -->
-<div aria-label="AparêÂªncia e leitura" class="ARCKHê-appearance-pop" data-ARCKHê-appearance="" role="dialog">
-<div class="ARCKHê-segment"><span class="ARCKHê-segment-label">Tema</span>
-<button data-ARCKHê-set-theme="ARCKHê-dark">Escuro</button>
-<button data-ARCKHê-set-theme="claro">Claro</button>
-<button data-ARCKHê-set-theme="sepia">SêÂ©pia</button>
-<button data-ARCKHê-set-theme="foco">Foco</button>
-<button data-ARCKHê-set-theme="contraste">Alto contraste</button>
+<div aria-label="AparêÂªncia e leitura" class="ARCKHÉ-appearance-pop" data-ARCKHÉ-appearance="" role="dialog">
+<div class="ARCKHÉ-segment"><span class="ARCKHÉ-segment-label">Tema</span>
+<button data-ARCKHÉ-set-theme="ARCKHÉ-dark">Escuro</button>
+<button data-ARCKHÉ-set-theme="claro">Claro</button>
+<button data-ARCKHÉ-set-theme="sepia">SêÂ©pia</button>
+<button data-ARCKHÉ-set-theme="foco">Foco</button>
+<button data-ARCKHÉ-set-theme="contraste">Alto contraste</button>
 </div>
-<div class="ARCKHê-segment"><span class="ARCKHê-segment-label">Fonte</span>
-<button data-ARCKHê-set-font="inter">Inter</button>
-<button data-ARCKHê-set-font="system">Sistema</button>
-<button data-ARCKHê-set-font="leitura">Leitura</button>
+<div class="ARCKHÉ-segment"><span class="ARCKHÉ-segment-label">Fonte</span>
+<button data-ARCKHÉ-set-font="inter">Inter</button>
+<button data-ARCKHÉ-set-font="system">Sistema</button>
+<button data-ARCKHÉ-set-font="leitura">Leitura</button>
 </div>
-<div class="ARCKHê-segment"><span class="ARCKHê-segment-label">Tamanho</span>
-<button data-ARCKHê-set-fontscale="100">A</button>
-<button data-ARCKHê-set-fontscale="112">A+</button>
-<button data-ARCKHê-set-fontscale="125">A++</button>
+<div class="ARCKHÉ-segment"><span class="ARCKHÉ-segment-label">Tamanho</span>
+<button data-ARCKHÉ-set-fontscale="100">A</button>
+<button data-ARCKHÉ-set-fontscale="112">A+</button>
+<button data-ARCKHÉ-set-fontscale="125">A++</button>
 </div>
-<div class="ARCKHê-segment"><span class="ARCKHê-segment-label">Largura</span>
-<button data-ARCKHê-set-linewidth="60">Estreito</button>
-<button data-ARCKHê-set-linewidth="68">MêÂ©dio</button>
-<button data-ARCKHê-set-linewidth="75">Largo</button>
+<div class="ARCKHÉ-segment"><span class="ARCKHÉ-segment-label">Largura</span>
+<button data-ARCKHÉ-set-linewidth="60">Estreito</button>
+<button data-ARCKHÉ-set-linewidth="68">MêÂ©dio</button>
+<button data-ARCKHÉ-set-linewidth="75">Largo</button>
 </div>
-<div class="ARCKHê-segment"><span class="ARCKHê-segment-label">Entrelinha</span>
-<button data-ARCKHê-set-leading="1.45">Compacto</button>
-<button data-ARCKHê-set-leading="1.7">ConfortêÂ¡vel</button>
+<div class="ARCKHÉ-segment"><span class="ARCKHÉ-segment-label">Entrelinha</span>
+<button data-ARCKHÉ-set-leading="1.45">Compacto</button>
+<button data-ARCKHÉ-set-leading="1.7">ConfortêÂ¡vel</button>
 </div>
-<div aria-label="Cor de acento" class="ARCKHê-accent-grid">
-<button data-ARCKHê-set-accent="emerald" title="Esmeralda"></button>
-<button data-ARCKHê-set-accent="blue" title="Azul"></button>
-<button data-ARCKHê-set-accent="purple" title="Roxo"></button>
-<button data-ARCKHê-set-accent="amber" title="êâmbar"></button>
-<button data-ARCKHê-set-accent="teal" title="Teal"></button>
-<button data-ARCKHê-set-accent="rose" title="Rosa"></button>
+<div aria-label="Cor de acento" class="ARCKHÉ-accent-grid">
+<button data-ARCKHÉ-set-accent="emerald" title="Esmeralda"></button>
+<button data-ARCKHÉ-set-accent="blue" title="Azul"></button>
+<button data-ARCKHÉ-set-accent="purple" title="Roxo"></button>
+<button data-ARCKHÉ-set-accent="amber" title="êâmbar"></button>
+<button data-ARCKHÉ-set-accent="teal" title="Teal"></button>
+<button data-ARCKHÉ-set-accent="rose" title="Rosa"></button>
 </div>
 </div>
 </nav>
@@ -213,7 +213,7 @@
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
 <span class="inline-block px-3 py-1 bg-amber-500/20 text-amber-400 text-xs font-semibold rounded-full mb-4">DIA 1</span>
 <h1 class="text-3xl sm:text-4xl font-bold mb-3">ê°Å¸âÂº A PirêÂ¢mide: por que o prompt nêÂ£o basta</h1>
-<p class="text-lg text-neutral-400 max-w-3xl ARCKHê-prose">Aprenda a VER em que camada vocêÂª opera hoje e a DIAGNOSTICAR por que seus resultados com IA sêÂ£o instêÂ¡veis.</p>
+<p class="text-lg text-neutral-400 max-w-3xl ARCKHÉ-prose">Aprenda a VER em que camada vocêÂª opera hoje e a DIAGNOSTICAR por que seus resultados com IA sêÂ£o instêÂ¡veis.</p>
 <!-- objetivos de aprendizagem -->
 <div class="mt-6 grid sm:grid-cols-2 gap-2 max-w-3xl">
 <div class="flex items-start gap-2 text-sm text-neutral-300"><span class="text-amber-400 mt-0.5">ê¢Åâ</span><span>Entender por que prompt solto depende de sorte e por que isso tem um teto inevitêÂ¡vel</span></div>
@@ -235,44 +235,44 @@
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
 <div class="lg:grid lg:grid-cols-[220px_1fr] lg:gap-10">
 <!-- ASIDE TOC -->
-<nav aria-label="êÂndice do dia" class="hidden lg:block sticky top-24 self-start text-sm" data-ARCKHê-toc="">
-<p class="text-neutral-400 mb-2">SeêÂ§êÂ£o <span data-ARCKHê-section-counter=""></span></p>
+<nav aria-label="êÂndice do dia" class="hidden lg:block sticky top-24 self-start text-sm" data-ARCKHÉ-toc="">
+<p class="text-neutral-400 mb-2">SeêÂ§êÂ£o <span data-ARCKHÉ-section-counter=""></span></p>
 <ol class="space-y-1">
-<li><a class="ARCKHê-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-1">1. O teto do pedir melhor</a></li>
-<li><a class="ARCKHê-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-2">2. A escada da IA</a></li>
-<li><a class="ARCKHê-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-3">3. O que muda em cada degrau</a></li>
-<li><a class="ARCKHê-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-4">4. Improvisar êâ Projetar</a></li>
-<li><a class="ARCKHê-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-5">5. Os 4 colapsos do uso raso</a></li>
-<li><a class="ARCKHê-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-6">6. Onde vocêÂª estêÂ¡?</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-1">1. O teto do pedir melhor</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-2">2. A escada da IA</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-3">3. O que muda em cada degrau</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-4">4. Improvisar êâ Projetar</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-5">5. Os 4 colapsos do uso raso</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-6">6. Onde vocêÂª estêÂ¡?</a></li>
 </ol>
 </nav>
 <!-- COLUNA DE CONTEUDO -->
 <div>
 <!-- MEDIDOR DO MODULO -->
-<div aria-label="Progresso do dia" aria-valuemax="100" aria-valuemin="0" class="mb-10" data-ARCKHê-meter="modulo:1-1" role="progressbar">
+<div aria-label="Progresso do dia" aria-valuemax="100" aria-valuemin="0" class="mb-10" data-ARCKHÉ-meter="modulo:1-1" role="progressbar">
 <div class="flex justify-between text-sm mb-1.5">
-<span class="ARCKHê-meter-label" data-ARCKHê-meter-frac="">0 de 6</span>
-<span class="text-amber-400 font-semibold" data-ARCKHê-meter-pct="">0%</span>
+<span class="ARCKHÉ-meter-label" data-ARCKHÉ-meter-frac="">0 de 6</span>
+<span class="text-amber-400 font-semibold" data-ARCKHÉ-meter-pct="">0%</span>
 </div>
-<div class="ARCKHê-bar"><div class="ARCKHê-bar__fill" data-ARCKHê-meter-fill=""></div></div>
+<div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
 </div>
-<article data-ARCKHê-module="1-1" data-ARCKHê-track="1">
+<article data-ARCKHÉ-module="1-1" data-ARCKHÉ-track="1">
 <!-- ============ TOPICO 1 ============ -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-1#topico-1" id="topico-1">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-1#topico-1" id="topico-1">
 <div class="flex items-start justify-between gap-4 mb-5">
 <div class="flex items-center gap-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">1</span>
 <h2 class="text-2xl font-bold">ê°Å¸ÂªÅ "Prompt nêÂ£o basta": o teto do pedir melhor</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tenho dêÂºvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tenho dêÂºvida</span></button>
 </div>
-<div class="ARCKHê-prose">
-<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHê-block="m1-1-t1-p1">Imagine que toda vez que vocêÂª quer um cafêÂ©, precisa explicar do zero para o barista o que êÂ© cafêÂ©, como vocêÂª gosta, qual xêÂ­cara usar e que nêÂ£o pode estar frio. Funciona ê¢â¬â êÂ s vezes. Mas o resultado depende do humor do barista, de quanto vocêÂª lembrou de explicar e de pura sorte. êâ° exatamente assim que o prompt solto funciona: cada pedido recomeêÂ§a do zero, sem memêÂ³ria, sem regra, sem critêÂ©rio de acerto. Antes de aprender teoria, fixe este modelo mental: prompt êÂ© um pedido isolado; arquitetura êÂ© o sistema que torna o pedido confiêÂ¡vel.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t1-p2"><strong class="text-amber-400">Prompt nêÂ£o basta.</strong> Essa êÂ© a primeira frase-marca deste curso e vocêÂª vai ouvi-la de novo. Um prompt êÂ© uma instruêÂ§êÂ£o êÂºnica, escrita no calor do momento, que a IA interpreta sem nenhuma estrutura por trêÂ¡s. Quando funciona, parece mêÂ¡gica. Quando falha, vocêÂª nêÂ£o sabe por quêÂª ê¢â¬â e tenta de novo, mudando palavras, na esperanêÂ§a de acertar.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t1-p3">Esse êÂ© o <strong class="text-amber-400">teto do "pedir melhor"</strong>: vocêÂª estêÂ¡ otimizando a sorte. IntenêÂ§êÂ£o vaga gera resultado frêÂ¡gil. Se vocêÂª pede "escreva um e-mail bom para meu cliente", a IA nêÂ£o sabe quem êÂ© o cliente, qual o tom da sua marca, o que jêÂ¡ foi conversado nem o que vocêÂª considera "bom". Ela improvisa ê¢â¬â e improviso êÂ© instêÂ¡vel por natureza.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t1-p4"><strong class="text-amber-400">Contexto pobre</strong> obriga a IA a preencher lacunas sozinha. E ela preenche com a mêÂ©dia da internet, nêÂ£o com a sua realidade. Por isso o mesmo prompt entrega êÂ³timo numa hora e medêÂ­ocre na outra: o que mudou foi a interpretaêÂ§êÂ£o, nêÂ£o o seu pedido.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t1-p5">O problema nêÂ£o êÂ© que prompts sejam ruins. Prompts sêÂ£o êÂ³timos ê¢â¬â para tarefas pontuais, exploratêÂ³rias, descartêÂ¡veis. O problema êÂ© depender deles para algo que precisa ser <strong class="text-amber-400">confiêÂ¡vel, repetêÂ­vel e alinhado</strong>. Tentativa-e-erro nêÂ£o escala. VocêÂª nêÂ£o consegue treinar uma equipe, rodar um processo nem confiar num resultado que muda toda vez.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t1-p6">A virada comeêÂ§a quando vocêÂª para de perguntar "que palavras mêÂ¡gicas eu uso?" e comeêÂ§a a perguntar "que informaêÂ§êÂ£o, regra e critêÂ©rio a IA precisa ter para acertar sempre?". Essa êÂ© a diferenêÂ§a entre apertar um botêÂ£o e construir uma mêÂ¡quina.</p>
+<div class="ARCKHÉ-prose">
+<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHÉ-block="m1-1-t1-p1">Imagine que toda vez que vocêÂª quer um cafêÂ©, precisa explicar do zero para o barista o que êÂ© cafêÂ©, como vocêÂª gosta, qual xêÂ­cara usar e que nêÂ£o pode estar frio. Funciona ê¢â¬â êÂ s vezes. Mas o resultado depende do humor do barista, de quanto vocêÂª lembrou de explicar e de pura sorte. êâ° exatamente assim que o prompt solto funciona: cada pedido recomeêÂ§a do zero, sem memêÂ³ria, sem regra, sem critêÂ©rio de acerto. Antes de aprender teoria, fixe este modelo mental: prompt êÂ© um pedido isolado; arquitetura êÂ© o sistema que torna o pedido confiêÂ¡vel.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t1-p2"><strong class="text-amber-400">Prompt nêÂ£o basta.</strong> Essa êÂ© a primeira frase-marca deste curso e vocêÂª vai ouvi-la de novo. Um prompt êÂ© uma instruêÂ§êÂ£o êÂºnica, escrita no calor do momento, que a IA interpreta sem nenhuma estrutura por trêÂ¡s. Quando funciona, parece mêÂ¡gica. Quando falha, vocêÂª nêÂ£o sabe por quêÂª ê¢â¬â e tenta de novo, mudando palavras, na esperanêÂ§a de acertar.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t1-p3">Esse êÂ© o <strong class="text-amber-400">teto do "pedir melhor"</strong>: vocêÂª estêÂ¡ otimizando a sorte. IntenêÂ§êÂ£o vaga gera resultado frêÂ¡gil. Se vocêÂª pede "escreva um e-mail bom para meu cliente", a IA nêÂ£o sabe quem êÂ© o cliente, qual o tom da sua marca, o que jêÂ¡ foi conversado nem o que vocêÂª considera "bom". Ela improvisa ê¢â¬â e improviso êÂ© instêÂ¡vel por natureza.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t1-p4"><strong class="text-amber-400">Contexto pobre</strong> obriga a IA a preencher lacunas sozinha. E ela preenche com a mêÂ©dia da internet, nêÂ£o com a sua realidade. Por isso o mesmo prompt entrega êÂ³timo numa hora e medêÂ­ocre na outra: o que mudou foi a interpretaêÂ§êÂ£o, nêÂ£o o seu pedido.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t1-p5">O problema nêÂ£o êÂ© que prompts sejam ruins. Prompts sêÂ£o êÂ³timos ê¢â¬â para tarefas pontuais, exploratêÂ³rias, descartêÂ¡veis. O problema êÂ© depender deles para algo que precisa ser <strong class="text-amber-400">confiêÂ¡vel, repetêÂ­vel e alinhado</strong>. Tentativa-e-erro nêÂ£o escala. VocêÂª nêÂ£o consegue treinar uma equipe, rodar um processo nem confiar num resultado que muda toda vez.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t1-p6">A virada comeêÂ§a quando vocêÂª para de perguntar "que palavras mêÂ¡gicas eu uso?" e comeêÂ§a a perguntar "que informaêÂ§êÂ£o, regra e critêÂ©rio a IA precisa ter para acertar sempre?". Essa êÂ© a diferenêÂ§a entre apertar um botêÂ£o e construir uma mêÂ¡quina.</p>
 </div>
 <!-- exemplo pronto -->
 <p class="text-sm text-neutral-400 italic mb-3 mt-6">Pequeno negêÂ³cio precisa cobrar um cliente atrasado sem perder o relacionamento.</p>
@@ -323,29 +323,29 @@
 </div>
 <!-- marcar como lido -->
 <div class="flex justify-start mt-7">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Marcar como lido</span><span class="ARCKHê-label-done">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </div>
 </section>
 <!-- ============ TOPICO 2 ============ -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-1#topico-2" id="topico-2">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-1#topico-2" id="topico-2">
 <div class="flex items-start justify-between gap-4 mb-5">
 <div class="flex items-center gap-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">2</span>
 <h2 class="text-2xl font-bold">ê°Å¸âÅ  A escada da IA: 4 degraus</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tenho dêÂºvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tenho dêÂºvida</span></button>
 </div>
-<div class="ARCKHê-prose">
-<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHê-block="m1-1-t2-p1">Pense numa escada de quatro degraus. No degrau de baixo, vocêÂª faz tudo com as prêÂ³prias mêÂ£os. A cada degrau que sobe, vocêÂª entrega mais execuêÂ§êÂ£o para a mêÂ¡quina e fica com mais direêÂ§êÂ£o. No topo, vocêÂª nêÂ£o opera nada ê¢â¬â vocêÂª projeta o sistema que faz a mêÂ¡quina operar bem sozinha. Essa escada nêÂ£o êÂ© sobre saber programar. êâ° sobre o quanto vocêÂª delega e o quanto vocêÂª estrutura. Guarde a imagem: quanto mais alto, menos vocêÂª executa e mais vocêÂª arquiteta.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t2-p2">A escada da IA tem quatro degraus. Cada um descreve uma forma diferente de trabalhar com inteligêÂªncia artificial ê¢â¬â e um papel diferente para vocêÂª.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t2-p3"><strong class="text-amber-400">Degrau 1 ê¢â¬â Coding.</strong> O humano escreve cada linha e controla toda a lêÂ³gica. êâ° o trabalho manual: vocêÂª decide cada passo, digita cada instruêÂ§êÂ£o, carrega a responsabilidade inteira pelo resultado. Exemplo concreto: um analista montando uma planilha fêÂ³rmula por fêÂ³rmula, ou um programador escrevendo cêÂ³digo êÂ  mêÂ£o, linha por linha. Controle total, esforêÂ§o total.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t2-p4"><strong class="text-amber-400">Degrau 2 ê¢â¬â Vibe Coding.</strong> O humano descreve a intenêÂ§êÂ£o em linguagem natural e a IA gera a primeira soluêÂ§êÂ£o. VocêÂª sai do "como fazer" e vai para o "o que eu quero". Exemplo: "crie uma pêÂ¡gina de captura com formulêÂ¡rio de nome e e-mail" ê¢â¬â e a IA entrega um rascunho funcional. VocêÂª descreveu a vibe; a mêÂ¡quina materializou. êâ° rêÂ¡pido, mas ainda êÂ© um pedido êÂºnico: o que sai depende de quêÂ£o bem vocêÂª descreveu.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t2-p5"><strong class="text-amber-400">Degrau 3 ê¢â¬â Engenharia AgêÂªntica.</strong> A IA executa em ciclos: escreve, testa, identifica erros, corrige e entrega. O humano deixa de operar cada etapa e passa a DIRIGIR. Exemplo: vocêÂª define a tarefa ê¢â¬â "crie esse relatêÂ³rio, valide os nêÂºmeros contra a base e corrija o que estiver inconsistente" ê¢â¬â e o agente roda o ciclo sozinho, voltando atrêÂ¡s quando erra. VocêÂª nêÂ£o digita cada passo; vocêÂª dêÂ¡ o objetivo e supervisiona o resultado.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t2-p6"><strong class="text-amber-400">Degrau 4 ê¢â¬â Arquitetura de IntenêÂ§êÂ£o.</strong> Aqui o foco sai do agente e vai para O SISTEMA QUE ORIENTA O AGENTE. VocêÂª nêÂ£o estêÂ¡ mais mandando uma tarefa nem dirigindo um ciclo: vocêÂª estêÂ¡ montando o contexto, as regras, a memêÂ³ria, os objetivos e a validaêÂ§êÂ£o que fazem qualquer agente entregar resultado confiêÂ¡vel, repetêÂ­vel e alinhado ê¢â¬â toda vez. Exemplo: em vez de pedir um e-mail de atendimento, vocêÂª define o sistema do assistente de atendimento (o que ele sabe, o que pode e nêÂ£o pode fazer, o que êÂ© sucesso, como validar) ê¢â¬â e ele responde centenas de clientes no padrêÂ£o certo.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t2-p7">Repare no movimento: a cada degrau, a mêÂ¡quina executa mais e vocêÂª estrutura mais. NêÂ£o êÂ© abandonar o controle ê¢â¬â êÂ© trocar controle de execuêÂ§êÂ£o por controle de direêÂ§êÂ£o. E o degrau 4 nêÂ£o êÂ© "IA avanêÂ§ada": êÂ© uma forma de pensar que vocêÂª pode aplicar mesmo sem escrever uma linha de cêÂ³digo.</p>
+<div class="ARCKHÉ-prose">
+<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHÉ-block="m1-1-t2-p1">Pense numa escada de quatro degraus. No degrau de baixo, vocêÂª faz tudo com as prêÂ³prias mêÂ£os. A cada degrau que sobe, vocêÂª entrega mais execuêÂ§êÂ£o para a mêÂ¡quina e fica com mais direêÂ§êÂ£o. No topo, vocêÂª nêÂ£o opera nada ê¢â¬â vocêÂª projeta o sistema que faz a mêÂ¡quina operar bem sozinha. Essa escada nêÂ£o êÂ© sobre saber programar. êâ° sobre o quanto vocêÂª delega e o quanto vocêÂª estrutura. Guarde a imagem: quanto mais alto, menos vocêÂª executa e mais vocêÂª arquiteta.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t2-p2">A escada da IA tem quatro degraus. Cada um descreve uma forma diferente de trabalhar com inteligêÂªncia artificial ê¢â¬â e um papel diferente para vocêÂª.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t2-p3"><strong class="text-amber-400">Degrau 1 ê¢â¬â Coding.</strong> O humano escreve cada linha e controla toda a lêÂ³gica. êâ° o trabalho manual: vocêÂª decide cada passo, digita cada instruêÂ§êÂ£o, carrega a responsabilidade inteira pelo resultado. Exemplo concreto: um analista montando uma planilha fêÂ³rmula por fêÂ³rmula, ou um programador escrevendo cêÂ³digo êÂ  mêÂ£o, linha por linha. Controle total, esforêÂ§o total.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t2-p4"><strong class="text-amber-400">Degrau 2 ê¢â¬â Vibe Coding.</strong> O humano descreve a intenêÂ§êÂ£o em linguagem natural e a IA gera a primeira soluêÂ§êÂ£o. VocêÂª sai do "como fazer" e vai para o "o que eu quero". Exemplo: "crie uma pêÂ¡gina de captura com formulêÂ¡rio de nome e e-mail" ê¢â¬â e a IA entrega um rascunho funcional. VocêÂª descreveu a vibe; a mêÂ¡quina materializou. êâ° rêÂ¡pido, mas ainda êÂ© um pedido êÂºnico: o que sai depende de quêÂ£o bem vocêÂª descreveu.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t2-p5"><strong class="text-amber-400">Degrau 3 ê¢â¬â Engenharia AgêÂªntica.</strong> A IA executa em ciclos: escreve, testa, identifica erros, corrige e entrega. O humano deixa de operar cada etapa e passa a DIRIGIR. Exemplo: vocêÂª define a tarefa ê¢â¬â "crie esse relatêÂ³rio, valide os nêÂºmeros contra a base e corrija o que estiver inconsistente" ê¢â¬â e o agente roda o ciclo sozinho, voltando atrêÂ¡s quando erra. VocêÂª nêÂ£o digita cada passo; vocêÂª dêÂ¡ o objetivo e supervisiona o resultado.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t2-p6"><strong class="text-amber-400">Degrau 4 ê¢â¬â Arquitetura de IntenêÂ§êÂ£o.</strong> Aqui o foco sai do agente e vai para O SISTEMA QUE ORIENTA O AGENTE. VocêÂª nêÂ£o estêÂ¡ mais mandando uma tarefa nem dirigindo um ciclo: vocêÂª estêÂ¡ montando o contexto, as regras, a memêÂ³ria, os objetivos e a validaêÂ§êÂ£o que fazem qualquer agente entregar resultado confiêÂ¡vel, repetêÂ­vel e alinhado ê¢â¬â toda vez. Exemplo: em vez de pedir um e-mail de atendimento, vocêÂª define o sistema do assistente de atendimento (o que ele sabe, o que pode e nêÂ£o pode fazer, o que êÂ© sucesso, como validar) ê¢â¬â e ele responde centenas de clientes no padrêÂ£o certo.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t2-p7">Repare no movimento: a cada degrau, a mêÂ¡quina executa mais e vocêÂª estrutura mais. NêÂ£o êÂ© abandonar o controle ê¢â¬â êÂ© trocar controle de execuêÂ§êÂ£o por controle de direêÂ§êÂ£o. E o degrau 4 nêÂ£o êÂ© "IA avanêÂ§ada": êÂ© uma forma de pensar que vocêÂª pode aplicar mesmo sem escrever uma linha de cêÂ³digo.</p>
 </div>
 <!-- SVG A (escada da IA) -->
 <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-5 mb-8 overflow-hidden">
@@ -423,29 +423,29 @@
 </div>
 <!-- marcar como lido -->
 <div class="flex justify-start mt-7">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Marcar como lido</span><span class="ARCKHê-label-done">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </div>
 </section>
 <!-- ============ TOPICO 3 ============ -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-1#topico-3" id="topico-3">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-1#topico-3" id="topico-3">
 <div class="flex items-start justify-between gap-4 mb-5">
 <div class="flex items-center gap-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">3</span>
 <h2 class="text-2xl font-bold">ê°Å¸Â§â O que muda em cada degrau</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tenho dêÂºvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tenho dêÂºvida</span></button>
 </div>
-<div class="ARCKHê-prose">
-<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHê-block="m1-1-t3-p1">Em cada degrau da escada, alguma coisa sobe e alguma coisa desce. O que desce êÂ© o quanto vocêÂª opera com as mêÂ£os. O que sobe êÂ© o nêÂ­vel da sua intervenêÂ§êÂ£o: vocêÂª sai de mexer nas peêÂ§as para desenhar a fêÂ¡brica. Antes da teoria, fixe a imagem da promoêÂ§êÂ£o: vocêÂª comeêÂ§a como operêÂ¡rio, vira gerente, depois diretor, e por fim arquiteto. O trabalho nêÂ£o some ê¢â¬â ele muda de altura.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t3-p2">A cada degrau, o papel do humano sobe de altitude. NêÂ£o êÂ© que vocêÂª trabalha menos ê¢â¬â êÂ© que vocêÂª trabalha em um nêÂ­vel mais alto de <strong class="text-amber-400">abstraêÂ§êÂ£o e impacto</strong>.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t3-p3">No degrau 1 (Coding), vocêÂª <strong class="text-amber-400">ESCREVE</strong> cada linha. Sua atenêÂ§êÂ£o estêÂ¡ no detalhe da execuêÂ§êÂ£o: a fêÂ³rmula certa, a vêÂ­rgula certa, o passo certo. Se algo dêÂ¡ errado, êÂ© porque vocêÂª errou um passo. O resultado êÂ© têÂ£o bom quanto a sua mêÂ£o.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t3-p4">No degrau 2 (Vibe Coding), vocêÂª <strong class="text-amber-400">DESCREVE</strong> a intenêÂ§êÂ£o. Sai do detalhe e vai para o pedido: "quero isso, mais ou menos assim". A IA cuida da primeira execuêÂ§êÂ£o. Sua atenêÂ§êÂ£o migra de "como digito" para "como descrevo o que quero". A qualidade passa a depender da clareza do seu pedido, nêÂ£o da sua digitaêÂ§êÂ£o.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t3-p5">No degrau 3 (Engenharia AgêÂªntica), vocêÂª <strong class="text-amber-400">DIRIGE</strong> o processo. NêÂ£o descreve um pedido êÂºnico ê¢â¬â define um objetivo e deixa o agente rodar o ciclo de tentar, testar e corrigir. Sua atenêÂ§êÂ£o sobe de novo: para "qual êÂ© a missêÂ£o, quais os limites e como sei que terminou bem". VocêÂª vira diretor: dêÂ¡ a cena, nêÂ£o atua nela.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t3-p6">No degrau 4 (Arquitetura de IntenêÂ§êÂ£o), vocêÂª <strong class="text-amber-400">ARQUITETA</strong> o sistema que orienta o agente. VocêÂª nêÂ£o dirige uma execuêÂ§êÂ£o especêÂ­fica ê¢â¬â vocêÂª projeta as condiêÂ§êÂµes para que qualquer execuêÂ§êÂ£o saia certa: o contexto que a IA carrega, as regras que a contêÂªm, a memêÂ³ria que ela acumula, os objetivos que a guiam e a validaêÂ§êÂ£o que confirma o acerto. VocêÂª vira arquiteto: nêÂ£o constrêÂ³i a casa, projeta a planta que faz toda casa sair no padrêÂ£o.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t3-p7">A progressêÂ£o êÂ© clara: <strong class="text-amber-400">executar ê¢â â descrever ê¢â â dirigir ê¢â â arquitetar</strong>. Cada degrau livra vocêÂª de uma carga operacional e te entrega uma carga de pensamento. Quem sobe na escada nêÂ£o vira preguiêÂ§oso ê¢â¬â vira estrategista. E êÂ© por isso que a habilidade do futuro nêÂ£o êÂ© "usar IA": êÂ© arquitetar a intenêÂ§êÂ£o que faz a IA entregar.</p>
+<div class="ARCKHÉ-prose">
+<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHÉ-block="m1-1-t3-p1">Em cada degrau da escada, alguma coisa sobe e alguma coisa desce. O que desce êÂ© o quanto vocêÂª opera com as mêÂ£os. O que sobe êÂ© o nêÂ­vel da sua intervenêÂ§êÂ£o: vocêÂª sai de mexer nas peêÂ§as para desenhar a fêÂ¡brica. Antes da teoria, fixe a imagem da promoêÂ§êÂ£o: vocêÂª comeêÂ§a como operêÂ¡rio, vira gerente, depois diretor, e por fim arquiteto. O trabalho nêÂ£o some ê¢â¬â ele muda de altura.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t3-p2">A cada degrau, o papel do humano sobe de altitude. NêÂ£o êÂ© que vocêÂª trabalha menos ê¢â¬â êÂ© que vocêÂª trabalha em um nêÂ­vel mais alto de <strong class="text-amber-400">abstraêÂ§êÂ£o e impacto</strong>.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t3-p3">No degrau 1 (Coding), vocêÂª <strong class="text-amber-400">ESCREVE</strong> cada linha. Sua atenêÂ§êÂ£o estêÂ¡ no detalhe da execuêÂ§êÂ£o: a fêÂ³rmula certa, a vêÂ­rgula certa, o passo certo. Se algo dêÂ¡ errado, êÂ© porque vocêÂª errou um passo. O resultado êÂ© têÂ£o bom quanto a sua mêÂ£o.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t3-p4">No degrau 2 (Vibe Coding), vocêÂª <strong class="text-amber-400">DESCREVE</strong> a intenêÂ§êÂ£o. Sai do detalhe e vai para o pedido: "quero isso, mais ou menos assim". A IA cuida da primeira execuêÂ§êÂ£o. Sua atenêÂ§êÂ£o migra de "como digito" para "como descrevo o que quero". A qualidade passa a depender da clareza do seu pedido, nêÂ£o da sua digitaêÂ§êÂ£o.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t3-p5">No degrau 3 (Engenharia AgêÂªntica), vocêÂª <strong class="text-amber-400">DIRIGE</strong> o processo. NêÂ£o descreve um pedido êÂºnico ê¢â¬â define um objetivo e deixa o agente rodar o ciclo de tentar, testar e corrigir. Sua atenêÂ§êÂ£o sobe de novo: para "qual êÂ© a missêÂ£o, quais os limites e como sei que terminou bem". VocêÂª vira diretor: dêÂ¡ a cena, nêÂ£o atua nela.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t3-p6">No degrau 4 (Arquitetura de IntenêÂ§êÂ£o), vocêÂª <strong class="text-amber-400">ARQUITETA</strong> o sistema que orienta o agente. VocêÂª nêÂ£o dirige uma execuêÂ§êÂ£o especêÂ­fica ê¢â¬â vocêÂª projeta as condiêÂ§êÂµes para que qualquer execuêÂ§êÂ£o saia certa: o contexto que a IA carrega, as regras que a contêÂªm, a memêÂ³ria que ela acumula, os objetivos que a guiam e a validaêÂ§êÂ£o que confirma o acerto. VocêÂª vira arquiteto: nêÂ£o constrêÂ³i a casa, projeta a planta que faz toda casa sair no padrêÂ£o.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t3-p7">A progressêÂ£o êÂ© clara: <strong class="text-amber-400">executar ê¢â â descrever ê¢â â dirigir ê¢â â arquitetar</strong>. Cada degrau livra vocêÂª de uma carga operacional e te entrega uma carga de pensamento. Quem sobe na escada nêÂ£o vira preguiêÂ§oso ê¢â¬â vira estrategista. E êÂ© por isso que a habilidade do futuro nêÂ£o êÂ© "usar IA": êÂ© arquitetar a intenêÂ§êÂ£o que faz a IA entregar.</p>
 </div>
 <!-- TIMELINE: a progressêÂ£o dos verbos -->
 <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wide mb-4 mt-6">A subida em quatro verbos</h3>
@@ -527,29 +527,29 @@
 </div>
 <!-- marcar como lido -->
 <div class="flex justify-start mt-7">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Marcar como lido</span><span class="ARCKHê-label-done">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </div>
 </section>
 <!-- ============ TOPICO 4 ============ -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-1#topico-4" id="topico-4">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-1#topico-4" id="topico-4">
 <div class="flex items-start justify-between gap-4 mb-5">
 <div class="flex items-center gap-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">4</span>
 <h2 class="text-2xl font-bold">ê°Å¸ââ Improvisar êâ Projetar: a virada de chave</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tenho dêÂºvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tenho dêÂºvida</span></button>
 </div>
-<div class="ARCKHê-prose">
-<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHê-block="m1-1-t4-p1">Existe uma diferenêÂ§a enorme entre um mêÂºsico que improvisa num bar e um arquiteto que projeta um prêÂ©dio. O improviso êÂ© rêÂ¡pido, criativo e depende do talento do momento ê¢â¬â mas vocêÂª nêÂ£o mora num improviso. O projeto êÂ© estruturado, repetêÂ­vel e confiêÂ¡vel ê¢â¬â vocêÂª confia a sua vida a ele. Com IA êÂ© igual. Improvisar prompts êÂ© tocar no bar. Arquitetar intenêÂ§êÂ£o êÂ© projetar o prêÂ©dio. Antes da teoria, grave: a diferenêÂ§a entre usar IA no raso e construir sistema êÂ© a mesma entre improvisar e projetar.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t4-p2">Esta êÂ© a <strong class="text-amber-400">virada de chave</strong> do curso inteiro. A diferenêÂ§a entre usar IA no raso e construir um sistema êÂ© a mesma diferenêÂ§a entre improvisar e projetar.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t4-p3"><strong class="text-amber-400">Improvisar</strong> êÂ© a postura do prompt solto. VocêÂª reage ao momento, tenta uma coisa, vêÂª o que sai, ajusta no escuro. êâ° flexêÂ­vel e rêÂ¡pido ê¢â¬â mas instêÂ¡vel. Cada resultado êÂ© um evento êÂºnico que vocêÂª nêÂ£o consegue garantir de novo. Improviso brilha na exploraêÂ§êÂ£o e fracassa na operaêÂ§êÂ£o.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t4-p4"><strong class="text-amber-400">Projetar</strong> êÂ© a postura da arquitetura. VocêÂª antecipa: define o que a IA precisa saber, o que êÂ© sucesso, quais os limites e como validar ê¢â¬â antes de pedir qualquer coisa. êâ° mais trabalho na largada, mas o resultado vira confiêÂ¡vel, repetêÂ­vel e alinhado. VocêÂª nêÂ£o torce para dar certo; vocêÂª construiu para dar certo.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t4-p5">A virada acontece na sua pergunta. Quem improvisa pergunta: "como faêÂ§o um prompt melhor?". êâ° uma pergunta de execuêÂ§êÂ£o ê¢â¬â sempre buscando a prêÂ³xima palavra mêÂ¡gica. Quem projeta pergunta: "que sistema orienta a IA para o resultado que eu preciso?". êâ° uma pergunta de arquitetura ê¢â¬â focada nas condiêÂ§êÂµes, nêÂ£o na sorte.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t4-p6">Repare: a pergunta do improviso te mantêÂ©m girando em tentativa-e-erro para sempre. A pergunta do projeto te tira desse ciclo. Em vez de melhorar um pedido isolado infinitas vezes, vocêÂª constrêÂ³i uma vez a estrutura que faz todos os pedidos saêÂ­rem certos.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t4-p7">Isso nêÂ£o significa que improvisar seja errado. Improvisar êÂ© êÂ³timo para descobrir, testar, prototipar. O erro êÂ© improvisar quando vocêÂª precisava projetar ê¢â¬â confiar a sorte uma tarefa que precisava de garantia. A maturidade êÂ© saber a hora de cada um. E este curso êÂ© sobre adquirir a postura de projeto: parar de caêÂ§ar o prompt perfeito e comeêÂ§ar a desenhar o sistema certo.</p>
+<div class="ARCKHÉ-prose">
+<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHÉ-block="m1-1-t4-p1">Existe uma diferenêÂ§a enorme entre um mêÂºsico que improvisa num bar e um arquiteto que projeta um prêÂ©dio. O improviso êÂ© rêÂ¡pido, criativo e depende do talento do momento ê¢â¬â mas vocêÂª nêÂ£o mora num improviso. O projeto êÂ© estruturado, repetêÂ­vel e confiêÂ¡vel ê¢â¬â vocêÂª confia a sua vida a ele. Com IA êÂ© igual. Improvisar prompts êÂ© tocar no bar. Arquitetar intenêÂ§êÂ£o êÂ© projetar o prêÂ©dio. Antes da teoria, grave: a diferenêÂ§a entre usar IA no raso e construir sistema êÂ© a mesma entre improvisar e projetar.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t4-p2">Esta êÂ© a <strong class="text-amber-400">virada de chave</strong> do curso inteiro. A diferenêÂ§a entre usar IA no raso e construir um sistema êÂ© a mesma diferenêÂ§a entre improvisar e projetar.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t4-p3"><strong class="text-amber-400">Improvisar</strong> êÂ© a postura do prompt solto. VocêÂª reage ao momento, tenta uma coisa, vêÂª o que sai, ajusta no escuro. êâ° flexêÂ­vel e rêÂ¡pido ê¢â¬â mas instêÂ¡vel. Cada resultado êÂ© um evento êÂºnico que vocêÂª nêÂ£o consegue garantir de novo. Improviso brilha na exploraêÂ§êÂ£o e fracassa na operaêÂ§êÂ£o.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t4-p4"><strong class="text-amber-400">Projetar</strong> êÂ© a postura da arquitetura. VocêÂª antecipa: define o que a IA precisa saber, o que êÂ© sucesso, quais os limites e como validar ê¢â¬â antes de pedir qualquer coisa. êâ° mais trabalho na largada, mas o resultado vira confiêÂ¡vel, repetêÂ­vel e alinhado. VocêÂª nêÂ£o torce para dar certo; vocêÂª construiu para dar certo.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t4-p5">A virada acontece na sua pergunta. Quem improvisa pergunta: "como faêÂ§o um prompt melhor?". êâ° uma pergunta de execuêÂ§êÂ£o ê¢â¬â sempre buscando a prêÂ³xima palavra mêÂ¡gica. Quem projeta pergunta: "que sistema orienta a IA para o resultado que eu preciso?". êâ° uma pergunta de arquitetura ê¢â¬â focada nas condiêÂ§êÂµes, nêÂ£o na sorte.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t4-p6">Repare: a pergunta do improviso te mantêÂ©m girando em tentativa-e-erro para sempre. A pergunta do projeto te tira desse ciclo. Em vez de melhorar um pedido isolado infinitas vezes, vocêÂª constrêÂ³i uma vez a estrutura que faz todos os pedidos saêÂ­rem certos.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t4-p7">Isso nêÂ£o significa que improvisar seja errado. Improvisar êÂ© êÂ³timo para descobrir, testar, prototipar. O erro êÂ© improvisar quando vocêÂª precisava projetar ê¢â¬â confiar a sorte uma tarefa que precisava de garantia. A maturidade êÂ© saber a hora de cada um. E este curso êÂ© sobre adquirir a postura de projeto: parar de caêÂ§ar o prompt perfeito e comeêÂ§ar a desenhar o sistema certo.</p>
 </div>
 <!-- exemplo pronto -->
 <p class="text-sm text-neutral-400 italic mb-3 mt-6">Gestor de RH quer usar IA para prêÂ©-filtrar candidatos de uma vaga.</p>
@@ -600,29 +600,29 @@
 </div>
 <!-- marcar como lido -->
 <div class="flex justify-start mt-7">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Marcar como lido</span><span class="ARCKHê-label-done">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </div>
 </section>
 <!-- ============ TOPICO 5 ============ -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-1#topico-5" id="topico-5">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-1#topico-5" id="topico-5">
 <div class="flex items-start justify-between gap-4 mb-5">
 <div class="flex items-center gap-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">5</span>
 <h2 class="text-2xl font-bold">ê¢Å¡Â ê¯Â¸Â Os 4 colapsos do uso raso</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tenho dêÂºvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tenho dêÂºvida</span></button>
 </div>
-<div class="ARCKHê-prose">
-<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHê-block="m1-1-t5-p1">Quando um resultado de IA dêÂ¡ errado, raramente êÂ© porque "a IA êÂ© burra". êâ° porque faltou uma peêÂ§a estrutural ê¢â¬â e a falta de cada peêÂ§a produz um tipo especêÂ­fico de falha. Existem quatro falhas clêÂ¡ssicas, os quatro colapsos do uso raso. Aprender a reconhecêÂª-las êÂ© como aprender a ler sintomas: vocêÂª passa a diagnosticar exatamente o que faltou, em vez de chutar. Guarde a cadeia que vamos usar o curso todo ê¢â¬â IntenêÂ§êÂ£o ê¢â â Contexto ê¢â â Processo ê¢â â Resultado ê¢â¬â porque cada colapso êÂ© uma peêÂ§a faltando nessa cadeia.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t5-p2">O uso raso da IA colapsa de quatro formas previsêÂ­veis. Cada colapso êÂ© uma peêÂ§a da arquitetura faltando. Aprenda a reconhecêÂª-los e vocêÂª passa a diagnosticar qualquer resultado ruim.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t5-p3"><strong class="text-amber-400">Colapso 1 ê¢â¬â IntenêÂ§êÂ£o sem estrutura = ruêÂ­do.</strong> VocêÂª sabe o que quer, mas joga isso na IA sem organizar. O pedido sai confuso, a IA responde no escuro e o resultado êÂ© barulho: muito texto, pouca utilidade. Exemplo: "me ajuda com meu negêÂ³cio" ê¢â¬â a IA devolve generalidades porque a intenêÂ§êÂ£o chegou sem forma. Sintoma: respostas genêÂ©ricas, fora do alvo, que servem para qualquer um e para ninguêÂ©m.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t5-p4"><strong class="text-amber-400">Colapso 2 ê¢â¬â Contexto sem objetivo = excesso.</strong> VocêÂª despeja informaêÂ§êÂ£o ê¢â¬â documentos, histêÂ³rico, dados ê¢â¬â mas nêÂ£o diz o que êÂ© sucesso. A IA se afoga no contexto e nêÂ£o sabe o que priorizar. Exemplo: vocêÂª cola 20 pêÂ¡ginas de relatêÂ³rio e pede "o que vocêÂª acha?". A IA resume tudo e decide nada, porque contexto sem objetivo vira excesso de informaêÂ§êÂ£o. Sintoma: respostas longas, dispersas, que tocam em tudo sem concluir nada.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t5-p5"><strong class="text-amber-400">Colapso 3 ê¢â¬â AutomaêÂ§êÂ£o sem regra = risco.</strong> VocêÂª automatiza uma tarefa, mas nêÂ£o define limites. A IA age rêÂ¡pido e em escala ê¢â¬â inclusive errando rêÂ¡pido e em escala. Exemplo: um assistente de atendimento que, sem regra, promete reembolso que a empresa nêÂ£o oferece, para mil clientes. AutomaêÂ§êÂ£o sem regra vira risco. Sintoma: erros que se multiplicam silenciosamente porque ninguêÂ©m pêÂ´s um freio.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t5-p6"><strong class="text-amber-400">Colapso 4 ê¢â¬â IA sem validaêÂ§êÂ£o = ilusêÂ£o de produtividade.</strong> A IA entrega algo que parece pronto, vocêÂª confia e segue. Mas ninguêÂ©m checou se estêÂ¡ certo. VocêÂª sente que produziu muito ê¢â¬â atêÂ© o erro aparecer lêÂ¡ na frente, caro. Exemplo: relatêÂ³rio com nêÂºmeros inventados que vocêÂª sêÂ³ descobre na reuniêÂ£o com o cliente. IA sem validaêÂ§êÂ£o vira ilusêÂ£o de produtividade. Sintoma: sensaêÂ§êÂ£o de eficiêÂªncia hoje, retrabalho e prejuêÂ­zo amanhêÂ£.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t5-p7">A cadeia <strong class="text-amber-400">IntenêÂ§êÂ£o ê¢â â Contexto ê¢â â Processo ê¢â â Resultado</strong> organiza tudo: a intenêÂ§êÂ£o precisa de estrutura, o contexto precisa de objetivo, o processo (automaêÂ§êÂ£o) precisa de regra, e o resultado precisa de validaêÂ§êÂ£o. Tire uma peêÂ§a e vocêÂª sabe exatamente qual colapso vai acontecer. Esse êÂ© o seu kit de diagnêÂ³stico para os 4 dias.</p>
+<div class="ARCKHÉ-prose">
+<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHÉ-block="m1-1-t5-p1">Quando um resultado de IA dêÂ¡ errado, raramente êÂ© porque "a IA êÂ© burra". êâ° porque faltou uma peêÂ§a estrutural ê¢â¬â e a falta de cada peêÂ§a produz um tipo especêÂ­fico de falha. Existem quatro falhas clêÂ¡ssicas, os quatro colapsos do uso raso. Aprender a reconhecêÂª-las êÂ© como aprender a ler sintomas: vocêÂª passa a diagnosticar exatamente o que faltou, em vez de chutar. Guarde a cadeia que vamos usar o curso todo ê¢â¬â IntenêÂ§êÂ£o ê¢â â Contexto ê¢â â Processo ê¢â â Resultado ê¢â¬â porque cada colapso êÂ© uma peêÂ§a faltando nessa cadeia.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t5-p2">O uso raso da IA colapsa de quatro formas previsêÂ­veis. Cada colapso êÂ© uma peêÂ§a da arquitetura faltando. Aprenda a reconhecêÂª-los e vocêÂª passa a diagnosticar qualquer resultado ruim.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t5-p3"><strong class="text-amber-400">Colapso 1 ê¢â¬â IntenêÂ§êÂ£o sem estrutura = ruêÂ­do.</strong> VocêÂª sabe o que quer, mas joga isso na IA sem organizar. O pedido sai confuso, a IA responde no escuro e o resultado êÂ© barulho: muito texto, pouca utilidade. Exemplo: "me ajuda com meu negêÂ³cio" ê¢â¬â a IA devolve generalidades porque a intenêÂ§êÂ£o chegou sem forma. Sintoma: respostas genêÂ©ricas, fora do alvo, que servem para qualquer um e para ninguêÂ©m.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t5-p4"><strong class="text-amber-400">Colapso 2 ê¢â¬â Contexto sem objetivo = excesso.</strong> VocêÂª despeja informaêÂ§êÂ£o ê¢â¬â documentos, histêÂ³rico, dados ê¢â¬â mas nêÂ£o diz o que êÂ© sucesso. A IA se afoga no contexto e nêÂ£o sabe o que priorizar. Exemplo: vocêÂª cola 20 pêÂ¡ginas de relatêÂ³rio e pede "o que vocêÂª acha?". A IA resume tudo e decide nada, porque contexto sem objetivo vira excesso de informaêÂ§êÂ£o. Sintoma: respostas longas, dispersas, que tocam em tudo sem concluir nada.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t5-p5"><strong class="text-amber-400">Colapso 3 ê¢â¬â AutomaêÂ§êÂ£o sem regra = risco.</strong> VocêÂª automatiza uma tarefa, mas nêÂ£o define limites. A IA age rêÂ¡pido e em escala ê¢â¬â inclusive errando rêÂ¡pido e em escala. Exemplo: um assistente de atendimento que, sem regra, promete reembolso que a empresa nêÂ£o oferece, para mil clientes. AutomaêÂ§êÂ£o sem regra vira risco. Sintoma: erros que se multiplicam silenciosamente porque ninguêÂ©m pêÂ´s um freio.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t5-p6"><strong class="text-amber-400">Colapso 4 ê¢â¬â IA sem validaêÂ§êÂ£o = ilusêÂ£o de produtividade.</strong> A IA entrega algo que parece pronto, vocêÂª confia e segue. Mas ninguêÂ©m checou se estêÂ¡ certo. VocêÂª sente que produziu muito ê¢â¬â atêÂ© o erro aparecer lêÂ¡ na frente, caro. Exemplo: relatêÂ³rio com nêÂºmeros inventados que vocêÂª sêÂ³ descobre na reuniêÂ£o com o cliente. IA sem validaêÂ§êÂ£o vira ilusêÂ£o de produtividade. Sintoma: sensaêÂ§êÂ£o de eficiêÂªncia hoje, retrabalho e prejuêÂ­zo amanhêÂ£.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t5-p7">A cadeia <strong class="text-amber-400">IntenêÂ§êÂ£o ê¢â â Contexto ê¢â â Processo ê¢â â Resultado</strong> organiza tudo: a intenêÂ§êÂ£o precisa de estrutura, o contexto precisa de objetivo, o processo (automaêÂ§êÂ£o) precisa de regra, e o resultado precisa de validaêÂ§êÂ£o. Tire uma peêÂ§a e vocêÂª sabe exatamente qual colapso vai acontecer. Esse êÂ© o seu kit de diagnêÂ³stico para os 4 dias.</p>
 </div>
 <!-- SVG B (os 4 colapsos) -->
 <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-5 mb-8 overflow-hidden">
@@ -708,29 +708,29 @@
 </div>
 <!-- marcar como lido -->
 <div class="flex justify-start mt-7">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Marcar como lido</span><span class="ARCKHê-label-done">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </div>
 </section>
 <!-- ============ TOPICO 6 ============ -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-1#topico-6" id="topico-6">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-1#topico-6" id="topico-6">
 <div class="flex items-start justify-between gap-4 mb-5">
 <div class="flex items-center gap-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">6</span>
 <h2 class="text-2xl font-bold">ê°Å¸Å½Â¯ Onde vocêÂª estêÂ¡? AutodiagnêÂ³stico</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tenho dêÂºvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tenho dêÂºvida</span></button>
 </div>
-<div class="ARCKHê-prose">
-<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHê-block="m1-1-t6-p1">Toda transformaêÂ§êÂ£o comeêÂ§a com um mapa honesto de onde vocêÂª estêÂ¡. NêÂ£o dêÂ¡ para escolher o caminho sem saber o ponto de partida. Hoje vocêÂª vai fazer dois movimentos: localizar, tarefa por tarefa, em que degrau da escada vocêÂª opera ê¢â¬â e escolher UMA intenêÂ§êÂ£o real, do seu mundo, para desenvolver ao longo dos 4 dias. Essa intenêÂ§êÂ£o serêÂ¡ seu caso-laboratêÂ³rio: no dia 2 vocêÂª vai arquitetêÂ¡-la com os 5 pilares, no dia 3 vai transformêÂ¡-la num sistema validêÂ¡vel. Escolha algo que importa de verdade.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t6-p2">Este êÂ© o <strong class="text-amber-400">têÂ³pico-entregêÂ¡vel</strong> do dia. Aqui a teoria vira diagnêÂ³stico pessoal e ponto de partida concreto.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t6-p3"><strong class="text-amber-400">Primeiro movimento: o autodiagnêÂ³stico por tarefa.</strong> Liste de 3 a 5 tarefas que vocêÂª faz com IA hoje ê¢â¬â ou que gostaria de fazer. Para cada uma, identifique o degrau: vocêÂª executa cada passo (1, Coding)? Descreve e a IA gera a primeira versêÂ£o (2, Vibe Coding)? Dirige um agente que roda ciclos (3, Engenharia AgêÂªntica)? Ou jêÂ¡ arquiteta o sistema que orienta o agente (4, Arquitetura de IntenêÂ§êÂ£o)? Seja honesto. A maioria das pessoas estêÂ¡ nos degraus 1 e 2 na maior parte das tarefas ê¢â¬â e tudo bem, esse êÂ© o ponto de partida real.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t6-p4"><strong class="text-amber-400">Segundo movimento: detecte os colapsos.</strong> Para as tarefas onde o resultado êÂ© instêÂ¡vel, rode os 4 colapsos. Qual peêÂ§a falta? Isso jêÂ¡ te diz o que arquitetar primeiro.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t6-p5"><strong class="text-amber-400">Terceiro movimento: escolha 1 intenêÂ§êÂ£o real.</strong> De todas as suas tarefas, escolha UMA para ser seu caso-laboratêÂ³rio dos 4 dias. Boa intenêÂ§êÂ£o tem trêÂªs marcas: êÂ© real (acontece no seu trabalho ou vida), êÂ© repetêÂ­vel (vocêÂª faz mais de uma vez, entêÂ£o vale estruturar) e importa (o resultado tem consequêÂªncia). Evite escolher algo trivial "para facilitar" ê¢â¬â quanto mais real, mais vocêÂª aprende.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t6-p6">Exemplos de boas intenêÂ§êÂµes: um assistente de atendimento ao cliente do seu negêÂ³cio; um sistema que padroniza seus posts de marca; um fluxo que prêÂ©-filtra currêÂ­culos; um processo que transforma reuniêÂµes em atas confiêÂ¡veis; um agente que responde dêÂºvidas jurêÂ­dicas bêÂ¡sicas dentro de limites seguros.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t6-p7">O entregêÂ¡vel de hoje êÂ© o <strong class="text-amber-400">Mapa de PosiêÂ§êÂ£o na PirêÂ¢mide</strong> preenchido: suas tarefas, seus degraus, os colapsos que vocêÂª detectou e ê¢â¬â em destaque ê¢â¬â a 1 intenêÂ§êÂ£o real que vocêÂª vai levar para o dia 2. Esse mapa êÂ© a base de tudo que vem a seguir. Sem ponto de partida claro, nêÂ£o hêÂ¡ projeto. Com ele, vocêÂª jêÂ¡ saiu do raso.</p>
+<div class="ARCKHÉ-prose">
+<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHÉ-block="m1-1-t6-p1">Toda transformaêÂ§êÂ£o comeêÂ§a com um mapa honesto de onde vocêÂª estêÂ¡. NêÂ£o dêÂ¡ para escolher o caminho sem saber o ponto de partida. Hoje vocêÂª vai fazer dois movimentos: localizar, tarefa por tarefa, em que degrau da escada vocêÂª opera ê¢â¬â e escolher UMA intenêÂ§êÂ£o real, do seu mundo, para desenvolver ao longo dos 4 dias. Essa intenêÂ§êÂ£o serêÂ¡ seu caso-laboratêÂ³rio: no dia 2 vocêÂª vai arquitetêÂ¡-la com os 5 pilares, no dia 3 vai transformêÂ¡-la num sistema validêÂ¡vel. Escolha algo que importa de verdade.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t6-p2">Este êÂ© o <strong class="text-amber-400">têÂ³pico-entregêÂ¡vel</strong> do dia. Aqui a teoria vira diagnêÂ³stico pessoal e ponto de partida concreto.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t6-p3"><strong class="text-amber-400">Primeiro movimento: o autodiagnêÂ³stico por tarefa.</strong> Liste de 3 a 5 tarefas que vocêÂª faz com IA hoje ê¢â¬â ou que gostaria de fazer. Para cada uma, identifique o degrau: vocêÂª executa cada passo (1, Coding)? Descreve e a IA gera a primeira versêÂ£o (2, Vibe Coding)? Dirige um agente que roda ciclos (3, Engenharia AgêÂªntica)? Ou jêÂ¡ arquiteta o sistema que orienta o agente (4, Arquitetura de IntenêÂ§êÂ£o)? Seja honesto. A maioria das pessoas estêÂ¡ nos degraus 1 e 2 na maior parte das tarefas ê¢â¬â e tudo bem, esse êÂ© o ponto de partida real.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t6-p4"><strong class="text-amber-400">Segundo movimento: detecte os colapsos.</strong> Para as tarefas onde o resultado êÂ© instêÂ¡vel, rode os 4 colapsos. Qual peêÂ§a falta? Isso jêÂ¡ te diz o que arquitetar primeiro.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t6-p5"><strong class="text-amber-400">Terceiro movimento: escolha 1 intenêÂ§êÂ£o real.</strong> De todas as suas tarefas, escolha UMA para ser seu caso-laboratêÂ³rio dos 4 dias. Boa intenêÂ§êÂ£o tem trêÂªs marcas: êÂ© real (acontece no seu trabalho ou vida), êÂ© repetêÂ­vel (vocêÂª faz mais de uma vez, entêÂ£o vale estruturar) e importa (o resultado tem consequêÂªncia). Evite escolher algo trivial "para facilitar" ê¢â¬â quanto mais real, mais vocêÂª aprende.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t6-p6">Exemplos de boas intenêÂ§êÂµes: um assistente de atendimento ao cliente do seu negêÂ³cio; um sistema que padroniza seus posts de marca; um fluxo que prêÂ©-filtra currêÂ­culos; um processo que transforma reuniêÂµes em atas confiêÂ¡veis; um agente que responde dêÂºvidas jurêÂ­dicas bêÂ¡sicas dentro de limites seguros.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t6-p7">O entregêÂ¡vel de hoje êÂ© o <strong class="text-amber-400">Mapa de PosiêÂ§êÂ£o na PirêÂ¢mide</strong> preenchido: suas tarefas, seus degraus, os colapsos que vocêÂª detectou e ê¢â¬â em destaque ê¢â¬â a 1 intenêÂ§êÂ£o real que vocêÂª vai levar para o dia 2. Esse mapa êÂ© a base de tudo que vem a seguir. Sem ponto de partida claro, nêÂ£o hêÂ¡ projeto. Com ele, vocêÂª jêÂ¡ saiu do raso.</p>
 </div>
 <!-- exemplo pronto -->
 <p class="text-sm text-neutral-400 italic mb-3 mt-6">Aluno dono de uma loja online decide o que levar como caso-laboratêÂ³rio.</p>
@@ -781,9 +781,9 @@
 </div>
 <!-- marcar como lido -->
 <div class="flex justify-start mt-7">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Marcar como lido</span><span class="ARCKHê-label-done">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </div>
 </section>
@@ -791,7 +791,7 @@
 <!-- ============ E1) EXERCICIOS PRATICOS ============ -->
 <section class="mb-14">
 <h2 class="text-2xl font-bold mb-2">ê°Å¸âºÂ ê¯Â¸Â ExercêÂ­cios prêÂ¡ticos</h2>
-<p class="text-neutral-400 mb-6 ARCKHê-prose">FaêÂ§a com o seu caso real. O gabarito êÂ© exemplo, nêÂ£o gabarito êÂºnico.</p>
+<p class="text-neutral-400 mb-6 ARCKHÉ-prose">FaêÂ§a com o seu caso real. O gabarito êÂ© exemplo, nêÂ£o gabarito êÂºnico.</p>
 <div class="bg-dark-800 border border-dark-600 rounded-xl p-6 mb-5">
 <h3 class="text-lg font-semibold mb-2">1. Reescreva o prompt frêÂ¡gil</h3>
 <p class="text-sm text-neutral-400 mb-3"><strong class="text-amber-400">Objetivo:</strong> Sentir na prêÂ¡tica a diferenêÂ§a entre intenêÂ§êÂ£o vaga e intenêÂ§êÂ£o estruturada.</p>
@@ -909,7 +909,7 @@ REGRA DE BOLSO: repete + tem consequêÂªncia = projetar. Pontual + descartê
 <section class="mb-14">
 <div class="bg-gradient-to-br from-amber-900/20 to-dark-800 rounded-xl border border-amber-500/30 p-6 sm:p-8">
 <h2 class="text-2xl font-bold mb-2 flex items-center"><span class="mr-2">ê°Å¸Â§Â©</span>Mapa de PosiêÂ§êÂ£o na PirêÂ¢mide</h2>
-<p class="text-neutral-300 mb-6 ARCKHê-prose">DiagnêÂ³stico pessoal do dia 1: mapeie em que camada da escada vocêÂª opera para cada tarefa que faz com IA, detecte os colapsos que explicam seus resultados instêÂ¡veis, e escolha a 1 intenêÂ§êÂ£o real que vai desenvolver ao longo dos 4 dias. Este mapa êÂ© a base de tudo que vem no dia 2 (arquitetar com os 5 pilares) e no dia 3 (transformar em sistema validêÂ¡vel).</p>
+<p class="text-neutral-300 mb-6 ARCKHÉ-prose">DiagnêÂ³stico pessoal do dia 1: mapeie em que camada da escada vocêÂª opera para cada tarefa que faz com IA, detecte os colapsos que explicam seus resultados instêÂ¡veis, e escolha a 1 intenêÂ§êÂ£o real que vai desenvolver ao longo dos 4 dias. Este mapa êÂ© a base de tudo que vem no dia 2 (arquitetar com os 5 pilares) e no dia 3 (transformar em sistema validêÂ¡vel).</p>
 <div class="space-y-3">
 <div class="bg-dark-800/60 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">Tarefa que faêÂ§o com IA</div><div class="text-neutral-300 text-sm">Exemplo: Responder dêÂºvidas frequentes dos meus clientes (prazo, troca, frete)</div></div>
 <div class="bg-dark-800/60 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">Degrau atual (1 Coding / 2 Vibe Coding / 3 Eng. AgêÂªntica / 4 Arquitetura)</div><div class="text-neutral-300 text-sm">Exemplo: Degrau 2 ê¢â¬â descrevo cada resposta do zero, a IA gera, eu reviso na mêÂ£o</div></div>
@@ -924,15 +924,15 @@ REGRA DE BOLSO: repete + tem consequêÂªncia = projetar. Pontual + descartê
 </section>
 <!-- ============ E3) CHECAGEM LEVE ============ -->
 <section class="mb-14">
-<div class="ARCKHê-check bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHê-check="modulo-1-1#q1">
+<div class="ARCKHÉ-check bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-1-1#q1">
 <p class="font-medium mb-4">Um pequeno negêÂ³cio automatizou seu atendimento com IA. Sem nenhuma regra definida, o assistente passou a oferecer reembolsos que a empresa nêÂ£o pratica ê¢â¬â para dezenas de clientes de uma vez. Qual dos 4 colapsos do uso raso descreve essa falha?</p>
-<div class="ARCKHê-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2.5 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="0" type="button">IntenêÂ§êÂ£o sem estrutura = ruêÂ­do</button>
-<button class="block w-full text-left px-4 py-2.5 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="1" type="button">Contexto sem objetivo = excesso</button>
-<button class="block w-full text-left px-4 py-2.5 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="2" type="button">AutomaêÂ§êÂ£o sem regra = risco</button>
-<button class="block w-full text-left px-4 py-2.5 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="3" type="button">IA sem validaêÂ§êÂ£o = ilusêÂ£o de produtividade</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2.5 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">IntenêÂ§êÂ£o sem estrutura = ruêÂ­do</button>
+<button class="block w-full text-left px-4 py-2.5 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">Contexto sem objetivo = excesso</button>
+<button class="block w-full text-left px-4 py-2.5 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">AutomaêÂ§êÂ£o sem regra = risco</button>
+<button class="block w-full text-left px-4 py-2.5 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="3" type="button">IA sem validaêÂ§êÂ£o = ilusêÂ£o de produtividade</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-ARCKHê-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 </section>
 <!-- ============ E4) FACILITADOR ============ -->
@@ -984,7 +984,7 @@ REGRA DE BOLSO: repete + tem consequêÂªncia = projetar. Pontual + descartê
 </main>
 <footer class="border-t border-dark-600 py-8 mt-8">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>Arquitetura de IntenêÂ§êÂ£o ê¢â¬â uma imersêÂ£o <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHê AI" rel="noopener" target="_blank">ARCKHê AI</a> êÂ· 2026</p>
+<p>Arquitetura de IntenêÂ§êÂ£o ê¢â¬â uma imersêÂ£o <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a> êÂ· 2026</p>
 </div>
 </footer>
 <!-- SCRIPTS: nucleo v1 -->
@@ -1003,15 +1003,15 @@ REGRA DE BOLSO: repete + tem consequêÂªncia = projetar. Pontual + descartê
     function closeModal(){ document.querySelectorAll('.modal').forEach(m=>m.classList.add('hidden')); document.body.style.overflow='auto'; }
     document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
 
-    // Toggle sol/lua ê¢â â integra com ARCKHê.prefs (consistente entre paginas), com fallback v1.
+    // Toggle sol/lua ê¢â â integra com ARCKHÉ.prefs (consistente entre paginas), com fallback v1.
     (function () {
       var btn = document.getElementById('theme-toggle');
       if (!btn) return;
       btn.addEventListener('click', function () {
-        if (window.ARCKHê && ARCKHê.setPref && ARCKHê.getPrefs) {
-          var cur = ARCKHê.getPrefs().theme;
-          var next = (cur === 'claro' || cur === 'sepia') ? 'ARCKHê-dark' : 'claro';
-          ARCKHê.setPref('theme', next);
+        if (window.ARCKHÉ && ARCKHÉ.setPref && ARCKHÉ.getPrefs) {
+          var cur = ARCKHÉ.getPrefs().theme;
+          var next = (cur === 'claro' || cur === 'sepia') ? 'ARCKHÉ-dark' : 'claro';
+          ARCKHÉ.setPref('theme', next);
         } else {
           var html = document.documentElement;
           html.classList.toggle('dark');
@@ -1025,8 +1025,8 @@ REGRA DE BOLSO: repete + tem consequêÂªncia = projetar. Pontual + descartê
 <!-- Camada de aprendizagem v2 -->
 <script src="assets/learn.js"></script>
 <script>
-    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') { window.ARCKHê.init(); }
-    if (window.ARCKHê && ARCKHê.registerCheck) ARCKHê.registerCheck('modulo-1-1#q1', {
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
+    if (window.ARCKHÉ && ARCKHÉ.registerCheck) ARCKHÉ.registerCheck('modulo-1-1#q1', {
       answer: 2,
       explain: {
         0: "NêÂ£o êÂ© este: 'intenêÂ§êÂ£o sem estrutura' gera respostas genêÂ©ricas e fora do alvo (ruêÂ­do), nêÂ£o aêÂ§êÂµes erradas em escala. O problema aqui nêÂ£o foi falta de clareza no pedido.",

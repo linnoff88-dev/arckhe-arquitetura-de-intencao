@@ -5,29 +5,29 @@
 <link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="arquitetura-intencao" name="ARCKHê-course"/>
-<title>DêÂ­a 1 ê¢â¬â La pirêÂ¡mide: por quêÂ© el prompt no basta | Arquitectura de IntenciêÂ³n êÂ· ARCKHê AI</title>
+<meta content="arquitetura-intencao" name="ARCKHÉ-course"/>
+<title>DêÂ­a 1 ê¢â¬â La pirêÂ¡mide: por quêÂ© el prompt no basta | Arquitectura de IntenciêÂ³n êÂ· ARCKHÉ AI</title>
 <!-- 1) ANTI-FOUC: bloqueante, ANTES do Tailwind. Aplica .dark + data-theme + prefs de leitura antes do 1o paint. Default dark/amber no erro. -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'amber' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'amber' };
       function clone(o){var r={};for(var x in o)r[x]=o[x];return r;}
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHê.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHê-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark'; }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'ARCKHê-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
@@ -35,7 +35,7 @@
       html.setAttribute('data-accent', p.accent || 'amber');
       html.setAttribute('data-line-width', String(p.lineWidth || 68));
       var s = html.style; var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -59,7 +59,7 @@
 <link href="../assets/learn.css" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <!-- Manifesto do curso (OBRIGATORIO, identico em TODA pagina) -->
-<script data-ARCKHê-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
   {
     "course": "arquitetura-intencao",
     "tracks": [
@@ -78,7 +78,7 @@
     .topic-explanation { display: none; }
     .topic-explanation.active { display: block; }
     html { scroll-behavior: smooth; }
-    [id^="topico-"], [data-ARCKHê-topic], main [id] { scroll-margin-top: 84px; }
+    [id^="topico-"], [data-ARCKHÉ-topic], main [id] { scroll-margin-top: 84px; }
 
     /* Light mode ê¢â¬â Parte 1: base */
     html:not(.dark) body { background-color: #f8fafc; }
@@ -131,9 +131,9 @@
       .wf-a:nth-child(4){animation-delay:.75s}
     }
   </style>
-<link href="https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao/ hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao/" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../dia-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">PT</a><a href="../en/dia-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">EN</a><a href="./dia-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">ES</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../dia-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">PT</a><a href="../en/dia-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">EN</a><a href="./dia-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">ES</a></div>
 <a class="skip" href="#conteudo">Pasar al contenido</a>
 <!-- NAVIGATION (identico em todas as paginas) -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
@@ -145,7 +145,7 @@
 <span class="font-bold text-lg hidden sm:inline">Arquitectura de IntenciêÂ³n</span>
 </a>
 <span class="text-neutral-600 hidden sm:inline">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHê AI" rel="noopener" target="_blank">ARCKHê AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-2.5 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="index.html">Inicio</a>
@@ -153,11 +153,11 @@
 <a class="px-2.5 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="dia-2.html"><span class="sm:hidden">D2</span><span class="hidden sm:inline">DêÂ­a 2</span></a>
 <a class="px-2.5 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="dia-3.html"><span class="sm:hidden">D3</span><span class="hidden sm:inline">DêÂ­a 3</span></a>
 <a class="px-2.5 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="dia-4.html"><span class="sm:hidden">D4</span><span class="hidden sm:inline">DêÂ­a 4</span></a>
-<button class="ml-1 inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHê-journey-open="" title="Mi recorrido" type="button">
+<button class="ml-1 inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHÉ-journey-open="" title="Mi recorrido" type="button">
 <span aria-hidden="true">ê¢âÂ·</span><span class="hidden sm:inline">Recorrido</span>
-<span aria-hidden="true" class="ARCKHê-journey-badge hidden" data-count="0" data-ARCKHê-journey-badge=""></span>
+<span aria-hidden="true" class="ARCKHÉ-journey-badge hidden" data-count="0" data-ARCKHÉ-journey-badge=""></span>
 </button>
-<button aria-expanded="false" class="ARCKHê-appearance-trigger inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHê-appearance-toggle="[data-ARCKHê-appearance]" title="Apariencia y lectura" type="button">
+<button aria-expanded="false" class="ARCKHÉ-appearance-trigger inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHÉ-appearance-toggle="[data-ARCKHÉ-appearance]" title="Apariencia y lectura" type="button">
 <span aria-hidden="true">ê¢ââ</span><span class="hidden sm:inline">Apariencia</span>
 </button>
 <button aria-label="Alternar claro/oscuro" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors" id="theme-toggle" title="Alternar claro/oscuro">
@@ -168,40 +168,40 @@
 </div>
 </div>
 <!-- Painel de aparencia (escondido por padrao; data-open via JS) -->
-<div aria-label="Apariencia y lectura" class="ARCKHê-appearance-pop" data-ARCKHê-appearance="" role="dialog">
-<div class="ARCKHê-segment"><span class="ARCKHê-segment-label">Tema</span>
-<button data-ARCKHê-set-theme="ARCKHê-dark">Oscuro</button>
-<button data-ARCKHê-set-theme="claro">Claro</button>
-<button data-ARCKHê-set-theme="sepia">Sepia</button>
-<button data-ARCKHê-set-theme="foco">Enfoque</button>
-<button data-ARCKHê-set-theme="contraste">Alto contraste</button>
+<div aria-label="Apariencia y lectura" class="ARCKHÉ-appearance-pop" data-ARCKHÉ-appearance="" role="dialog">
+<div class="ARCKHÉ-segment"><span class="ARCKHÉ-segment-label">Tema</span>
+<button data-ARCKHÉ-set-theme="ARCKHÉ-dark">Oscuro</button>
+<button data-ARCKHÉ-set-theme="claro">Claro</button>
+<button data-ARCKHÉ-set-theme="sepia">Sepia</button>
+<button data-ARCKHÉ-set-theme="foco">Enfoque</button>
+<button data-ARCKHÉ-set-theme="contraste">Alto contraste</button>
 </div>
-<div class="ARCKHê-segment"><span class="ARCKHê-segment-label">Fuente</span>
-<button data-ARCKHê-set-font="inter">Inter</button>
-<button data-ARCKHê-set-font="system">Sistema</button>
-<button data-ARCKHê-set-font="leitura">Lectura</button>
+<div class="ARCKHÉ-segment"><span class="ARCKHÉ-segment-label">Fuente</span>
+<button data-ARCKHÉ-set-font="inter">Inter</button>
+<button data-ARCKHÉ-set-font="system">Sistema</button>
+<button data-ARCKHÉ-set-font="leitura">Lectura</button>
 </div>
-<div class="ARCKHê-segment"><span class="ARCKHê-segment-label">TamaêÂ±o</span>
-<button data-ARCKHê-set-fontscale="100">A</button>
-<button data-ARCKHê-set-fontscale="112">A+</button>
-<button data-ARCKHê-set-fontscale="125">A++</button>
+<div class="ARCKHÉ-segment"><span class="ARCKHÉ-segment-label">TamaêÂ±o</span>
+<button data-ARCKHÉ-set-fontscale="100">A</button>
+<button data-ARCKHÉ-set-fontscale="112">A+</button>
+<button data-ARCKHÉ-set-fontscale="125">A++</button>
 </div>
-<div class="ARCKHê-segment"><span class="ARCKHê-segment-label">Ancho</span>
-<button data-ARCKHê-set-linewidth="60">Estrecho</button>
-<button data-ARCKHê-set-linewidth="68">Medio</button>
-<button data-ARCKHê-set-linewidth="75">Largo</button>
+<div class="ARCKHÉ-segment"><span class="ARCKHÉ-segment-label">Ancho</span>
+<button data-ARCKHÉ-set-linewidth="60">Estrecho</button>
+<button data-ARCKHÉ-set-linewidth="68">Medio</button>
+<button data-ARCKHÉ-set-linewidth="75">Largo</button>
 </div>
-<div class="ARCKHê-segment"><span class="ARCKHê-segment-label">Entrelinea</span>
-<button data-ARCKHê-set-leading="1.45">Compacto</button>
-<button data-ARCKHê-set-leading="1.7">CêÂ³modo</button>
+<div class="ARCKHÉ-segment"><span class="ARCKHÉ-segment-label">Entrelinea</span>
+<button data-ARCKHÉ-set-leading="1.45">Compacto</button>
+<button data-ARCKHÉ-set-leading="1.7">CêÂ³modo</button>
 </div>
-<div aria-label="Color de acento" class="ARCKHê-accent-grid">
-<button data-ARCKHê-set-accent="emerald" title="Esmeralda"></button>
-<button data-ARCKHê-set-accent="blue" title="Azul"></button>
-<button data-ARCKHê-set-accent="purple" title="Morado"></button>
-<button data-ARCKHê-set-accent="amber" title="êÂmbar"></button>
-<button data-ARCKHê-set-accent="teal" title="Teal"></button>
-<button data-ARCKHê-set-accent="rose" title="Rosa"></button>
+<div aria-label="Color de acento" class="ARCKHÉ-accent-grid">
+<button data-ARCKHÉ-set-accent="emerald" title="Esmeralda"></button>
+<button data-ARCKHÉ-set-accent="blue" title="Azul"></button>
+<button data-ARCKHÉ-set-accent="purple" title="Morado"></button>
+<button data-ARCKHÉ-set-accent="amber" title="êÂmbar"></button>
+<button data-ARCKHÉ-set-accent="teal" title="Teal"></button>
+<button data-ARCKHÉ-set-accent="rose" title="Rosa"></button>
 </div>
 </div>
 </nav>
@@ -213,7 +213,7 @@
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
 <span class="inline-block px-3 py-1 bg-amber-500/20 text-amber-400 text-xs font-semibold rounded-full mb-4">DêÂA 1</span>
 <h1 class="text-3xl sm:text-4xl font-bold mb-3">ê°Å¸âÂº La PirêÂ¡mide: por quêÂ© el prompt no basta</h1>
-<p class="text-lg text-neutral-400 max-w-3xl ARCKHê-prose">Aprende a VER en quêÂ© nivel operas hoy y a DIAGNOSTICAR por quêÂ© tus resultados con IA son inestables.</p>
+<p class="text-lg text-neutral-400 max-w-3xl ARCKHÉ-prose">Aprende a VER en quêÂ© nivel operas hoy y a DIAGNOSTICAR por quêÂ© tus resultados con IA son inestables.</p>
 <!-- objetivos de aprendizagem -->
 <div class="mt-6 grid sm:grid-cols-2 gap-2 max-w-3xl">
 <div class="flex items-start gap-2 text-sm text-neutral-300"><span class="text-amber-400 mt-0.5">ê¢Åâ</span><span>Entender por quêÂ© un prompt aislado depende de la suerte y por quêÂ© tiene un lêÂ­mite inevitable</span></div>
@@ -235,44 +235,44 @@
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
 <div class="lg:grid lg:grid-cols-[220px_1fr] lg:gap-10">
 <!-- ASIDE TOC -->
-<nav aria-label="êÂndice del dêÂ­a" class="hidden lg:block sticky top-24 self-start text-sm" data-ARCKHê-toc="">
-<p class="text-neutral-400 mb-2">SecciêÂ³n <span data-ARCKHê-section-counter=""></span></p>
+<nav aria-label="êÂndice del dêÂ­a" class="hidden lg:block sticky top-24 self-start text-sm" data-ARCKHÉ-toc="">
+<p class="text-neutral-400 mb-2">SecciêÂ³n <span data-ARCKHÉ-section-counter=""></span></p>
 <ol class="space-y-1">
-<li><a class="ARCKHê-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-1">1. El lêÂ­mite de pedir mejor</a></li>
-<li><a class="ARCKHê-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-2">2. La escalera de la IA</a></li>
-<li><a class="ARCKHê-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-3">3. QuêÂ© cambia en cada nivel</a></li>
-<li><a class="ARCKHê-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-4">4. Improvisar êâ DiseêÂ±ar</a></li>
-<li><a class="ARCKHê-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-5">5. Los 4 colapsos del uso superficial</a></li>
-<li><a class="ARCKHê-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-6">6. êÂ¿DêÂ³nde estêÂ¡s?</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-1">1. El lêÂ­mite de pedir mejor</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-2">2. La escalera de la IA</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-3">3. QuêÂ© cambia en cada nivel</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-4">4. Improvisar êâ DiseêÂ±ar</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-5">5. Los 4 colapsos del uso superficial</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-6">6. êÂ¿DêÂ³nde estêÂ¡s?</a></li>
 </ol>
 </nav>
 <!-- COLUNA DE CONTEUDO -->
 <div>
 <!-- MEDIDOR DO MODULO -->
-<div aria-label="Progreso del dêÂ­a" aria-valuemax="100" aria-valuemin="0" class="mb-10" data-ARCKHê-meter="modulo:1-1" role="progressbar">
+<div aria-label="Progreso del dêÂ­a" aria-valuemax="100" aria-valuemin="0" class="mb-10" data-ARCKHÉ-meter="modulo:1-1" role="progressbar">
 <div class="flex justify-between text-sm mb-1.5">
-<span class="ARCKHê-meter-label" data-ARCKHê-meter-frac="">0 de 6</span>
-<span class="text-amber-400 font-semibold" data-ARCKHê-meter-pct="">0%</span>
+<span class="ARCKHÉ-meter-label" data-ARCKHÉ-meter-frac="">0 de 6</span>
+<span class="text-amber-400 font-semibold" data-ARCKHÉ-meter-pct="">0%</span>
 </div>
-<div class="ARCKHê-bar"><div class="ARCKHê-bar__fill" data-ARCKHê-meter-fill=""></div></div>
+<div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
 </div>
-<article data-ARCKHê-module="1-1" data-ARCKHê-track="1">
+<article data-ARCKHÉ-module="1-1" data-ARCKHÉ-track="1">
 <!-- ============ TOPICO 1 ============ -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-1#topico-1" id="topico-1">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-1#topico-1" id="topico-1">
 <div class="flex items-start justify-between gap-4 mb-5">
 <div class="flex items-center gap-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">1</span>
 <h2 class="text-2xl font-bold">ê°Å¸ÂªÅ "El prompt no basta": el lêÂ­mite de pedir mejor</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
-<div class="ARCKHê-prose">
-<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHê-block="m1-1-t1-p1">Imagina que cada vez que quieres un cafêÂ©, tienes que explicarle desde cero al barista quêÂ© es el cafêÂ©, cêÂ³mo te gusta, quêÂ© taza usar y que no puede estar frêÂ­o. Funciona, a veces. Pero el resultado depende del humor del barista, de cuêÂ¡nto recuerdes explicarle y de la pura suerte. AsêÂ­ funciona exactamente un prompt suelto: cada pedido empieza desde cero, sin memoria, sin reglas, sin criterios de êÂ©xito. Antes de aprender la teorêÂ­a, fija este modelo mental: un prompt es un pedido aislado; la arquitectura es el sistema que hace que el pedido sea confiable.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t1-p2"><strong class="text-amber-400">El prompt no basta.</strong> Esta es la primera frase distintiva de este curso y volverêÂ¡s a escucharla. Un prompt es una instrucciêÂ³n êÂºnica, escrita en el calor del momento, que la IA interpreta sin ninguna estructura detrêÂ¡s. Cuando funciona, parece magia. Cuando falla, no sabes por quêÂ© y lo intentas de nuevo, cambiando palabras, con la esperanza de acertar.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t1-p3">Este es el <strong class="text-amber-400">lêÂ­mite de "pedir mejor"</strong>: estêÂ¡s optimizando la suerte. Una intenciêÂ³n vaga produce un resultado frêÂ¡gil. Si pides "escribe un buen correo para mi cliente", la IA no sabe quiêÂ©n es el cliente, cuêÂ¡l es el tono de tu marca, quêÂ© han conversado ni quêÂ© consideras "bueno". Improvisa ê¢â¬â y la improvisaciêÂ³n es inestable por naturaleza.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t1-p4"><strong class="text-amber-400">Contexto pobre</strong> obliga a la IA a llenar los vacêÂ­os por su cuenta. Y los llena con el promedio de internet, no con tu realidad. Por eso, el mismo prompt da un resultado excelente en un momento y mediocre en otro: lo que cambiêÂ³ fue la interpretaciêÂ³n, no tu pedido.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t1-p5">El problema no es que los prompts sean malos. Los prompts son excelentes para tareas puntuales, exploratorias y descartables. El problema es depender de ellos para algo que necesita ser <strong class="text-amber-400">confiable, repetible y alineado</strong>. El mêÂ©todo de prueba y error no escala. No puedes capacitar a un equipo, ejecutar un proceso ni confiar en un resultado que cambia cada vez.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t1-p6">El cambio empieza cuando dejas de preguntar êÂ«êÂ¿quêÂ© palabras mêÂ¡gicas uso?êÂ» y empiezas a preguntar êÂ«êÂ¿quêÂ© informaciêÂ³n, regla y criterio necesita la IA para acertar siempre?êÂ». Esa es la diferencia entre apretar un botêÂ³n y construir una mêÂ¡quina.</p>
+<div class="ARCKHÉ-prose">
+<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHÉ-block="m1-1-t1-p1">Imagina que cada vez que quieres un cafêÂ©, tienes que explicarle desde cero al barista quêÂ© es el cafêÂ©, cêÂ³mo te gusta, quêÂ© taza usar y que no puede estar frêÂ­o. Funciona, a veces. Pero el resultado depende del humor del barista, de cuêÂ¡nto recuerdes explicarle y de la pura suerte. AsêÂ­ funciona exactamente un prompt suelto: cada pedido empieza desde cero, sin memoria, sin reglas, sin criterios de êÂ©xito. Antes de aprender la teorêÂ­a, fija este modelo mental: un prompt es un pedido aislado; la arquitectura es el sistema que hace que el pedido sea confiable.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t1-p2"><strong class="text-amber-400">El prompt no basta.</strong> Esta es la primera frase distintiva de este curso y volverêÂ¡s a escucharla. Un prompt es una instrucciêÂ³n êÂºnica, escrita en el calor del momento, que la IA interpreta sin ninguna estructura detrêÂ¡s. Cuando funciona, parece magia. Cuando falla, no sabes por quêÂ© y lo intentas de nuevo, cambiando palabras, con la esperanza de acertar.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t1-p3">Este es el <strong class="text-amber-400">lêÂ­mite de "pedir mejor"</strong>: estêÂ¡s optimizando la suerte. Una intenciêÂ³n vaga produce un resultado frêÂ¡gil. Si pides "escribe un buen correo para mi cliente", la IA no sabe quiêÂ©n es el cliente, cuêÂ¡l es el tono de tu marca, quêÂ© han conversado ni quêÂ© consideras "bueno". Improvisa ê¢â¬â y la improvisaciêÂ³n es inestable por naturaleza.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t1-p4"><strong class="text-amber-400">Contexto pobre</strong> obliga a la IA a llenar los vacêÂ­os por su cuenta. Y los llena con el promedio de internet, no con tu realidad. Por eso, el mismo prompt da un resultado excelente en un momento y mediocre en otro: lo que cambiêÂ³ fue la interpretaciêÂ³n, no tu pedido.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t1-p5">El problema no es que los prompts sean malos. Los prompts son excelentes para tareas puntuales, exploratorias y descartables. El problema es depender de ellos para algo que necesita ser <strong class="text-amber-400">confiable, repetible y alineado</strong>. El mêÂ©todo de prueba y error no escala. No puedes capacitar a un equipo, ejecutar un proceso ni confiar en un resultado que cambia cada vez.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t1-p6">El cambio empieza cuando dejas de preguntar êÂ«êÂ¿quêÂ© palabras mêÂ¡gicas uso?êÂ» y empiezas a preguntar êÂ«êÂ¿quêÂ© informaciêÂ³n, regla y criterio necesita la IA para acertar siempre?êÂ». Esa es la diferencia entre apretar un botêÂ³n y construir una mêÂ¡quina.</p>
 </div>
 <!-- exemplo pronto -->
 <p class="text-sm text-neutral-400 italic mb-3 mt-6">Un pequeêÂ±o negocio necesita cobrarle a un cliente atrasado sin perder la relaciêÂ³n.</p>
@@ -323,29 +323,29 @@
 </div>
 <!-- marcar como lido -->
 <div class="flex justify-start mt-7">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done">LeêÂ­do</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span><span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- ============ TOPICO 2 ============ -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-1#topico-2" id="topico-2">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-1#topico-2" id="topico-2">
 <div class="flex items-start justify-between gap-4 mb-5">
 <div class="flex items-center gap-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">2</span>
 <h2 class="text-2xl font-bold">ê°Å¸âÅ  La escalera de la IA: 4 niveles</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
-<div class="ARCKHê-prose">
-<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHê-block="m1-1-t2-p1">Imagina una escalera de cuatro peldaêÂ±os. En el peldaêÂ±o de abajo, haces todo con tus propias manos. Con cada peldaêÂ±o que subes, le delegas mêÂ¡s ejecuciêÂ³n a la mêÂ¡quina y te encargas mêÂ¡s de dirigirla. En la cima, no operas nada: diseêÂ±as el sistema que hace que la mêÂ¡quina funcione bien por sêÂ­ sola. Esta escalera no se trata de saber programar. Se trata de cuêÂ¡nto delegas y cuêÂ¡nto estructuras. Guarda esta imagen: cuanto mêÂ¡s alto estêÂ¡s, menos ejecutas y mêÂ¡s diseêÂ±as la arquitectura.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t2-p2">La escalera de la IA tiene cuatro peldaêÂ±os. Cada uno describe una forma diferente de trabajar con inteligencia artificial y un papel distinto para ti.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t2-p3"><strong class="text-amber-400">Nivel 1 ê¢â¬â Coding.</strong> La persona escribe cada lêÂ­nea y controla toda la lêÂ³gica. Es trabajo manual: decides cada paso, escribes cada instrucciêÂ³n y asumes toda la responsabilidad por el resultado. Ejemplo concreto: un analista que crea una hoja de cêÂ¡lculo fêÂ³rmula por fêÂ³rmula o un programador que escribe cêÂ³digo a mano, lêÂ­nea por lêÂ­nea. Control total, esfuerzo total.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t2-p4"><strong class="text-amber-400">Nivel 2 ê¢â¬â Vibe Coding.</strong> La persona describe la intenciêÂ³n en lenguaje natural y la IA genera la primera soluciêÂ³n. Pasas del êÂ«cêÂ³mo hacerloêÂ» al êÂ«quêÂ© quieroêÂ». Ejemplo: êÂ«crea una pêÂ¡gina de captura con un formulario para el nombre y el correo electrêÂ³nicoêÂ»; la IA entrega un borrador funcional. Describiste la idea y la mêÂ¡quina la materializêÂ³. Es rêÂ¡pido, pero sigue siendo un pedido êÂºnico: lo que obtienes depende de quêÂ© tan bien lo describiste.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t2-p5"><strong class="text-amber-400">Nivel 3 ê¢â¬â IngenierêÂ­a AgêÂ©ntica.</strong> La IA ejecuta en ciclos: escribe, prueba, identifica errores, corrige y entrega. La persona deja de operar cada etapa y pasa a DIRIGIR. Ejemplo: defines la tarea ê¢â¬â "crea este informe, valida las cifras con la base de datos y corrige lo que sea inconsistente" ê¢â¬â y el agente ejecuta el ciclo por su cuenta, retrocediendo cuando se equivoca. No escribes cada paso; defines el objetivo y supervisas el resultado.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t2-p6"><strong class="text-amber-400">Nivel 4 ê¢â¬â Arquitectura de IntenciêÂ³n.</strong> AquêÂ­ el foco deja de estar en el agente y pasa a EL SISTEMA QUE ORIENTA AL AGENTE. Ya no estêÂ¡s dando una tarea ni dirigiendo un ciclo: estêÂ¡s construyendo el contexto, las reglas, la memoria, los objetivos y la validaciêÂ³n que hacen que cualquier agente entregue resultados confiables, repetibles y alineados, cada vez. Ejemplo: en vez de pedir un correo de atenciêÂ³n al cliente, defines el sistema del asistente de atenciêÂ³n (quêÂ© sabe, quêÂ© puede y no puede hacer, quêÂ© es el êÂ©xito, cêÂ³mo validar) y este responde a cientos de clientes con el estêÂ¡ndar correcto.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t2-p7">Observa el cambio: en cada nivel, la mêÂ¡quina ejecuta mêÂ¡s y têÂº estructuras mêÂ¡s. No se trata de abandonar el control, sino de cambiar el control de la ejecuciêÂ³n por el control de la direcciêÂ³n. Y el nivel 4 no es êÂ«IA avanzadaêÂ»: es una forma de pensar que puedes aplicar incluso sin escribir una lêÂ­nea de cêÂ³digo.</p>
+<div class="ARCKHÉ-prose">
+<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHÉ-block="m1-1-t2-p1">Imagina una escalera de cuatro peldaêÂ±os. En el peldaêÂ±o de abajo, haces todo con tus propias manos. Con cada peldaêÂ±o que subes, le delegas mêÂ¡s ejecuciêÂ³n a la mêÂ¡quina y te encargas mêÂ¡s de dirigirla. En la cima, no operas nada: diseêÂ±as el sistema que hace que la mêÂ¡quina funcione bien por sêÂ­ sola. Esta escalera no se trata de saber programar. Se trata de cuêÂ¡nto delegas y cuêÂ¡nto estructuras. Guarda esta imagen: cuanto mêÂ¡s alto estêÂ¡s, menos ejecutas y mêÂ¡s diseêÂ±as la arquitectura.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t2-p2">La escalera de la IA tiene cuatro peldaêÂ±os. Cada uno describe una forma diferente de trabajar con inteligencia artificial y un papel distinto para ti.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t2-p3"><strong class="text-amber-400">Nivel 1 ê¢â¬â Coding.</strong> La persona escribe cada lêÂ­nea y controla toda la lêÂ³gica. Es trabajo manual: decides cada paso, escribes cada instrucciêÂ³n y asumes toda la responsabilidad por el resultado. Ejemplo concreto: un analista que crea una hoja de cêÂ¡lculo fêÂ³rmula por fêÂ³rmula o un programador que escribe cêÂ³digo a mano, lêÂ­nea por lêÂ­nea. Control total, esfuerzo total.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t2-p4"><strong class="text-amber-400">Nivel 2 ê¢â¬â Vibe Coding.</strong> La persona describe la intenciêÂ³n en lenguaje natural y la IA genera la primera soluciêÂ³n. Pasas del êÂ«cêÂ³mo hacerloêÂ» al êÂ«quêÂ© quieroêÂ». Ejemplo: êÂ«crea una pêÂ¡gina de captura con un formulario para el nombre y el correo electrêÂ³nicoêÂ»; la IA entrega un borrador funcional. Describiste la idea y la mêÂ¡quina la materializêÂ³. Es rêÂ¡pido, pero sigue siendo un pedido êÂºnico: lo que obtienes depende de quêÂ© tan bien lo describiste.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t2-p5"><strong class="text-amber-400">Nivel 3 ê¢â¬â IngenierêÂ­a AgêÂ©ntica.</strong> La IA ejecuta en ciclos: escribe, prueba, identifica errores, corrige y entrega. La persona deja de operar cada etapa y pasa a DIRIGIR. Ejemplo: defines la tarea ê¢â¬â "crea este informe, valida las cifras con la base de datos y corrige lo que sea inconsistente" ê¢â¬â y el agente ejecuta el ciclo por su cuenta, retrocediendo cuando se equivoca. No escribes cada paso; defines el objetivo y supervisas el resultado.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t2-p6"><strong class="text-amber-400">Nivel 4 ê¢â¬â Arquitectura de IntenciêÂ³n.</strong> AquêÂ­ el foco deja de estar en el agente y pasa a EL SISTEMA QUE ORIENTA AL AGENTE. Ya no estêÂ¡s dando una tarea ni dirigiendo un ciclo: estêÂ¡s construyendo el contexto, las reglas, la memoria, los objetivos y la validaciêÂ³n que hacen que cualquier agente entregue resultados confiables, repetibles y alineados, cada vez. Ejemplo: en vez de pedir un correo de atenciêÂ³n al cliente, defines el sistema del asistente de atenciêÂ³n (quêÂ© sabe, quêÂ© puede y no puede hacer, quêÂ© es el êÂ©xito, cêÂ³mo validar) y este responde a cientos de clientes con el estêÂ¡ndar correcto.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t2-p7">Observa el cambio: en cada nivel, la mêÂ¡quina ejecuta mêÂ¡s y têÂº estructuras mêÂ¡s. No se trata de abandonar el control, sino de cambiar el control de la ejecuciêÂ³n por el control de la direcciêÂ³n. Y el nivel 4 no es êÂ«IA avanzadaêÂ»: es una forma de pensar que puedes aplicar incluso sin escribir una lêÂ­nea de cêÂ³digo.</p>
 </div>
 <!-- SVG A (escada da IA) -->
 <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-5 mb-8 overflow-hidden">
@@ -423,29 +423,29 @@
 </div>
 <!-- marcar como lido -->
 <div class="flex justify-start mt-7">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done">LeêÂ­do</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span><span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- ============ TOPICO 3 ============ -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-1#topico-3" id="topico-3">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-1#topico-3" id="topico-3">
 <div class="flex items-start justify-between gap-4 mb-5">
 <div class="flex items-center gap-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">3</span>
 <h2 class="text-2xl font-bold">ê°Å¸Â§â QuêÂ© cambia en cada nivel</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
-<div class="ARCKHê-prose">
-<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHê-block="m1-1-t3-p1">En cada nivel de la escalera, algo sube y algo baja. Lo que baja es cuêÂ¡nto trabajas con tus propias manos. Lo que sube es el nivel de tu intervenciêÂ³n: dejas de mover las piezas para diseêÂ±ar la fêÂ¡brica. Antes de la teorêÂ­a, fija esta imagen del ascenso: empiezas como operario, te conviertes en gerente, luego en director y, por êÂºltimo, en arquitecto. El trabajo no desaparece: cambia de nivel.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t3-p2">Con cada nivel, el papel de la persona asciende en perspectiva. No es que trabajes menos ê¢â¬â es que trabajas en un nivel mêÂ¡s alto de <strong class="text-amber-400">abstracciêÂ³n e impacto</strong>.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t3-p3">En el nivel 1 (Coding), têÂº <strong class="text-amber-400">ESCRIBE</strong> cada lêÂ­nea. Tu atenciêÂ³n estêÂ¡ en los detalles de la ejecuciêÂ³n: la fêÂ³rmula correcta, la coma correcta, el paso correcto. Si algo sale mal, es porque te equivocaste en un paso. El resultado es tan bueno como tu trabajo.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t3-p4">En el nivel 2 (Vibe Coding), têÂº <strong class="text-amber-400">DESCRIBE</strong> la intenciêÂ³n. Sales de los detalles y pasas al pedido: êÂ«quiero esto, mêÂ¡s o menos asêÂ­êÂ». La IA se encarga de la primera ejecuciêÂ³n. Tu atenciêÂ³n pasa de êÂ«cêÂ³mo escriboêÂ» a êÂ«cêÂ³mo describo lo que quieroêÂ». La calidad empieza a depender de la claridad de tu pedido, no de cêÂ³mo escribes.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t3-p5">En el nivel 3 (IngenierêÂ­a AgêÂ©ntica), têÂº <strong class="text-amber-400">DIRIGE</strong> el proceso. No describe una solicitud êÂºnica: define un objetivo y deja que el agente ejecute el ciclo de intentar, probar y corregir. Tu atenciêÂ³n vuelve a subir: a êÂ«cuêÂ¡l es la misiêÂ³n, cuêÂ¡les son los lêÂ­mites y cêÂ³mo sêÂ© que terminêÂ³ bienêÂ». Te conviertes en director: das la escena, no actêÂºas en ella.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t3-p6">En el nivel 4 (Arquitectura de IntenciêÂ³n), têÂº <strong class="text-amber-400">DISEêâA</strong> el sistema que guêÂ­a al agente. No diriges una ejecuciêÂ³n especêÂ­fica: diseêÂ±as las condiciones para que cualquier ejecuciêÂ³n salga bien: el contexto que lleva la IA, las reglas que la limitan, la memoria que acumula, los objetivos que la guêÂ­an y la validaciêÂ³n que confirma el acierto. Te conviertes en arquitecto: no construyes la casa, diseêÂ±as el plano que hace que todas las casas sigan el estêÂ¡ndar.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t3-p7">La progresiêÂ³n es clara: <strong class="text-amber-400">ejecutar ê¢â â describir ê¢â â dirigir ê¢â â diseêÂ±ar la arquitectura</strong>. Cada escalêÂ³n te libera de una carga operativa y te entrega una carga de pensamiento. Quien sube la escalera no se vuelve perezoso: se vuelve estratega. Por eso, la habilidad del futuro no es êÂ«usar IAêÂ»: es diseêÂ±ar la intenciêÂ³n que hace que la IA entregue resultados.</p>
+<div class="ARCKHÉ-prose">
+<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHÉ-block="m1-1-t3-p1">En cada nivel de la escalera, algo sube y algo baja. Lo que baja es cuêÂ¡nto trabajas con tus propias manos. Lo que sube es el nivel de tu intervenciêÂ³n: dejas de mover las piezas para diseêÂ±ar la fêÂ¡brica. Antes de la teorêÂ­a, fija esta imagen del ascenso: empiezas como operario, te conviertes en gerente, luego en director y, por êÂºltimo, en arquitecto. El trabajo no desaparece: cambia de nivel.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t3-p2">Con cada nivel, el papel de la persona asciende en perspectiva. No es que trabajes menos ê¢â¬â es que trabajas en un nivel mêÂ¡s alto de <strong class="text-amber-400">abstracciêÂ³n e impacto</strong>.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t3-p3">En el nivel 1 (Coding), têÂº <strong class="text-amber-400">ESCRIBE</strong> cada lêÂ­nea. Tu atenciêÂ³n estêÂ¡ en los detalles de la ejecuciêÂ³n: la fêÂ³rmula correcta, la coma correcta, el paso correcto. Si algo sale mal, es porque te equivocaste en un paso. El resultado es tan bueno como tu trabajo.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t3-p4">En el nivel 2 (Vibe Coding), têÂº <strong class="text-amber-400">DESCRIBE</strong> la intenciêÂ³n. Sales de los detalles y pasas al pedido: êÂ«quiero esto, mêÂ¡s o menos asêÂ­êÂ». La IA se encarga de la primera ejecuciêÂ³n. Tu atenciêÂ³n pasa de êÂ«cêÂ³mo escriboêÂ» a êÂ«cêÂ³mo describo lo que quieroêÂ». La calidad empieza a depender de la claridad de tu pedido, no de cêÂ³mo escribes.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t3-p5">En el nivel 3 (IngenierêÂ­a AgêÂ©ntica), têÂº <strong class="text-amber-400">DIRIGE</strong> el proceso. No describe una solicitud êÂºnica: define un objetivo y deja que el agente ejecute el ciclo de intentar, probar y corregir. Tu atenciêÂ³n vuelve a subir: a êÂ«cuêÂ¡l es la misiêÂ³n, cuêÂ¡les son los lêÂ­mites y cêÂ³mo sêÂ© que terminêÂ³ bienêÂ». Te conviertes en director: das la escena, no actêÂºas en ella.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t3-p6">En el nivel 4 (Arquitectura de IntenciêÂ³n), têÂº <strong class="text-amber-400">DISEêâA</strong> el sistema que guêÂ­a al agente. No diriges una ejecuciêÂ³n especêÂ­fica: diseêÂ±as las condiciones para que cualquier ejecuciêÂ³n salga bien: el contexto que lleva la IA, las reglas que la limitan, la memoria que acumula, los objetivos que la guêÂ­an y la validaciêÂ³n que confirma el acierto. Te conviertes en arquitecto: no construyes la casa, diseêÂ±as el plano que hace que todas las casas sigan el estêÂ¡ndar.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t3-p7">La progresiêÂ³n es clara: <strong class="text-amber-400">ejecutar ê¢â â describir ê¢â â dirigir ê¢â â diseêÂ±ar la arquitectura</strong>. Cada escalêÂ³n te libera de una carga operativa y te entrega una carga de pensamiento. Quien sube la escalera no se vuelve perezoso: se vuelve estratega. Por eso, la habilidad del futuro no es êÂ«usar IAêÂ»: es diseêÂ±ar la intenciêÂ³n que hace que la IA entregue resultados.</p>
 </div>
 <!-- TIMELINE: a progressêÂ£o dos verbos -->
 <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wide mb-4 mt-6">El ascenso en cuatro verbos</h3>
@@ -527,29 +527,29 @@
 </div>
 <!-- marcar como lido -->
 <div class="flex justify-start mt-7">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done">LeêÂ­do</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span><span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- ============ TOPICO 4 ============ -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-1#topico-4" id="topico-4">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-1#topico-4" id="topico-4">
 <div class="flex items-start justify-between gap-4 mb-5">
 <div class="flex items-center gap-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">4</span>
 <h2 class="text-2xl font-bold">ê°Å¸ââ Improvisar êâ DiseêÂ±ar: el cambio de enfoque</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
-<div class="ARCKHê-prose">
-<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHê-block="m1-1-t4-p1">Hay una enorme diferencia entre un mêÂºsico que improvisa en un bar y un arquitecto que diseêÂ±a un edificio. La improvisaciêÂ³n es rêÂ¡pida, creativa y depende del talento del momento, pero no vives en una improvisaciêÂ³n. El diseêÂ±o es estructurado, repetible y confiable: le confêÂ­as tu vida. Con la IA pasa lo mismo. Improvisar prompts es tocar en el bar. DiseêÂ±ar la intenciêÂ³n es proyectar el edificio. Antes de la teorêÂ­a, grêÂ¡bate esto: la diferencia entre usar la IA superficialmente y construir un sistema es la misma que hay entre improvisar y diseêÂ±ar.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t4-p2">Esta es la <strong class="text-amber-400">cambio decisivo</strong> del curso entero. La diferencia entre usar la IA superficialmente y construir un sistema es la misma que hay entre improvisar y diseêÂ±ar.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t4-p3"><strong class="text-amber-400">Improvisar</strong> es la postura del prompt improvisado. Reaccionas al momento, pruebas algo, ves quêÂ© sale y ajustas a ciegas. Es flexible y rêÂ¡pido, pero inestable. Cada resultado es un evento êÂºnico que no puedes garantizar que se repita. La improvisaciêÂ³n brilla en la exploraciêÂ³n y fracasa en la operaciêÂ³n.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t4-p4"><strong class="text-amber-400">DiseêÂ±ar</strong> es la postura de la arquitectura. Te anticipas: defines lo que la IA necesita saber, quêÂ© significa tener êÂ©xito, cuêÂ¡les son los lêÂ­mites y cêÂ³mo validar, antes de pedir cualquier cosa. Requiere mêÂ¡s trabajo al principio, pero el resultado se vuelve confiable, repetible y alineado. No esperas que salga bien; lo construiste para que salga bien.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t4-p5">El cambio ocurre en la pregunta que haces. Quien improvisa pregunta: êÂ«êÂ¿cêÂ³mo hago un prompt mejor?êÂ». Es una pregunta de ejecuciêÂ³n: siempre busca la siguiente palabra mêÂ¡gica. Quien diseêÂ±a pregunta: êÂ«êÂ¿quêÂ© sistema guêÂ­a a la IA hacia el resultado que necesito?êÂ». Es una pregunta de arquitectura, enfocada en las condiciones, no en la suerte.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t4-p6">Observa: la pregunta de la improvisaciêÂ³n te mantiene dando vueltas en prueba y error para siempre. La pregunta del proyecto te saca de ese ciclo. En vez de mejorar infinitamente una solicitud aislada, construyes una vez la estructura que hace que todas las solicitudes salgan bien.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t4-p7">Esto no significa que improvisar estêÂ© mal. Improvisar es excelente para descubrir, probar y crear prototipos. El error es improvisar cuando necesitabas diseêÂ±ar: confiarle a la suerte una tarea que requerêÂ­a garantêÂ­as. La madurez consiste en saber cuêÂ¡ndo corresponde cada cosa. Y este curso trata de adoptar una mentalidad de diseêÂ±o: dejar de buscar el prompt perfecto y empezar a diseêÂ±ar el sistema adecuado.</p>
+<div class="ARCKHÉ-prose">
+<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHÉ-block="m1-1-t4-p1">Hay una enorme diferencia entre un mêÂºsico que improvisa en un bar y un arquitecto que diseêÂ±a un edificio. La improvisaciêÂ³n es rêÂ¡pida, creativa y depende del talento del momento, pero no vives en una improvisaciêÂ³n. El diseêÂ±o es estructurado, repetible y confiable: le confêÂ­as tu vida. Con la IA pasa lo mismo. Improvisar prompts es tocar en el bar. DiseêÂ±ar la intenciêÂ³n es proyectar el edificio. Antes de la teorêÂ­a, grêÂ¡bate esto: la diferencia entre usar la IA superficialmente y construir un sistema es la misma que hay entre improvisar y diseêÂ±ar.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t4-p2">Esta es la <strong class="text-amber-400">cambio decisivo</strong> del curso entero. La diferencia entre usar la IA superficialmente y construir un sistema es la misma que hay entre improvisar y diseêÂ±ar.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t4-p3"><strong class="text-amber-400">Improvisar</strong> es la postura del prompt improvisado. Reaccionas al momento, pruebas algo, ves quêÂ© sale y ajustas a ciegas. Es flexible y rêÂ¡pido, pero inestable. Cada resultado es un evento êÂºnico que no puedes garantizar que se repita. La improvisaciêÂ³n brilla en la exploraciêÂ³n y fracasa en la operaciêÂ³n.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t4-p4"><strong class="text-amber-400">DiseêÂ±ar</strong> es la postura de la arquitectura. Te anticipas: defines lo que la IA necesita saber, quêÂ© significa tener êÂ©xito, cuêÂ¡les son los lêÂ­mites y cêÂ³mo validar, antes de pedir cualquier cosa. Requiere mêÂ¡s trabajo al principio, pero el resultado se vuelve confiable, repetible y alineado. No esperas que salga bien; lo construiste para que salga bien.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t4-p5">El cambio ocurre en la pregunta que haces. Quien improvisa pregunta: êÂ«êÂ¿cêÂ³mo hago un prompt mejor?êÂ». Es una pregunta de ejecuciêÂ³n: siempre busca la siguiente palabra mêÂ¡gica. Quien diseêÂ±a pregunta: êÂ«êÂ¿quêÂ© sistema guêÂ­a a la IA hacia el resultado que necesito?êÂ». Es una pregunta de arquitectura, enfocada en las condiciones, no en la suerte.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t4-p6">Observa: la pregunta de la improvisaciêÂ³n te mantiene dando vueltas en prueba y error para siempre. La pregunta del proyecto te saca de ese ciclo. En vez de mejorar infinitamente una solicitud aislada, construyes una vez la estructura que hace que todas las solicitudes salgan bien.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t4-p7">Esto no significa que improvisar estêÂ© mal. Improvisar es excelente para descubrir, probar y crear prototipos. El error es improvisar cuando necesitabas diseêÂ±ar: confiarle a la suerte una tarea que requerêÂ­a garantêÂ­as. La madurez consiste en saber cuêÂ¡ndo corresponde cada cosa. Y este curso trata de adoptar una mentalidad de diseêÂ±o: dejar de buscar el prompt perfecto y empezar a diseêÂ±ar el sistema adecuado.</p>
 </div>
 <!-- exemplo pronto -->
 <p class="text-sm text-neutral-400 italic mb-3 mt-6">Un gerente de RR. HH. quiere usar IA para hacer una preselecciêÂ³n de candidatos para un puesto.</p>
@@ -600,29 +600,29 @@
 </div>
 <!-- marcar como lido -->
 <div class="flex justify-start mt-7">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done">LeêÂ­do</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span><span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- ============ TOPICO 5 ============ -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-1#topico-5" id="topico-5">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-1#topico-5" id="topico-5">
 <div class="flex items-start justify-between gap-4 mb-5">
 <div class="flex items-center gap-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">5</span>
 <h2 class="text-2xl font-bold">ê¢Å¡Â ê¯Â¸Â Los 4 colapsos del uso superficial</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
-<div class="ARCKHê-prose">
-<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHê-block="m1-1-t5-p1">Cuando un resultado de IA sale mal, rara vez es porque êÂ«la IA es tontaêÂ». Es porque faltêÂ³ una pieza estructural, y la falta de cada pieza produce un tipo especêÂ­fico de falla. Hay cuatro fallas clêÂ¡sicas, los cuatro colapsos del uso superficial. Aprender a reconocerlas es como aprender a leer sêÂ­ntomas: empiezas a diagnosticar exactamente quêÂ© faltêÂ³, en vez de adivinar. Recuerda la cadena que usaremos durante todo el curso: IntenciêÂ³n ê¢â â Contexto ê¢â â Proceso ê¢â â Resultado, porque cada colapso es una pieza que falta en esa cadena.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t5-p2">El uso superficial de la IA colapsa de cuatro formas predecibles. A cada colapso le falta una pieza de la arquitectura. Aprende a reconocerlos y podrêÂ¡s diagnosticar cualquier resultado malo.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t5-p3"><strong class="text-amber-400">Colapso 1 ê¢â¬â IntenciêÂ³n sin estructura = ruido.</strong> Sabes lo que quieres, pero se lo dices a la IA sin organizarlo. El pedido sale confuso, la IA responde a ciegas y el resultado es ruido: mucho texto, poca utilidad. Ejemplo: êÂ«ayêÂºdame con mi negocioêÂ»; la IA devuelve generalidades porque la intenciêÂ³n llegêÂ³ sin forma. SêÂ­ntoma: respuestas genêÂ©ricas, fuera de objetivo, que sirven para cualquiera y para nadie.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t5-p4"><strong class="text-amber-400">Colapso 2 ê¢â¬â Contexto sin objetivo = exceso.</strong> Vuelcas informaciêÂ³n ê¢â¬âdocumentos, historial, datosê¢â¬â, pero no dices quêÂ© significa tener êÂ©xito. La IA se ahoga en el contexto y no sabe quêÂ© priorizar. Ejemplo: pegas 20 pêÂ¡ginas de un informe y preguntas êÂ«êÂ¿quêÂ© opinas?êÂ». La IA lo resume todo y no decide nada, porque el contexto sin objetivo se convierte en exceso de informaciêÂ³n. SêÂ­ntoma: respuestas largas y dispersas que abarcan todo sin llegar a ninguna conclusiêÂ³n.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t5-p5"><strong class="text-amber-400">Colapso 3 ê¢â¬â AutomatizaciêÂ³n sin reglas = riesgo.</strong> Automatizas una tarea, pero no defines lêÂ­mites. La IA actêÂºa rêÂ¡pido y a escala, incluso cuando se equivoca. Ejemplo: un asistente de atenciêÂ³n al cliente que, sin una regla, promete a mil clientes un reembolso que la empresa no ofrece. La automatizaciêÂ³n sin reglas se convierte en un riesgo. SêÂ­ntoma: errores que se multiplican en silencio porque nadie puso un freno.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t5-p6"><strong class="text-amber-400">Colapso 4 ê¢â¬â IA sin validaciêÂ³n = ilusiêÂ³n de productividad.</strong> La IA entrega algo que parece listo, confêÂ­as y sigues adelante. Pero nadie comprobêÂ³ si estêÂ¡ bien. Sientes que produjiste mucho ê¢â¬â hasta que el error aparece mêÂ¡s adelante y resulta costoso. Ejemplo: un informe con cifras inventadas que descubres reciêÂ©n en la reuniêÂ³n con el cliente. La IA sin validaciêÂ³n se convierte en una ilusiêÂ³n de productividad. SêÂ­ntoma: sensaciêÂ³n de eficiencia hoy, retrabajo y pêÂ©rdidas maêÂ±ana.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t5-p7">La cadena <strong class="text-amber-400">IntenciêÂ³n ê¢â â Contexto ê¢â â Proceso ê¢â â Resultado</strong> organiza todo: la intenciêÂ³n necesita estructura, el contexto necesita un objetivo, el proceso (automatizaciêÂ³n) necesita una regla y el resultado necesita validaciêÂ³n. Quita una pieza y sabrêÂ¡s exactamente quêÂ© colapso ocurrirêÂ¡. Este es tu kit de diagnêÂ³stico para los 4 dêÂ­as.</p>
+<div class="ARCKHÉ-prose">
+<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHÉ-block="m1-1-t5-p1">Cuando un resultado de IA sale mal, rara vez es porque êÂ«la IA es tontaêÂ». Es porque faltêÂ³ una pieza estructural, y la falta de cada pieza produce un tipo especêÂ­fico de falla. Hay cuatro fallas clêÂ¡sicas, los cuatro colapsos del uso superficial. Aprender a reconocerlas es como aprender a leer sêÂ­ntomas: empiezas a diagnosticar exactamente quêÂ© faltêÂ³, en vez de adivinar. Recuerda la cadena que usaremos durante todo el curso: IntenciêÂ³n ê¢â â Contexto ê¢â â Proceso ê¢â â Resultado, porque cada colapso es una pieza que falta en esa cadena.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t5-p2">El uso superficial de la IA colapsa de cuatro formas predecibles. A cada colapso le falta una pieza de la arquitectura. Aprende a reconocerlos y podrêÂ¡s diagnosticar cualquier resultado malo.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t5-p3"><strong class="text-amber-400">Colapso 1 ê¢â¬â IntenciêÂ³n sin estructura = ruido.</strong> Sabes lo que quieres, pero se lo dices a la IA sin organizarlo. El pedido sale confuso, la IA responde a ciegas y el resultado es ruido: mucho texto, poca utilidad. Ejemplo: êÂ«ayêÂºdame con mi negocioêÂ»; la IA devuelve generalidades porque la intenciêÂ³n llegêÂ³ sin forma. SêÂ­ntoma: respuestas genêÂ©ricas, fuera de objetivo, que sirven para cualquiera y para nadie.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t5-p4"><strong class="text-amber-400">Colapso 2 ê¢â¬â Contexto sin objetivo = exceso.</strong> Vuelcas informaciêÂ³n ê¢â¬âdocumentos, historial, datosê¢â¬â, pero no dices quêÂ© significa tener êÂ©xito. La IA se ahoga en el contexto y no sabe quêÂ© priorizar. Ejemplo: pegas 20 pêÂ¡ginas de un informe y preguntas êÂ«êÂ¿quêÂ© opinas?êÂ». La IA lo resume todo y no decide nada, porque el contexto sin objetivo se convierte en exceso de informaciêÂ³n. SêÂ­ntoma: respuestas largas y dispersas que abarcan todo sin llegar a ninguna conclusiêÂ³n.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t5-p5"><strong class="text-amber-400">Colapso 3 ê¢â¬â AutomatizaciêÂ³n sin reglas = riesgo.</strong> Automatizas una tarea, pero no defines lêÂ­mites. La IA actêÂºa rêÂ¡pido y a escala, incluso cuando se equivoca. Ejemplo: un asistente de atenciêÂ³n al cliente que, sin una regla, promete a mil clientes un reembolso que la empresa no ofrece. La automatizaciêÂ³n sin reglas se convierte en un riesgo. SêÂ­ntoma: errores que se multiplican en silencio porque nadie puso un freno.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t5-p6"><strong class="text-amber-400">Colapso 4 ê¢â¬â IA sin validaciêÂ³n = ilusiêÂ³n de productividad.</strong> La IA entrega algo que parece listo, confêÂ­as y sigues adelante. Pero nadie comprobêÂ³ si estêÂ¡ bien. Sientes que produjiste mucho ê¢â¬â hasta que el error aparece mêÂ¡s adelante y resulta costoso. Ejemplo: un informe con cifras inventadas que descubres reciêÂ©n en la reuniêÂ³n con el cliente. La IA sin validaciêÂ³n se convierte en una ilusiêÂ³n de productividad. SêÂ­ntoma: sensaciêÂ³n de eficiencia hoy, retrabajo y pêÂ©rdidas maêÂ±ana.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t5-p7">La cadena <strong class="text-amber-400">IntenciêÂ³n ê¢â â Contexto ê¢â â Proceso ê¢â â Resultado</strong> organiza todo: la intenciêÂ³n necesita estructura, el contexto necesita un objetivo, el proceso (automatizaciêÂ³n) necesita una regla y el resultado necesita validaciêÂ³n. Quita una pieza y sabrêÂ¡s exactamente quêÂ© colapso ocurrirêÂ¡. Este es tu kit de diagnêÂ³stico para los 4 dêÂ­as.</p>
 </div>
 <!-- SVG B (os 4 colapsos) -->
 <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-5 mb-8 overflow-hidden">
@@ -708,29 +708,29 @@
 </div>
 <!-- marcar como lido -->
 <div class="flex justify-start mt-7">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done">LeêÂ­do</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span><span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- ============ TOPICO 6 ============ -->
-<section class="mb-16" data-ARCKHê-topic="modulo-1-1#topico-6" id="topico-6">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-1#topico-6" id="topico-6">
 <div class="flex items-start justify-between gap-4 mb-5">
 <div class="flex items-center gap-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">6</span>
 <h2 class="text-2xl font-bold">ê°Å¸Å½Â¯ êÂ¿DêÂ³nde estêÂ¡s? AutodiagnêÂ³stico</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
-<div class="ARCKHê-prose">
-<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHê-block="m1-1-t6-p1">Toda transformaciêÂ³n empieza con un mapa honesto de dêÂ³nde estêÂ¡s. No puedes elegir el camino sin saber el punto de partida. Hoy harêÂ¡s dos movimientos: ubicar, tarea por tarea, en quêÂ© peldaêÂ±o de la escalera trabajas y elegir UNA intenciêÂ³n real, de tu mundo, para desarrollar a lo largo de los 4 dêÂ­as. Esa intenciêÂ³n serêÂ¡ tu caso de laboratorio: el dêÂ­a 2 la diseêÂ±arêÂ¡s con los 5 pilares y el dêÂ­a 3 la convertirêÂ¡s en un sistema validable. Elige algo que de verdad importe.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t6-p2">Este es el <strong class="text-amber-400">tema-entregable</strong> del dêÂ­a. AquêÂ­ la teorêÂ­a se convierte en un diagnêÂ³stico personal y un punto de partida concreto.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t6-p3"><strong class="text-amber-400">Primer paso: el autodiagnêÂ³stico por tarea.</strong> Enumera de 3 a 5 tareas que haces con IA hoy ê¢â¬âo que te gustarêÂ­a hacerê¢â¬â. Para cada una, identifica el nivel: êÂ¿ejecutas cada paso (1, Coding)? êÂ¿Describes y la IA genera la primera versiêÂ³n (2, Vibe Coding)? êÂ¿Diriges un agente que ejecuta ciclos (3, IngenierêÂ­a AgêÂ©ntica)? êÂ¿O ya diseêÂ±as el sistema que orienta al agente (4, Arquitectura de IntenciêÂ³n)? SêÂ© honesto. La mayorêÂ­a de las personas estêÂ¡ en los niveles 1 y 2 en la mayorêÂ­a de las tareas, y estêÂ¡ bien: ese es el punto de partida real.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t6-p4"><strong class="text-amber-400">Segundo movimiento: detecta los colapsos.</strong> Para las tareas cuyo resultado es inestable, revisa los 4 colapsos. êÂ¿QuêÂ© pieza falta? Eso ya te indica quêÂ© debes diseêÂ±ar primero.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t6-p5"><strong class="text-amber-400">Tercer movimiento: elige 1 intenciêÂ³n real.</strong> De todas tus tareas, elige UNA para que sea tu caso de laboratorio de 4 dêÂ­as. Una buena intenciêÂ³n tiene tres caracterêÂ­sticas: es real (ocurre en tu trabajo o en tu vida), es repetible (la haces mêÂ¡s de una vez, asêÂ­ que vale la pena estructurarla) e importa (el resultado tiene consecuencias). Evita elegir algo trivial êÂ«para hacerlo mêÂ¡s fêÂ¡cilêÂ»: cuanto mêÂ¡s real sea, mêÂ¡s aprenderêÂ¡s.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t6-p6">Ejemplos de buenas intenciones: un asistente de atenciêÂ³n al cliente para tu negocio; un sistema que estandariza las publicaciones de tu marca; un flujo que preselecciona currêÂ­culums; un proceso que convierte reuniones en actas confiables; un agente que responde preguntas jurêÂ­dicas bêÂ¡sicas dentro de lêÂ­mites seguros.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t6-p7">El entregable de hoy es la <strong class="text-amber-400">Mapa de posiciêÂ³n en la pirêÂ¡mide</strong> completo: tus tareas, tus pasos, los colapsos que detectaste y ê¢â¬âdestacadaê¢â¬â la 1 intenciêÂ³n real que llevarêÂ¡s al dêÂ­a 2. Este mapa es la base de todo lo que viene. Sin un punto de partida claro, no hay proyecto. Con êÂ©l, ya saliste de lo superficial.</p>
+<div class="ARCKHÉ-prose">
+<p class="text-neutral-300 mb-5 leading-relaxed text-[15px] sm:text-base" data-ARCKHÉ-block="m1-1-t6-p1">Toda transformaciêÂ³n empieza con un mapa honesto de dêÂ³nde estêÂ¡s. No puedes elegir el camino sin saber el punto de partida. Hoy harêÂ¡s dos movimientos: ubicar, tarea por tarea, en quêÂ© peldaêÂ±o de la escalera trabajas y elegir UNA intenciêÂ³n real, de tu mundo, para desarrollar a lo largo de los 4 dêÂ­as. Esa intenciêÂ³n serêÂ¡ tu caso de laboratorio: el dêÂ­a 2 la diseêÂ±arêÂ¡s con los 5 pilares y el dêÂ­a 3 la convertirêÂ¡s en un sistema validable. Elige algo que de verdad importe.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t6-p2">Este es el <strong class="text-amber-400">tema-entregable</strong> del dêÂ­a. AquêÂ­ la teorêÂ­a se convierte en un diagnêÂ³stico personal y un punto de partida concreto.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t6-p3"><strong class="text-amber-400">Primer paso: el autodiagnêÂ³stico por tarea.</strong> Enumera de 3 a 5 tareas que haces con IA hoy ê¢â¬âo que te gustarêÂ­a hacerê¢â¬â. Para cada una, identifica el nivel: êÂ¿ejecutas cada paso (1, Coding)? êÂ¿Describes y la IA genera la primera versiêÂ³n (2, Vibe Coding)? êÂ¿Diriges un agente que ejecuta ciclos (3, IngenierêÂ­a AgêÂ©ntica)? êÂ¿O ya diseêÂ±as el sistema que orienta al agente (4, Arquitectura de IntenciêÂ³n)? SêÂ© honesto. La mayorêÂ­a de las personas estêÂ¡ en los niveles 1 y 2 en la mayorêÂ­a de las tareas, y estêÂ¡ bien: ese es el punto de partida real.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t6-p4"><strong class="text-amber-400">Segundo movimiento: detecta los colapsos.</strong> Para las tareas cuyo resultado es inestable, revisa los 4 colapsos. êÂ¿QuêÂ© pieza falta? Eso ya te indica quêÂ© debes diseêÂ±ar primero.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t6-p5"><strong class="text-amber-400">Tercer movimiento: elige 1 intenciêÂ³n real.</strong> De todas tus tareas, elige UNA para que sea tu caso de laboratorio de 4 dêÂ­as. Una buena intenciêÂ³n tiene tres caracterêÂ­sticas: es real (ocurre en tu trabajo o en tu vida), es repetible (la haces mêÂ¡s de una vez, asêÂ­ que vale la pena estructurarla) e importa (el resultado tiene consecuencias). Evita elegir algo trivial êÂ«para hacerlo mêÂ¡s fêÂ¡cilêÂ»: cuanto mêÂ¡s real sea, mêÂ¡s aprenderêÂ¡s.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t6-p6">Ejemplos de buenas intenciones: un asistente de atenciêÂ³n al cliente para tu negocio; un sistema que estandariza las publicaciones de tu marca; un flujo que preselecciona currêÂ­culums; un proceso que convierte reuniones en actas confiables; un agente que responde preguntas jurêÂ­dicas bêÂ¡sicas dentro de lêÂ­mites seguros.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t6-p7">El entregable de hoy es la <strong class="text-amber-400">Mapa de posiciêÂ³n en la pirêÂ¡mide</strong> completo: tus tareas, tus pasos, los colapsos que detectaste y ê¢â¬âdestacadaê¢â¬â la 1 intenciêÂ³n real que llevarêÂ¡s al dêÂ­a 2. Este mapa es la base de todo lo que viene. Sin un punto de partida claro, no hay proyecto. Con êÂ©l, ya saliste de lo superficial.</p>
 </div>
 <!-- exemplo pronto -->
 <p class="text-sm text-neutral-400 italic mb-3 mt-6">El alumno, dueêÂ±o de una tienda en lêÂ­nea, decide quêÂ© caso llevarêÂ¡ como laboratorio.</p>
@@ -781,9 +781,9 @@
 </div>
 <!-- marcar como lido -->
 <div class="flex justify-start mt-7">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done">LeêÂ­do</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors text-sm font-semibold" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span><span class="ARCKHÉ-label-done">LeêÂ­do</span>
 </button>
 </div>
 </section>
@@ -791,7 +791,7 @@
 <!-- ============ E1) EXERCICIOS PRATICOS ============ -->
 <section class="mb-14">
 <h2 class="text-2xl font-bold mb-2">ê°Å¸âºÂ ê¯Â¸Â Ejercicios prêÂ¡cticos</h2>
-<p class="text-neutral-400 mb-6 ARCKHê-prose">Hazlo con tu caso real. La respuesta modelo es un ejemplo, no la êÂºnica respuesta correcta.</p>
+<p class="text-neutral-400 mb-6 ARCKHÉ-prose">Hazlo con tu caso real. La respuesta modelo es un ejemplo, no la êÂºnica respuesta correcta.</p>
 <div class="bg-dark-800 border border-dark-600 rounded-xl p-6 mb-5">
 <h3 class="text-lg font-semibold mb-2">1. Reescribe el prompt dêÂ©bil</h3>
 <p class="text-sm text-neutral-400 mb-3"><strong class="text-amber-400">Objetivo:</strong> Sentir en la prêÂ¡ctica la diferencia entre una intenciêÂ³n vaga y una intenciêÂ³n estructurada.</p>
@@ -909,7 +909,7 @@ REGLA PRêÂCTICA: si se repite + tiene consecuencias = diseêÂ±ar. Punt
 <section class="mb-14">
 <div class="bg-gradient-to-br from-amber-900/20 to-dark-800 rounded-xl border border-amber-500/30 p-6 sm:p-8">
 <h2 class="text-2xl font-bold mb-2 flex items-center"><span class="mr-2">ê°Å¸Â§Â©</span>Mapa de posiciêÂ³n en la pirêÂ¡mide</h2>
-<p class="text-neutral-300 mb-6 ARCKHê-prose">DiagnêÂ³stico personal del dêÂ­a 1: identifica en quêÂ© nivel de la escalera operas para cada tarea que haces con IA, detecta los colapsos que explican tus resultados inestables y elige la 1 intenciêÂ³n real que desarrollarêÂ¡s a lo largo de los 4 dêÂ­as. Este mapa es la base de todo lo que viene el dêÂ­a 2 (diseêÂ±ar con los 5 pilares) y el dêÂ­a 3 (convertirlo en un sistema validable).</p>
+<p class="text-neutral-300 mb-6 ARCKHÉ-prose">DiagnêÂ³stico personal del dêÂ­a 1: identifica en quêÂ© nivel de la escalera operas para cada tarea que haces con IA, detecta los colapsos que explican tus resultados inestables y elige la 1 intenciêÂ³n real que desarrollarêÂ¡s a lo largo de los 4 dêÂ­as. Este mapa es la base de todo lo que viene el dêÂ­a 2 (diseêÂ±ar con los 5 pilares) y el dêÂ­a 3 (convertirlo en un sistema validable).</p>
 <div class="space-y-3">
 <div class="bg-dark-800/60 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">Tarea que hago con IA</div><div class="text-neutral-300 text-sm">Ejemplo: Responder las preguntas frecuentes de mis clientes (plazos, cambios, envêÂ­o)</div></div>
 <div class="bg-dark-800/60 rounded-lg p-4"><div class="text-amber-400 font-semibold text-sm mb-1">Nivel actual (1 Coding / 2 Vibe Coding / 3 Ing. AgêÂ©ntica / 4 Arquitectura)</div><div class="text-neutral-300 text-sm">Ejemplo: Nivel 2 ê¢â¬â describo cada respuesta desde cero, la IA la genera y yo la reviso manualmente</div></div>
@@ -924,15 +924,15 @@ REGLA PRêÂCTICA: si se repite + tiene consecuencias = diseêÂ±ar. Punt
 </section>
 <!-- ============ E3) CHECAGEM LEVE ============ -->
 <section class="mb-14">
-<div class="ARCKHê-check bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHê-check="modulo-1-1#q1">
+<div class="ARCKHÉ-check bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-1-1#q1">
 <p class="font-medium mb-4">Un pequeêÂ±o negocio automatizêÂ³ su atenciêÂ³n al cliente con IA. Sin ninguna regla definida, el asistente empezêÂ³ a ofrecer reembolsos que la empresa no concede, y lo hizo a decenas de clientes a la vez. êÂ¿CuêÂ¡l de los 4 colapsos del uso superficial describe este fallo?</p>
-<div class="ARCKHê-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2.5 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="0" type="button">IntenciêÂ³n sin estructura = ruido</button>
-<button class="block w-full text-left px-4 py-2.5 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="1" type="button">Contexto sin objetivo = exceso</button>
-<button class="block w-full text-left px-4 py-2.5 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="2" type="button">AutomatizaciêÂ³n sin reglas = riesgo</button>
-<button class="block w-full text-left px-4 py-2.5 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="3" type="button">IA sin validaciêÂ³n = ilusiêÂ³n de productividad</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2.5 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">IntenciêÂ³n sin estructura = ruido</button>
+<button class="block w-full text-left px-4 py-2.5 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">Contexto sin objetivo = exceso</button>
+<button class="block w-full text-left px-4 py-2.5 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">AutomatizaciêÂ³n sin reglas = riesgo</button>
+<button class="block w-full text-left px-4 py-2.5 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="3" type="button">IA sin validaciêÂ³n = ilusiêÂ³n de productividad</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-ARCKHê-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 </section>
 <!-- ============ E4) FACILITADOR ============ -->
@@ -984,7 +984,7 @@ REGLA PRêÂCTICA: si se repite + tiene consecuencias = diseêÂ±ar. Punt
 </main>
 <footer class="border-t border-dark-600 py-8 mt-8">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>Arquitectura de IntenciêÂ³n ê¢â¬â una inmersiêÂ³n <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHê AI" rel="noopener" target="_blank">ARCKHê AI</a> êÂ· 2026</p>
+<p>Arquitectura de IntenciêÂ³n ê¢â¬â una inmersiêÂ³n <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a> êÂ· 2026</p>
 </div>
 </footer>
 <!-- SCRIPTS: nucleo v1 -->
@@ -1003,15 +1003,15 @@ REGLA PRêÂCTICA: si se repite + tiene consecuencias = diseêÂ±ar. Punt
     function closeModal(){ document.querySelectorAll('.modal').forEach(m=>m.classList.add('hidden')); document.body.style.overflow='auto'; }
     document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
 
-    // Toggle sol/lua ê¢â â integra com ARCKHê.prefs (consistente entre paginas), com fallback v1.
+    // Toggle sol/lua ê¢â â integra com ARCKHÉ.prefs (consistente entre paginas), com fallback v1.
     (function () {
       var btn = document.getElementById('theme-toggle');
       if (!btn) return;
       btn.addEventListener('click', function () {
-        if (window.ARCKHê && ARCKHê.setPref && ARCKHê.getPrefs) {
-          var cur = ARCKHê.getPrefs().theme;
-          var next = (cur === 'claro' || cur === 'sepia') ? 'ARCKHê-dark' : 'claro';
-          ARCKHê.setPref('theme', next);
+        if (window.ARCKHÉ && ARCKHÉ.setPref && ARCKHÉ.getPrefs) {
+          var cur = ARCKHÉ.getPrefs().theme;
+          var next = (cur === 'claro' || cur === 'sepia') ? 'ARCKHÉ-dark' : 'claro';
+          ARCKHÉ.setPref('theme', next);
         } else {
           var html = document.documentElement;
           html.classList.toggle('dark');
@@ -1025,8 +1025,8 @@ REGLA PRêÂCTICA: si se repite + tiene consecuencias = diseêÂ±ar. Punt
 <!-- Camada de aprendizagem v2 -->
 <script src="../assets/learn.js"></script>
 <script>
-    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') { window.ARCKHê.init(); }
-    if (window.ARCKHê && ARCKHê.registerCheck) ARCKHê.registerCheck('modulo-1-1#q1', {
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
+    if (window.ARCKHÉ && ARCKHÉ.registerCheck) ARCKHÉ.registerCheck('modulo-1-1#q1', {
       answer: 2,
       explain: {
         0: "NêÂ£o êÂ© este: 'intenêÂ§êÂ£o sem estrutura' gera respostas genêÂ©ricas e fora do alvo (ruêÂ­do), nêÂ£o aêÂ§êÂµes erradas em escala. O problema aqui nêÂ£o foi falta de clareza no pedido.",
