@@ -32,4 +32,4 @@ Sem build, sem backend.
 
 ---
 
-Uma imersão [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao).
+Uma imersão [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao/).
